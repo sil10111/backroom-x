@@ -1,0 +1,1995 @@
+{
+  "version": "3.0",
+  "game": "Backroom X",
+  "baseDir": "/audio",
+  "assetRoot": "/workspace/backrooms-spec/audio-assets",
+  "format": "MP3, 44.1 kHz (SFX/AMB 单声道 160 kbps，BGM 立体声 192 kbps)，桌面 Chrome/Firefox/Edge、Android、iPad Safari 原生支持",
+  "licenseNote": "BGM 为 Kevin MacLeod (incompetech.com) CC BY 4.0，必须署名；SFX 以 CC0 为主，少量 CC BY 3.0/4.0 需署名，署名文本见 audio-spec.md 与 audio-assets/CREDITS.md",
+  "usage": "把 audio-assets/ 下 bgm/、amb/、sfx/ 整个复制到前端 public/audio/；运行时按 baseDir + file 取路径，file 为数组时随机选一个变体播放",
+  "bgm": {
+    "intro_awakening": {
+      "file": "bgm/bgm_intro_awakening.mp3",
+      "title": "Ossuary 6 - Air",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%206%20-%20Air.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 250.096,
+      "volume": 0.8,
+      "loop": true,
+      "note": "黑屏 4s 淡入，2s 后切入荧光灯底噪"
+    },
+    "explore_unease": {
+      "file": "bgm/bgm_explore_unease.mp3",
+      "title": "Oppressive Gloom",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 199.419,
+      "volume": 0.7,
+      "loop": true,
+      "note": "常态探索，3s 等功率交叉淡化；保持低频压迫与留白"
+    },
+    "clue_discovered": {
+      "file": "bgm/bgm_clue_discovered.mp3",
+      "title": "Gathering Darkness",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 264.986,
+      "volume": 0.75,
+      "loop": true,
+      "note": "发现平行时空线索/拾取手枪，1.5s 交叉淡化"
+    },
+    "entity_near": {
+      "file": "bgm/bgm_entity_near.mp3",
+      "title": "Unseen Horrors",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unseen%20Horrors.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 251.089,
+      "volume": 0.8,
+      "loop": true,
+      "note": "实体逼近/影柱凝视，1s 淡入，音量随距离 0.4→1.0"
+    },
+    "chase_or_gunfire": {
+      "file": "bgm/bgm_chase_or_gunfire.mp3",
+      "title": "Volatile Reaction",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 165.381,
+      "volume": 0.9,
+      "loop": true,
+      "note": "被追逐/开枪暴露，0.3s 快切；脱战后保持 8s 再 2–4s 回落"
+    },
+    "scripted_death": {
+      "file": "bgm/bgm_scripted_death_aftershock.mp3",
+      "title": "Impending Boom (前 6s，低通 300Hz)",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impending%20Boom.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 6.034,
+      "volume": 0.6,
+      "loop": false,
+      "note": "剧情杀余震底：先全音轨 0ms 硬切，啸叫/重击/心跳后以此低频余震收尾"
+    },
+    "chapter_transition": {
+      "file": "bgm/bgm_chapter_transition.mp3",
+      "title": "Echoes of Time v2",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time%20v2.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 285.179,
+      "volume": 0.8,
+      "loop": false,
+      "note": "平行时空转场，黑屏静默 1.5s 后 3s 淡入"
+    }
+  },
+  "amb": {
+    "amb_fluorescent_hum": {
+      "file": "amb/amb_fluorescent_hum.mp3",
+      "group": "amb",
+      "sourceUrl": "https://bigsoundbank.com/neon-or-transformer-1-s2118.html",
+      "sourceTitle": "Neon or Transformer #1",
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 9.352,
+      "volume": 0.5,
+      "loop": true,
+      "note": "常驻荧光灯/镇流器电流嗡鸣底噪，循环"
+    }
+  },
+  "sfx": {
+    "footstep_sneak": {
+      "file": [
+        "sfx/footstep_sneak_1.mp3",
+        "sfx/footstep_sneak_2.mp3"
+      ],
+      "group": "player",
+      "sourceUrl": [
+        "https://bigsoundbank.com/steps-slipper-on-tiling-s0179.html",
+        "https://bigsoundbank.com/feet-slipper-on-floor-s0373.html"
+      ],
+      "sourceTitle": [
+        "Steps, Slipper on Tiling",
+        "Feet (Slipper on Floor)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.549,
+        0.444
+      ],
+      "volume": 0.35,
+      "loop": false,
+      "note": "静步轻踩：拖鞋/软底单步，低通 5kHz，压低音量",
+      "variants": 2
+    },
+    "footstep_walk": {
+      "file": [
+        "sfx/footstep_walk_1.mp3",
+        "sfx/footstep_walk_2.mp3",
+        "sfx/footstep_walk_3.mp3",
+        "sfx/footstep_walk_4.mp3",
+        "sfx/footstep_walk_5.mp3"
+      ],
+      "group": "player",
+      "sourceUrl": [
+        "https://opengameart.org/content/100-cc0-sfx-2",
+        "https://opengameart.org/content/100-cc0-sfx-2",
+        "https://opengameart.org/content/100-cc0-sfx-2",
+        "https://opengameart.org/content/footsteps-0",
+        "https://opengameart.org/content/footsteps-0"
+      ],
+      "sourceTitle": [
+        "100 CC0 SFX #2 footstep_wet_01",
+        "100 CC0 SFX #2 footstep_wet_02",
+        "100 CC0 SFX #2 footstep_wet_03",
+        "Footsteps 03",
+        "Footsteps 04"
+      ],
+      "author": [
+        "GboxMikeFozzy",
+        "rubberduck"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.313,
+        0.444,
+        0.418,
+        0.366,
+        0.366
+      ],
+      "volume": 0.55,
+      "loop": false,
+      "note": "正常湿润地毯走动：潮湿脚步 3 变体 + Footsteps 2 变体，随机轮换，音高 ±4%",
+      "variants": 5
+    },
+    "footstep_run": {
+      "file": [
+        "sfx/footstep_run_1.mp3",
+        "sfx/footstep_run_2.mp3",
+        "sfx/footstep_run_3.mp3",
+        "sfx/footstep_run_4.mp3"
+      ],
+      "group": "player",
+      "sourceUrl": [
+        "https://bigsoundbank.com/fast-steps-on-concrete-s1318.html",
+        "https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html"
+      ],
+      "sourceTitle": [
+        "Fast Steps on Concrete",
+        "Footsteps, Shoe on Concrete"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.392,
+        0.392,
+        0.392,
+        0.392
+      ],
+      "volume": 0.85,
+      "loop": false,
+      "note": "急促奔跑重踏：Fast Steps / 跑动鞋步切片",
+      "variants": 4
+    },
+    "player_panting_stop": {
+      "file": "sfx/player_panting_stop.mp3",
+      "group": "player",
+      "sourceUrl": "https://bigsoundbank.com/breathless-man-s1103.html",
+      "sourceTitle": "Breathless Man",
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 4.232,
+      "volume": 0.7,
+      "loop": false,
+      "note": "奔跑停止后重喘：取真实喘息录音开头 4.2s（由急到缓），末尾 0.6s 淡出"
+    },
+    "entity_shadow_patrol": {
+      "file": [
+        "sfx/entity_shadow_patrol_1.mp3",
+        "sfx/entity_shadow_patrol_2.mp3"
+      ],
+      "group": "shadow_entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/metal-grinding-s0779.html",
+        "https://bigsoundbank.com/grincement-metallique-3-s1043.html"
+      ],
+      "sourceTitle": [
+        "Metal Grinding",
+        "Metal Grinding #3"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.933,
+        1.332
+      ],
+      "volume": 0.7,
+      "loop": false,
+      "note": "异常拖拽巡逻步：金属研磨/拖行录音，低通模拟穿墙闷响",
+      "variants": 2
+    },
+    "entity_shadow_sprint": {
+      "file": [
+        "sfx/entity_shadow_sprint_1.mp3",
+        "sfx/entity_shadow_sprint_2.mp3"
+      ],
+      "group": "shadow_entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/fast-steps-on-concrete-s1318.html",
+        "https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html"
+      ],
+      "sourceTitle": [
+        "Fast Steps on Concrete",
+        "Footsteps, Shoe on Concrete"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.94,
+        1.045
+      ],
+      "volume": 0.9,
+      "loop": false,
+      "note": "失衡狂奔拍地声：快速奔跑脚步片段，前端可降调 -3 半音并加重低频",
+      "variants": 2
+    },
+    "entity_shadow_pounce": {
+      "file": [
+        "sfx/entity_shadow_pounce_1.mp3",
+        "sfx/entity_shadow_pounce_2.mp3"
+      ],
+      "group": "shadow_entity",
+      "sourceUrl": [
+        "https://opengameart.org/content/monster-snarls",
+        "https://opengameart.org/content/monster-snarls"
+      ],
+      "sourceTitle": [
+        "monster-snarl-attack",
+        "monster-snarls"
+      ],
+      "author": "Darsycho",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.28,
+        1.332
+      ],
+      "volume": 1.0,
+      "loop": false,
+      "note": "0.35s 扑击前摇刺耳嘶吼/跳杀尖啸",
+      "variants": 2
+    },
+    "entity_pillar_scrape": {
+      "file": [
+        "sfx/entity_pillar_scrape_1.mp3",
+        "sfx/entity_pillar_scrape_2.mp3"
+      ],
+      "group": "pillar_shadow",
+      "sourceUrl": [
+        "https://opengameart.org/content/scrapes",
+        "https://opengameart.org/content/scrapes"
+      ],
+      "sourceTitle": [
+        "scrape-2",
+        "scrape-4"
+      ],
+      "author": "AntumDeluge",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.332,
+        1.437
+      ],
+      "volume": 0.55,
+      "loop": false,
+      "note": "光束移开瞬间短促刮擦与骤停轻踏",
+      "variants": 2
+    },
+    "entity_wall_crack": {
+      "file": [
+        "sfx/entity_wall_crack_1.mp3",
+        "sfx/entity_wall_crack_2.mp3",
+        "sfx/entity_wall_crack_3.mp3"
+      ],
+      "group": "wall_crack_shadow",
+      "sourceUrl": [
+        "https://bigsoundbank.com/bones-cracking-s0596.html",
+        "https://bigsoundbank.com/cracking-ice-1-s2205.html",
+        "https://bigsoundbank.com/metal-grinding-s0779.html"
+      ],
+      "sourceTitle": [
+        "Bones Cracking",
+        "Cracking Ice #1",
+        "Metal Grinding"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.444,
+        1.149,
+        1.045
+      ],
+      "volume": 0.7,
+      "loop": false,
+      "note": "墙体挤压裂响 + 低频拖行",
+      "variants": 3
+    },
+    "item_flashlight_equip": {
+      "file": [
+        "sfx/item_flashlight_equip_1.mp3",
+        "sfx/item_flashlight_equip_2.mp3"
+      ],
+      "group": "flashlight",
+      "sourceUrl": [
+        "https://bigsoundbank.com/plastic-suitcase-s0801.html",
+        "https://opengameart.org/content/10-clicks-and-switches"
+      ],
+      "sourceTitle": [
+        "Plastic Suitcase",
+        "10 Clicks and Switches click.5"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "StarNinjas"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.496,
+        0.235
+      ],
+      "volume": 0.5,
+      "loop": false,
+      "note": "手电切出：塑料握持摩擦 + 轻咔哒",
+      "variants": 2
+    },
+    "item_flashlight_toggle": {
+      "file": [
+        "sfx/item_flashlight_toggle_1.mp3",
+        "sfx/item_flashlight_toggle_2.mp3",
+        "sfx/item_flashlight_toggle_3.mp3"
+      ],
+      "group": "flashlight",
+      "sourceUrl": [
+        "https://opengameart.org/content/light-switch-turn-on-and-off-sfx-0",
+        "https://opengameart.org/content/light-switch-turn-on-and-off-sfx-0",
+        "https://bigsoundbank.com/electric-switch-s0026.html"
+      ],
+      "sourceTitle": [
+        "Light Switch Turn On",
+        "Light Switch Turn Off",
+        "Electric Switch"
+      ],
+      "author": [
+        "FunnyDude",
+        "Joseph SARDIN / BigSoundBank"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.313,
+        0.313,
+        0.287
+      ],
+      "volume": 0.7,
+      "loop": false,
+      "note": "咔哒开关：开 / 关 / 电气开关",
+      "variants": 3
+    },
+    "item_flashlight_reload": {
+      "file": [
+        "sfx/item_flashlight_reload_1.mp3",
+        "sfx/item_flashlight_reload_2.mp3"
+      ],
+      "group": "flashlight",
+      "sourceUrl": [
+        "https://opengameart.org/content/sfx-plug-in-plug-out",
+        "https://opengameart.org/content/sfx-plug-in-plug-out"
+      ],
+      "sourceTitle": [
+        "Plug In",
+        "Plug Out"
+      ],
+      "author": "CleytonKauffman",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.627,
+        0.731
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "装电池：插入/取出卡扣声",
+      "variants": 2
+    },
+    "item_gun_draw": {
+      "file": [
+        "sfx/item_gun_draw_1.mp3",
+        "sfx/item_gun_draw_2.mp3"
+      ],
+      "group": "gun",
+      "sourceUrl": [
+        "https://opengameart.org/content/real-foley-sfx-20-recorded-sounds",
+        "https://opengameart.org/content/2-metal-weapon-clicks"
+      ],
+      "sourceTitle": [
+        "Rifle Cocking",
+        "2 metal weapon clicks - weapload"
+      ],
+      "author": [
+        "DailySounds",
+        "Michel Baradari"
+      ],
+      "license": [
+        "CC BY 3.0",
+        "CC BY 4.0"
+      ],
+      "durationSec": [
+        0.496,
+        0.261
+      ],
+      "volume": 0.7,
+      "loop": false,
+      "note": "拔枪",
+      "variants": 2
+    },
+    "item_gun_cock": {
+      "file": [
+        "sfx/item_gun_cock_1.mp3",
+        "sfx/item_gun_cock_2.mp3",
+        "sfx/item_gun_cock_3.mp3"
+      ],
+      "group": "gun",
+      "sourceUrl": [
+        "https://bigsoundbank.com/pistol-cocking-1-s1984.html",
+        "https://bigsoundbank.com/pistol-cocking-2-s1985.html",
+        "https://opengameart.org/content/real-foley-sfx-20-recorded-sounds"
+      ],
+      "sourceTitle": [
+        "Pistol Cocking #1",
+        "Pistol Cocking #2",
+        "Rifle Cocking"
+      ],
+      "author": [
+        "DailySounds",
+        "Joseph SARDIN / BigSoundBank"
+      ],
+      "license": [
+        "CC BY 4.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        0.627,
+        0.522,
+        0.914
+      ],
+      "volume": 0.8,
+      "loop": false,
+      "note": "上膛/拉栓",
+      "variants": 3
+    },
+    "item_gun_shot_indoor": {
+      "file": [
+        "sfx/item_gun_shot_indoor_1.mp3",
+        "sfx/item_gun_shot_indoor_2.mp3",
+        "sfx/item_gun_shot_indoor_3.mp3"
+      ],
+      "group": "gun",
+      "sourceUrl": [
+        "https://opengameart.org/content/gunshot-sounds",
+        "https://opengameart.org/content/gunshot-sounds",
+        "https://bigsoundbank.com/shot-beretta-m12-9-mm-s0437.html"
+      ],
+      "sourceTitle": [
+        "Gunshot Sounds cz.wav",
+        "Gunshot Sounds sks.wav",
+        "Shot Beretta M12 9 mm"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "Tabasco"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        2.168,
+        2.064,
+        2.168
+      ],
+      "volume": 1.0,
+      "loop": false,
+      "note": "室内封闭空间回响枪声：真实枪声 + 短回声，带回响尾",
+      "variants": 3
+    },
+    "item_gun_shell": {
+      "file": [
+        "sfx/item_gun_shell_1.mp3",
+        "sfx/item_gun_shell_2.mp3"
+      ],
+      "group": "gun",
+      "sourceUrl": [
+        "https://opengameart.org/content/real-foley-sfx-20-recorded-sounds",
+        "https://opengameart.org/content/real-foley-sfx-20-recorded-sounds"
+      ],
+      "sourceTitle": [
+        "Bullet Shell Drop on Concrete",
+        "Shotgun Shells Falling"
+      ],
+      "author": "DailySounds",
+      "license": "CC BY 4.0",
+      "durationSec": [
+        0.731,
+        1.384
+      ],
+      "volume": 0.55,
+      "loop": false,
+      "note": "金属弹壳落地叮当",
+      "variants": 2
+    },
+    "item_gun_reload": {
+      "file": [
+        "sfx/item_gun_reload_1.mp3",
+        "sfx/item_gun_reload_2.mp3"
+      ],
+      "group": "gun",
+      "sourceUrl": [
+        "https://opengameart.org/content/handgun-reload-sound-effect",
+        "https://opengameart.org/content/gun-reload-sound-effects"
+      ],
+      "sourceTitle": [
+        "Handgun Reload",
+        "clipload1"
+      ],
+      "author": [
+        "BMacZero",
+        "zer0_sol"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.62,
+        0.287
+      ],
+      "volume": 0.75,
+      "loop": false,
+      "note": "换弹：退匣、装匣、拉套筒",
+      "variants": 2
+    },
+    "item_gun_dryfire": {
+      "file": [
+        "sfx/item_gun_dryfire_1.mp3",
+        "sfx/item_gun_dryfire_2.mp3",
+        "sfx/item_gun_dryfire_3.mp3"
+      ],
+      "group": "gun",
+      "sourceUrl": [
+        "https://opengameart.org/content/2-metal-weapon-clicks",
+        "https://bigsoundbank.com/empty-firecracker-gun-1-s2003.html",
+        "https://opengameart.org/content/gun-reload-lock-or-click-sound"
+      ],
+      "sourceTitle": [
+        "2 metal weapon clicks - outofammo",
+        "Empty Firecracker Gun #1",
+        "Gun reload, lock or click sound"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "Michel Baradari",
+        "pauliuw"
+      ],
+      "license": [
+        "CC BY 3.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        0.261,
+        0.575,
+        0.366
+      ],
+      "volume": 0.7,
+      "loop": false,
+      "note": "空枪咔哒",
+      "variants": 3
+    },
+    "item_ammo_pickup": {
+      "file": [
+        "sfx/item_ammo_pickup_1.mp3",
+        "sfx/item_ammo_pickup_2.mp3"
+      ],
+      "group": "gun",
+      "sourceUrl": [
+        "https://opengameart.org/content/real-foley-sfx-20-recorded-sounds",
+        "https://opengameart.org/content/gun-reload-sound-effects"
+      ],
+      "sourceTitle": [
+        "Shotgun Shells Falling",
+        "singlebullet1"
+      ],
+      "author": [
+        "BMacZero",
+        "DailySounds"
+      ],
+      "license": [
+        "CC BY 4.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        1.045,
+        0.34
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "拾散弹：弹壳互相碰撞",
+      "variants": 2
+    },
+    "sfx_bullet_hit_wall": {
+      "file": [
+        "sfx/sfx_bullet_hit_wall_1.mp3",
+        "sfx/sfx_bullet_hit_wall_2.mp3"
+      ],
+      "group": "gun",
+      "sourceUrl": [
+        "https://opengameart.org/content/various-sound-effects-0",
+        "https://bigsoundbank.com/coup-de-poing-3-s0806.html"
+      ],
+      "sourceTitle": [
+        "snd_bullethit",
+        "Punches #3"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "Spring Spring"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.209,
+        0.627
+      ],
+      "volume": 0.8,
+      "loop": false,
+      "note": "命中墙体",
+      "variants": 2
+    },
+    "sfx_bullet_hit_entity": {
+      "file": [
+        "sfx/sfx_bullet_hit_entity_1.mp3",
+        "sfx/sfx_bullet_hit_entity_2.mp3",
+        "sfx/sfx_bullet_hit_entity_3.mp3"
+      ],
+      "group": "gun",
+      "sourceUrl": [
+        "https://opengameart.org/content/various-sound-effects-0",
+        "https://opengameart.org/content/various-sound-effects-0",
+        "https://opengameart.org/content/16-monster-growls"
+      ],
+      "sourceTitle": [
+        "snd_splurt",
+        "snd_splathit",
+        "monster.2"
+      ],
+      "author": [
+        "Spring Spring",
+        "StarNinjas"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.836,
+        0.496,
+        0.784
+      ],
+      "volume": 0.85,
+      "loop": false,
+      "note": "命中黑影受击（湿润受击 + 怪物受击声）",
+      "variants": 3
+    },
+    "decoy_throw_whoosh": {
+      "file": [
+        "sfx/decoy_throw_whoosh_1.mp3",
+        "sfx/decoy_throw_whoosh_2.mp3",
+        "sfx/decoy_throw_whoosh_3.mp3"
+      ],
+      "group": "decoy",
+      "sourceUrl": [
+        "https://opengameart.org/content/various-sound-effects-0",
+        "https://opengameart.org/content/100-cc0-sfx-2",
+        "https://opengameart.org/content/100-cc0-sfx-2"
+      ],
+      "sourceTitle": [
+        "snd_throw1",
+        "100 CC0 SFX #2 air_01",
+        "100 CC0 SFX #2 air_02"
+      ],
+      "author": [
+        "Spring Spring",
+        "rubberduck"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.522,
+        2.664,
+        1.149
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "掷出挥动声",
+      "variants": 3
+    },
+    "decoy_can_land": {
+      "file": [
+        "sfx/decoy_can_land_1.mp3",
+        "sfx/decoy_can_land_2.mp3",
+        "sfx/decoy_can_land_3.mp3"
+      ],
+      "group": "decoy",
+      "sourceUrl": [
+        "https://bigsoundbank.com/tin-can-5-s0667.html",
+        "https://bigsoundbank.com/metal-trash-can-s1266.html"
+      ],
+      "sourceTitle": [
+        "Tin Can #5",
+        "Metal Trash Can"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.776,
+        1.045,
+        1.332
+      ],
+      "volume": 0.85,
+      "loop": false,
+      "note": "空金属罐落地弹跳滚落",
+      "variants": 3
+    },
+    "decoy_wrench_land": {
+      "file": [
+        "sfx/decoy_wrench_land_1.mp3",
+        "sfx/decoy_wrench_land_2.mp3",
+        "sfx/decoy_wrench_land_3.mp3"
+      ],
+      "group": "decoy",
+      "sourceUrl": [
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://bigsoundbank.com/fall-2-sheet-steel-bars-3-s1778.html",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"
+      ],
+      "sourceTitle": [
+        "metal_falling_01",
+        "Fall, 2 Sheet Steel Bars #3",
+        "tools_02"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.829,
+        1.228,
+        0.496
+      ],
+      "volume": 0.9,
+      "loop": false,
+      "note": "生锈扳手重金属落地",
+      "variants": 3
+    },
+    "decoy_nuts_land": {
+      "file": [
+        "sfx/decoy_nuts_land_1.mp3",
+        "sfx/decoy_nuts_land_2.mp3",
+        "sfx/decoy_nuts_land_3.mp3"
+      ],
+      "group": "decoy",
+      "sourceUrl": [
+        "https://bigsoundbank.com/coins-1-s0193.html",
+        "https://bigsoundbank.com/teaspoon-stainless-falls-s0404.html"
+      ],
+      "sourceTitle": [
+        "Coins #1",
+        "Teaspoon (Stainless) Falls"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.549,
+        0.549,
+        1.228
+      ],
+      "volume": 0.75,
+      "loop": false,
+      "note": "散落铁螺母清脆撞击",
+      "variants": 3
+    },
+    "item_almond_shake": {
+      "file": [
+        "sfx/item_almond_shake_1.mp3",
+        "sfx/item_almond_shake_2.mp3"
+      ],
+      "group": "almond_water",
+      "sourceUrl": [
+        "https://opengameart.org/content/liquid-bottle-drink-set",
+        "https://opengameart.org/content/liquid-bottle-drink-set"
+      ],
+      "sourceTitle": [
+        "bottle-shake-01",
+        "bottle-shake-02"
+      ],
+      "author": "qubodup",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.209,
+        0.209
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "拾取/晃水",
+      "variants": 2
+    },
+    "item_almond_drink": {
+      "file": [
+        "sfx/item_almond_drink_1.mp3",
+        "sfx/item_almond_drink_2.mp3"
+      ],
+      "group": "almond_water",
+      "sourceUrl": [
+        "https://opengameart.org/content/liquid-bottle-drink-set",
+        "https://bigsoundbank.com/drink-from-the-gourd-1-s3247.html"
+      ],
+      "sourceTitle": [
+        "bottle-open-01",
+        "Drink from the Gourd #1"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "qubodup"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.731,
+        4.232
+      ],
+      "volume": 0.65,
+      "loop": false,
+      "note": "拧盖 + 饮用吞咽（第 1 变体拧盖，第 2 变体饮用，前端可顺序播放）",
+      "variants": 2
+    },
+    "item_battery_pickup": {
+      "file": [
+        "sfx/item_battery_pickup_1.mp3",
+        "sfx/item_battery_pickup_2.mp3"
+      ],
+      "group": "battery",
+      "sourceUrl": [
+        "https://opengameart.org/content/rpg-sound-pack",
+        "https://opengameart.org/content/rpg-sound-pack"
+      ],
+      "sourceTitle": [
+        "inventory/metal-small1",
+        "inventory/metal-small2"
+      ],
+      "author": "artisticdude",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.575,
+        0.366
+      ],
+      "volume": 0.55,
+      "loop": false,
+      "note": "电池拾取",
+      "variants": 2
+    },
+    "item_battery_insert": {
+      "file": [
+        "sfx/item_battery_insert_1.mp3",
+        "sfx/item_battery_insert_2.mp3"
+      ],
+      "group": "battery",
+      "sourceUrl": [
+        "https://opengameart.org/content/sfx-plug-in-plug-out",
+        "https://opengameart.org/content/7-mechanical-clicks-and-buzzes"
+      ],
+      "sourceTitle": [
+        "Plug In",
+        "mechanical_button-01"
+      ],
+      "author": [
+        "CleytonKauffman",
+        "qubodup"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.627,
+        0.418
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "电池装入",
+      "variants": 2
+    },
+    "item_key_pickup": {
+      "file": [
+        "sfx/item_key_pickup_1.mp3",
+        "sfx/item_key_pickup_2.mp3",
+        "sfx/item_key_pickup_3.mp3"
+      ],
+      "group": "key",
+      "sourceUrl": [
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://bigsoundbank.com/keys-thrown-on-wood-floors-1-s0083.html"
+      ],
+      "sourceTitle": [
+        "keys_01",
+        "keys_03",
+        "Keys Thrown on Wood Floors #1"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.444,
+        0.522,
+        0.549
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "黄铜钥匙金属叮当",
+      "variants": 3
+    },
+    "item_key_unlock": {
+      "file": [
+        "sfx/item_key_unlock_1.mp3",
+        "sfx/item_key_unlock_2.mp3",
+        "sfx/item_key_unlock_3.mp3"
+      ],
+      "group": "key",
+      "sourceUrl": [
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://bigsoundbank.com/lock-and-big-key-s0378.html",
+        "https://bigsoundbank.com/open-a-entrance-door-with-a-key-s1320.html"
+      ],
+      "sourceTitle": [
+        "lock_open_01",
+        "Lock and Big Key",
+        "Open an Entrance Door with a Key"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.784,
+        1.75,
+        1.228
+      ],
+      "volume": 0.7,
+      "loop": false,
+      "note": "插锁转动",
+      "variants": 3
+    },
+    "item_fuse_pickup": {
+      "file": [
+        "sfx/item_fuse_pickup_1.mp3",
+        "sfx/item_fuse_pickup_2.mp3"
+      ],
+      "group": "fuse",
+      "sourceUrl": [
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"
+      ],
+      "sourceTitle": [
+        "tools_01",
+        "tools_04"
+      ],
+      "author": "rubberduck",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.627,
+        0.836
+      ],
+      "volume": 0.55,
+      "loop": false,
+      "note": "保险丝拾取",
+      "variants": 2
+    },
+    "item_fuse_insert": {
+      "file": [
+        "sfx/item_fuse_insert_1.mp3",
+        "sfx/item_fuse_insert_2.mp3"
+      ],
+      "group": "fuse",
+      "sourceUrl": [
+        "https://opengameart.org/content/sfx-plug-in-plug-out",
+        "https://opengameart.org/content/7-mechanical-clicks-and-buzzes"
+      ],
+      "sourceTitle": [
+        "Plug In",
+        "mechanical_clicks-03"
+      ],
+      "author": [
+        "CleytonKauffman",
+        "qubodup"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.627,
+        0.627
+      ],
+      "volume": 0.65,
+      "loop": false,
+      "note": "保险丝插入卡槽",
+      "variants": 2
+    },
+    "breaker_switch": {
+      "file": [
+        "sfx/breaker_switch_1.mp3",
+        "sfx/breaker_switch_2.mp3",
+        "sfx/breaker_switch_3.mp3"
+      ],
+      "group": "breaker",
+      "sourceUrl": [
+        "https://bigsoundbank.com/electric-circuit-breaker-s1092.html",
+        "https://bigsoundbank.com/industrial-switch-1-s3061.html",
+        "https://bigsoundbank.com/industrial-switch-2-s3062.html"
+      ],
+      "sourceTitle": [
+        "Electric Circuit Breaker",
+        "Industrial Switch #1",
+        "Industrial Switch #2"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.627,
+        0.731,
+        0.731
+      ],
+      "volume": 0.8,
+      "loop": false,
+      "note": "配电箱拨片咔哒",
+      "variants": 3
+    },
+    "breaker_error_spark": {
+      "file": [
+        "sfx/breaker_error_spark_1.mp3",
+        "sfx/breaker_error_spark_2.mp3"
+      ],
+      "group": "breaker",
+      "sourceUrl": [
+        "https://opengameart.org/content/real-foley-sfx-20-recorded-sounds",
+        "https://opengameart.org/content/electricity-sound-effects"
+      ],
+      "sourceTitle": [
+        "Taser Zap",
+        "Electricity Sound Effects"
+      ],
+      "author": [
+        "DailySounds",
+        "digitl"
+      ],
+      "license": [
+        "CC BY 3.0",
+        "CC BY 4.0"
+      ],
+      "durationSec": [
+        0.993,
+        0.444
+      ],
+      "volume": 0.8,
+      "loop": false,
+      "note": "错码电火花",
+      "variants": 2
+    },
+    "breaker_power_on": {
+      "file": [
+        "sfx/breaker_power_on_1.mp3",
+        "sfx/breaker_power_on_2.mp3"
+      ],
+      "group": "breaker",
+      "sourceUrl": [
+        "https://bigsoundbank.com/electric-circuit-breaker-s1092.html",
+        "https://opengameart.org/content/various-sound-effects-0"
+      ],
+      "sourceTitle": [
+        "Electric Circuit Breaker",
+        "powered_door"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "Spring Spring"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        3.344,
+        2.09
+      ],
+      "volume": 0.85,
+      "loop": false,
+      "note": "继电器轰鸣通电",
+      "variants": 2
+    },
+    "item_note_flip": {
+      "file": [
+        "sfx/item_note_flip_1.mp3",
+        "sfx/item_note_flip_2.mp3",
+        "sfx/item_note_flip_3.mp3",
+        "sfx/item_note_flip_4.mp3"
+      ],
+      "group": "note",
+      "sourceUrl": [
+        "https://opengameart.org/content/10-book-page-flips",
+        "https://opengameart.org/content/10-book-page-flips",
+        "https://opengameart.org/content/10-book-page-flips",
+        "https://bigsoundbank.com/news-paper-pages-s1250.html"
+      ],
+      "sourceTitle": [
+        "book_flip.1",
+        "book_flip.2",
+        "book_flip.3",
+        "Newspaper Pages"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "StarNinjas"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.784,
+        1.149,
+        1.123,
+        1.933
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "纸张翻折",
+      "variants": 4
+    },
+    "ui_typewriter_tick": {
+      "file": [
+        "sfx/ui_typewriter_tick_1.mp3",
+        "sfx/ui_typewriter_tick_2.mp3",
+        "sfx/ui_typewriter_tick_3.mp3"
+      ],
+      "group": "note",
+      "sourceUrl": [
+        "https://opengameart.org/content/typewriter-sounds",
+        "https://opengameart.org/content/typewriter-sounds",
+        "https://bigsoundbank.com/typewriter-2-s2835.html"
+      ],
+      "sourceTitle": [
+        "typewriter1",
+        "typewriter2",
+        "Typewriter #2"
+      ],
+      "author": [
+        "Cassie-OrbitGames",
+        "Joseph SARDIN / BigSoundBank"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.705,
+        0.705,
+        0.313
+      ],
+      "volume": 0.45,
+      "loop": false,
+      "note": "打字机文字反馈，每 2 字符一次",
+      "variants": 3
+    },
+    "item_badge_rustle": {
+      "file": [
+        "sfx/item_badge_rustle_1.mp3",
+        "sfx/item_badge_rustle_2.mp3",
+        "sfx/item_badge_rustle_3.mp3"
+      ],
+      "group": "badge",
+      "sourceUrl": [
+        "https://opengameart.org/content/pickupplastic-sound",
+        "https://bigsoundbank.com/plastic-squeaks-s1508.html",
+        "https://bigsoundbank.com/cloth-s0013.html"
+      ],
+      "sourceTitle": [
+        "Pickup/plastic Sound",
+        "Plastic Squeaks",
+        "Cloth"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "Vinrax"
+      ],
+      "license": [
+        "CC BY 3.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        0.366,
+        0.601,
+        0.836
+      ],
+      "volume": 0.5,
+      "loop": false,
+      "note": "塑料工牌摩擦",
+      "variants": 3
+    },
+    "env_elevator_spark": {
+      "file": [
+        "sfx/env_elevator_spark_1.mp3",
+        "sfx/env_elevator_spark_2.mp3",
+        "sfx/env_elevator_spark_3.mp3"
+      ],
+      "group": "elevator",
+      "sourceUrl": [
+        "https://opengameart.org/content/electricity-sound-effects",
+        "https://opengameart.org/content/real-foley-sfx-20-recorded-sounds",
+        "https://bigsoundbank.com/crackling-radio-1-s0312.html"
+      ],
+      "sourceTitle": [
+        "Electricity Sound Effects",
+        "Taser Zap",
+        "Crackling Radio #1"
+      ],
+      "author": [
+        "DailySounds",
+        "Joseph SARDIN / BigSoundBank",
+        "digitl"
+      ],
+      "license": [
+        "CC BY 3.0",
+        "CC BY 4.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        1.75,
+        1.437,
+        2.038
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "电梯面板漏电滋滋",
+      "variants": 3
+    },
+    "door_metal_creak": {
+      "file": [
+        "sfx/door_metal_creak_1.mp3",
+        "sfx/door_metal_creak_2.mp3",
+        "sfx/door_metal_creak_3.mp3",
+        "sfx/door_metal_creak_4.mp3"
+      ],
+      "group": "door",
+      "sourceUrl": [
+        "https://bigsoundbank.com/creaking-metallic-door-s0616.html",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://bigsoundbank.com/grinding-metal-gate-1-s0303.html"
+      ],
+      "sourceTitle": [
+        "Creaking Metallic Door",
+        "metal_open_01",
+        "Grinding Metal Gate #1"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        2.351,
+        1.149,
+        1.202,
+        1.358
+      ],
+      "volume": 0.8,
+      "loop": false,
+      "note": "铁门/EXIT 门摩擦开启",
+      "variants": 4
+    },
+    "door_locked_rattle": {
+      "file": [
+        "sfx/door_locked_rattle_1.mp3",
+        "sfx/door_locked_rattle_2.mp3",
+        "sfx/door_locked_rattle_3.mp3"
+      ],
+      "group": "door",
+      "sourceUrl": [
+        "https://bigsoundbank.com/creaking-metallic-door-s0616.html",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://opengameart.org/content/real-foley-sfx-20-recorded-sounds"
+      ],
+      "sourceTitle": [
+        "Creaking Metallic Door",
+        "metal_slam_01",
+        "Door Lock"
+      ],
+      "author": [
+        "DailySounds",
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck"
+      ],
+      "license": [
+        "CC BY 4.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        3.03,
+        0.601,
+        1.228
+      ],
+      "volume": 0.9,
+      "loop": false,
+      "note": "反锁重响/摇门",
+      "variants": 3
+    },
+    "ui_slot_switch": {
+      "file": [
+        "sfx/ui_slot_switch_1.mp3",
+        "sfx/ui_slot_switch_2.mp3",
+        "sfx/ui_slot_switch_3.mp3"
+      ],
+      "group": "ui",
+      "sourceUrl": [
+        "https://opengameart.org/content/7-mechanical-clicks-and-buzzes",
+        "https://opengameart.org/content/various-sound-effects-0",
+        "https://opengameart.org/content/various-sound-effects-0"
+      ],
+      "sourceTitle": [
+        "mechanical_button-01",
+        "tick_0",
+        "snd_menu_move"
+      ],
+      "author": [
+        "Spring Spring",
+        "qubodup"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.418,
+        0.104,
+        0.104
+      ],
+      "volume": 0.3,
+      "loop": false,
+      "note": "切物品栏槽位极轻机械微咔哒",
+      "variants": 3
+    },
+    "ui_keypad_beep": {
+      "file": [
+        "sfx/ui_keypad_beep_1.mp3",
+        "sfx/ui_keypad_beep_2.mp3",
+        "sfx/ui_keypad_beep_3.mp3"
+      ],
+      "group": "keypad",
+      "sourceUrl": [
+        "https://bigsoundbank.com/old-calculator-number-key-1-s3270.html",
+        "https://bigsoundbank.com/old-calculator-number-key-2-s3271.html",
+        "https://bigsoundbank.com/beeps-of-digital-code-s0758.html"
+      ],
+      "sourceTitle": [
+        "Old Calculator Number Key #1",
+        "Old Calculator Number Key #2",
+        "Beeps of Digital Code"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.731,
+        0.731,
+        0.34
+      ],
+      "volume": 0.5,
+      "loop": false,
+      "note": "密码按键",
+      "variants": 3
+    },
+    "ui_keypad_error": {
+      "file": [
+        "sfx/ui_keypad_error_1.mp3",
+        "sfx/ui_keypad_error_2.mp3"
+      ],
+      "group": "keypad",
+      "sourceUrl": [
+        "https://bigsoundbank.com/beeps-of-digital-code-s0758.html",
+        "https://opengameart.org/content/7-mechanical-clicks-and-buzzes"
+      ],
+      "sourceTitle": [
+        "Beeps of Digital Code",
+        "buzzerr-01"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "qubodup"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.392,
+        0.261
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "密码错误",
+      "variants": 2
+    },
+    "ui_keypad_unlock": {
+      "file": [
+        "sfx/ui_keypad_unlock_1.mp3",
+        "sfx/ui_keypad_unlock_2.mp3"
+      ],
+      "group": "keypad",
+      "sourceUrl": [
+        "https://bigsoundbank.com/beeps-of-digital-code-s0758.html",
+        "https://bigsoundbank.com/barn-lock-unlocking-s1539.html"
+      ],
+      "sourceTitle": [
+        "Beeps of Digital Code",
+        "Barn Lock Unlocking"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.34,
+        0.94
+      ],
+      "volume": 0.65,
+      "loop": false,
+      "note": "密码解锁",
+      "variants": 2
+    },
+    "env_light_flicker": {
+      "file": [
+        "sfx/env_light_flicker_1.mp3",
+        "sfx/env_light_flicker_2.mp3",
+        "sfx/env_light_flicker_3.mp3"
+      ],
+      "group": "light",
+      "sourceUrl": [
+        "https://bigsoundbank.com/flashing-light-bulb-1-s2143.html",
+        "https://bigsoundbank.com/flashing-light-bulb-2-s2144.html",
+        "https://opengameart.org/content/electricity-sound-effects"
+      ],
+      "sourceTitle": [
+        "Flashing Light Bulb #1",
+        "Flashing Light Bulb #2",
+        "Electricity Sound Effects"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "digitl"
+      ],
+      "license": [
+        "CC BY 3.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        0.496,
+        0.862,
+        0.731
+      ],
+      "volume": 0.6,
+      "loop": false,
+      "note": "频闪滋滋电流声",
+      "variants": 3
+    },
+    "env_light_off": {
+      "file": [
+        "sfx/env_light_off_1.mp3",
+        "sfx/env_light_off_2.mp3"
+      ],
+      "group": "light",
+      "sourceUrl": [
+        "https://bigsoundbank.com/electric-switch-s0026.html",
+        "https://opengameart.org/content/light-switch-turn-on-and-off-sfx-0"
+      ],
+      "sourceTitle": [
+        "Electric Switch",
+        "Light Switch Turn Off"
+      ],
+      "author": [
+        "FunnyDude",
+        "Joseph SARDIN / BigSoundBank"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.34,
+        0.313
+      ],
+      "volume": 0.65,
+      "loop": false,
+      "note": "啪地断电熄灭",
+      "variants": 2
+    },
+    "env_light_restart": {
+      "file": [
+        "sfx/env_light_restart_1.mp3",
+        "sfx/env_light_restart_2.mp3"
+      ],
+      "group": "light",
+      "sourceUrl": [
+        "https://bigsoundbank.com/electric-switch-2-s0052.html",
+        "https://bigsoundbank.com/flashing-light-bulb-2-s2144.html"
+      ],
+      "sourceTitle": [
+        "Electric Switch #2",
+        "Flashing Light Bulb #2"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.836,
+        0.549
+      ],
+      "volume": 0.65,
+      "loop": false,
+      "note": "镇流器重启点亮",
+      "variants": 2
+    },
+    "rand_scream_1": {
+      "file": [
+        "sfx/rand_scream_1_1.mp3",
+        "sfx/rand_scream_1_2.mp3"
+      ],
+      "group": "random",
+      "sourceUrl": [
+        "https://opengameart.org/content/25-spooky-sound-effects",
+        "https://opengameart.org/content/horror-scream1"
+      ],
+      "sourceTitle": [
+        "25 spooky sound effects scream1",
+        "Horror scream1"
+      ],
+      "author": [
+        "Vinrax",
+        "bart"
+      ],
+      "license": [
+        "CC BY 3.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        3.056,
+        4.989
+      ],
+      "volume": 0.55,
+      "loop": false,
+      "note": "远处/失真恐怖尖叫变体 1（低通 + 回声处理成远处感）",
+      "variants": 2
+    },
+    "rand_scream_2": {
+      "file": "sfx/rand_scream_2.mp3",
+      "group": "random",
+      "sourceUrl": "https://opengameart.org/content/25-spooky-sound-effects",
+      "sourceTitle": "25 spooky sound effects scream2",
+      "author": "bart",
+      "license": "CC BY 3.0",
+      "durationSec": 4.624,
+      "volume": 0.55,
+      "loop": false,
+      "note": "尖叫变体 2"
+    },
+    "rand_scream_3": {
+      "file": [
+        "sfx/rand_scream_3_1.mp3",
+        "sfx/rand_scream_3_2.mp3"
+      ],
+      "group": "random",
+      "sourceUrl": [
+        "https://opengameart.org/content/25-spooky-sound-effects",
+        "https://bigsoundbank.com/ghost-5-s2050.html"
+      ],
+      "sourceTitle": [
+        "25 spooky sound effects scream3",
+        "Ghost #5"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "bart"
+      ],
+      "license": [
+        "CC BY 3.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        3.657,
+        6.191
+      ],
+      "volume": 0.55,
+      "loop": false,
+      "note": "尖叫变体 3 / 幽灵哭嚎",
+      "variants": 2
+    },
+    "rand_metal_drag": {
+      "file": [
+        "sfx/rand_metal_drag_1.mp3",
+        "sfx/rand_metal_drag_2.mp3",
+        "sfx/rand_metal_drag_3.mp3"
+      ],
+      "group": "random",
+      "sourceUrl": [
+        "https://bigsoundbank.com/metal-grinding-s0779.html",
+        "https://bigsoundbank.com/grincement-metallique-3-s1043.html",
+        "https://opengameart.org/content/31-pings-and-metal-filing-sounds"
+      ],
+      "sourceTitle": [
+        "Metal Grinding",
+        "Metal Grinding #3",
+        "pings and scrapes #21"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "bart"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        2.795,
+        1.202,
+        8.046
+      ],
+      "volume": 0.5,
+      "loop": false,
+      "note": "远处金属重物撞击/拖拽",
+      "variants": 3
+    },
+    "rand_wall_scratch": {
+      "file": [
+        "sfx/rand_wall_scratch_1.mp3",
+        "sfx/rand_wall_scratch_2.mp3",
+        "sfx/rand_wall_scratch_3.mp3"
+      ],
+      "group": "random",
+      "sourceUrl": [
+        "https://opengameart.org/content/scrapes",
+        "https://opengameart.org/content/31-pings-and-metal-filing-sounds",
+        "https://opengameart.org/content/scrapes"
+      ],
+      "sourceTitle": [
+        "scrape-6",
+        "pings and scrapes #25",
+        "scrape-4"
+      ],
+      "author": [
+        "AntumDeluge",
+        "bart"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.332,
+        0.993,
+        1.437
+      ],
+      "volume": 0.5,
+      "loop": false,
+      "note": "墙后抓挠（低通 2.5kHz 隔墙）",
+      "variants": 3
+    },
+    "rand_whisper": {
+      "file": [
+        "sfx/rand_whisper_1.mp3",
+        "sfx/rand_whisper_2.mp3",
+        "sfx/rand_whisper_3.mp3"
+      ],
+      "group": "random",
+      "sourceUrl": [
+        "https://bigsoundbank.com/whisper-1-s3255.html",
+        "https://bigsoundbank.com/whisper-2-s3256.html",
+        "https://opengameart.org/content/ghost-monster-voice-moaning-growling"
+      ],
+      "sourceTitle": [
+        "Whisper #1",
+        "Whisper #2",
+        "GhostMoan03"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "qubodup"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        10.292,
+        9.3,
+        6.034
+      ],
+      "volume": 0.4,
+      "loop": false,
+      "note": "空旷走廊异常低语",
+      "variants": 3
+    },
+    "sfx_heartbeat_slow": {
+      "file": [
+        "sfx/sfx_heartbeat_slow_1.mp3",
+        "sfx/sfx_heartbeat_slow_2.mp3"
+      ],
+      "group": "status",
+      "sourceUrl": [
+        "https://opengameart.org/content/heartbeat-sounds",
+        "https://bigsoundbank.com/heartbeat-3-s0770.html"
+      ],
+      "sourceTitle": [
+        "heartbeat_slow_0",
+        "Heartbeat #3"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "bart"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.829,
+        1.933
+      ],
+      "volume": 0.7,
+      "loop": false,
+      "note": "慢心跳",
+      "variants": 2
+    },
+    "sfx_heartbeat_fast": {
+      "file": "sfx/sfx_heartbeat_fast.mp3",
+      "group": "status",
+      "sourceUrl": "https://opengameart.org/content/heartbeat-sounds",
+      "sourceTitle": "heartbeat_fast_0",
+      "author": "bart",
+      "license": "CC0 1.0",
+      "durationSec": 1.176,
+      "volume": 0.75,
+      "loop": false,
+      "note": "急促心跳（追逐/低 SAN）"
+    },
+    "sfx_tinnitus": {
+      "file": [
+        "sfx/sfx_tinnitus_1.mp3",
+        "sfx/sfx_tinnitus_2.mp3"
+      ],
+      "group": "status",
+      "sourceUrl": [
+        "https://bigsoundbank.com/10-6-khz-feedback-s3582.html",
+        "https://bigsoundbank.com/2-6-khz-feedback-s3579.html"
+      ],
+      "sourceTitle": [
+        "10.6 kHz Feedback",
+        "2.6 kHz Feedback"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.776,
+        1.724
+      ],
+      "volume": 0.5,
+      "loop": false,
+      "note": "尖锐啸叫：真实声反馈（啸叫）录音",
+      "variants": 2
+    },
+    "sfx_heavy_impact": {
+      "file": [
+        "sfx/sfx_heavy_impact_1.mp3",
+        "sfx/sfx_heavy_impact_2.mp3",
+        "sfx/sfx_heavy_impact_3.mp3"
+      ],
+      "group": "status",
+      "sourceUrl": [
+        "https://bigsoundbank.com/body-fall-1-s2452.html",
+        "https://opengameart.org/content/various-sound-effects-0",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"
+      ],
+      "sourceTitle": [
+        "Body Fall #1",
+        "bangs",
+        "metal_hit_01"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "Spring Spring",
+        "rubberduck"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.567,
+        2.038,
+        0.313
+      ],
+      "volume": 1.0,
+      "loop": false,
+      "note": "重击",
+      "variants": 3
+    },
+    "entity_shadow_roar": {
+      "file": "sfx/entity_shadow_roar.mp3",
+      "group": "shadow_entity",
+      "sourceUrl": "https://opengameart.org/content/cc0-deep-monster-roar",
+      "sourceTitle": "CC0 Deep Monster Roar",
+      "author": "trazzz123",
+      "license": "CC0 1.0",
+      "durationSec": 5.851,
+      "volume": 0.9,
+      "loop": false,
+      "note": "黑影低吼/剧情杀撕裂咆哮"
+    },
+    "sfx_gun_death_dryfire": {
+      "file": [
+        "sfx/sfx_gun_death_dryfire_1.mp3",
+        "sfx/sfx_gun_death_dryfire_2.mp3"
+      ],
+      "group": "scripted_death",
+      "sourceUrl": [
+        "https://opengameart.org/content/2-metal-weapon-clicks",
+        "https://bigsoundbank.com/empty-firecracker-gun-1-s2003.html"
+      ],
+      "sourceTitle": [
+        "2 metal weapon clicks - outofammo",
+        "Empty Firecracker Gun #1"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "Michel Baradari"
+      ],
+      "license": [
+        "CC BY 3.0",
+        "CC0 1.0"
+      ],
+      "durationSec": [
+        0.261,
+        0.575
+      ],
+      "volume": 0.8,
+      "loop": false,
+      "note": "剧情杀前置：绝望空枪咔哒",
+      "variants": 2
+    },
+    "sfx_gun_death_last_distorted": {
+      "file": "sfx/sfx_gun_death_last_distorted.mp3",
+      "group": "scripted_death",
+      "sourceUrl": "https://opengameart.org/content/gunshot-sounds",
+      "sourceTitle": "Gunshot Sounds cz.wav",
+      "author": "Tabasco",
+      "license": "CC0 1.0",
+      "durationSec": 2.22,
+      "volume": 1.0,
+      "loop": false,
+      "note": "剧情杀前置：有余弹时最后失真枪声（低通 2.5kHz + 回响）"
+    }
+  },
+  "aliases": {
+    "sfx_gun_dryfire": "item_gun_dryfire",
+    "sfx_gun_shot_indoor": "item_gun_shot_indoor",
+    "sfx_impact_heavy": "sfx_heavy_impact",
+    "sfx_breath_pant": "player_panting_stop",
+    "sfx_step_wet": "footstep_walk",
+    "sfx_step_run": "footstep_run",
+    "sfx_step_stealth": "footstep_sneak"
+  },
+  "scriptedDeathTimeline": [
+    {
+      "t": "T-900ms",
+      "action": "按剩余弹药分支：无弹 → sfx_gun_death_dryfire 连播 1–2 次（间隔 ~320ms）；有余弹 → sfx_gun_death_last_distorted"
+    },
+    {
+      "t": "T+0ms",
+      "action": "所有 BGM / amb / 实体层 0ms 硬切，随机异响调度器停止"
+    },
+    {
+      "t": "T+80ms",
+      "action": "sfx_tinnitus 渐强 + sfx_heavy_impact，可叠 entity_shadow_roar"
+    },
+    {
+      "t": "T+2.5s",
+      "action": "sfx_heartbeat_slow 两下后停止"
+    },
+    {
+      "t": "T+3.5s–8s",
+      "action": "bgm.scripted_death 余震底淡入再淡出 → 完全静默 → chapter_transition"
+    }
+  ],
+  "credits": [
+    {
+      "author": "AntumDeluge",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "BMacZero",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "Cassie-OrbitGames",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "CleytonKauffman",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "DailySounds",
+      "license": "CC BY 4.0"
+    },
+    {
+      "author": "Darsycho",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "FunnyDude",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "GboxMikeFozzy",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "Michel Baradari",
+      "license": "CC BY 3.0"
+    },
+    {
+      "author": "Spring Spring",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "StarNinjas",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "Tabasco",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "Vinrax",
+      "license": "CC BY 3.0"
+    },
+    {
+      "author": "Vinrax",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "artisticdude",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "bart",
+      "license": "CC BY 3.0"
+    },
+    {
+      "author": "bart",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "digitl",
+      "license": "CC BY 3.0"
+    },
+    {
+      "author": "pauliuw",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "qubodup",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "rubberduck",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "trazzz123",
+      "license": "CC0 1.0"
+    },
+    {
+      "author": "zer0_sol",
+      "license": "CC0 1.0"
+    }
+  ]
+}
