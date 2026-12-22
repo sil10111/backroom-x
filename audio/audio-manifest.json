@@ -1,5 +1,5 @@
 {
-  "version": "4.0",
+  "version": "4.1",
   "game": "Backroom X",
   "baseDir": "/audio",
   "assetRoot": "/workspace/backrooms-spec/audio-assets",
@@ -2392,7 +2392,7 @@
       "peakDbfs": [
         -4.9,
         -15.2,
-        -6.0
+        -6
       ],
       "volume": 0.3,
       "loop": false,
@@ -2425,7 +2425,7 @@
       "peakDbfs": [
         -3.4,
         -3.5,
-        -4.0
+        -4
       ],
       "volume": 0.72,
       "loop": false,
@@ -2483,7 +2483,7 @@
         0.549
       ],
       "peakDbfs": [
-        -6.0,
+        -6,
         -5.5
       ],
       "volume": 0.85,
@@ -2542,7 +2542,7 @@
       ],
       "peakDbfs": [
         -2.9,
-        -3.0,
+        -3,
         -2.9
       ],
       "volume": 0.8,
@@ -2606,7 +2606,7 @@
       "peakDbfs": [
         -3.9,
         -4.1,
-        -4.0
+        -4
       ],
       "volume": 0.68,
       "loop": false,
@@ -2620,28 +2620,34 @@
       "group": "entity",
       "sourceUrl": [
         "https://www.freesound.org/people/pushkin/sounds/241591/",
-        "https://www.freesound.org/people/Archeos/sounds/261419/"
+        "https://opengameart.org/content/horror-scream1",
+        "https://www.freesound.org/people/Archeos/sounds/261419/",
+        "https://www.freesound.org/people/tcrocker68/sounds/235592/",
+        "https://bigsoundbank.com/boiler-at-the-geofon-s2751.html"
       ],
       "sourceTitle": [
-        "Annalisa Loeffler Scream #03 (Freesound 241591)",
-        "WomanScream (Freesound 261419)"
+        "Annalisa Loeffler Scream #03 (Freesound 241591) + Horror Scream1 (Vinrax) + Sub-Pressure (BSB s2751)",
+        "WomanScream (Freesound 261419) + Girl_Scream (Freesound 235592) + Sub-Pressure (BSB s2751)"
       ],
       "author": [
         "pushkin",
-        "Archeos"
+        "Vinrax",
+        "Archeos",
+        "tcrocker68",
+        "Joseph SARDIN / BigSoundBank"
       ],
       "license": "CC0 1.0",
       "durationSec": [
-        2.56,
-        2.116
+        2.952,
+        2.9
       ],
       "peakDbfs": [
-        -5.7,
-        -4.9
+        -1.7,
+        -1.8
       ],
-      "volume": 0.84,
+      "volume": 0.92,
       "loop": false,
-      "note": "尖叫的人全图穿透性尖叫：带实验室长走廊混响尾韵，>4.5kHz 柔化压限且峰值 <= -2.5 dBFS，绝不刺耳破音"
+      "note": "v4.1 重制强化：真实人声惊恐撕裂尖叫，900/2400/3600Hz 三共振峰增强 + tanh 软削波饱和 + 60-110Hz 低频声压冲击 + 混凝土长廊混响尾音，峰值 -1.7/-1.8 dBFS（防削波限幅），配合 screamer-webaudio-dsp.ts 实时三档穿墙/过人洞声学滤波"
     },
     "sfx_screamer_debuff_loop": {
       "file": "sfx/sfx_screamer_debuff_loop.mp3",
@@ -2657,10 +2663,10 @@
       "author": "Joseph SARDIN / BigSoundBank",
       "license": "CC0 1.0",
       "durationSec": 6.034,
-      "peakDbfs": -7.3,
-      "volume": 0.6,
+      "peakDbfs": -3.4,
+      "volume": 0.68,
       "loop": true,
-      "note": "伴随 6 秒全图减速/视野受限期间的耳鸣压迫低频循环（6s 无缝循环，-20 LUFS，配合 screamerGlobalDebuffCurve）"
+      "note": "v4.1 重制强化：受击后 6s 压迫窒息底噪（6.0s 无缝循环，1.5Hz 压迫脉动，峰值 -3.4 dBFS，搭配前端增益 0.68 约 -17 LUFS），与 Web Audio 实时 4.2-6.5kHz 双频耳鸣层互补"
     },
     "lab_airlock_open": {
       "file": "sfx/lab_airlock_open.mp3",
@@ -2725,9 +2731,9 @@
         1.228
       ],
       "peakDbfs": [
-        -4.0,
-        -4.0,
-        -4.0
+        -4,
+        -4,
+        -4
       ],
       "volume": 0.65,
       "loop": false,
@@ -2747,7 +2753,7 @@
       "author": "Joseph SARDIN / BigSoundBank",
       "license": "CC0 1.0",
       "durationSec": 1.515,
-      "peakDbfs": -3.0,
+      "peakDbfs": -3,
       "volume": 0.86,
       "loop": false,
       "note": "信号枪发射沉闷爆鸣（与手枪尖锐爆裂声明显区分）"
@@ -2870,8 +2876,8 @@
         0.392
       ],
       "peakDbfs": [
-        -4.0,
-        -4.0
+        -4,
+        -4
       ],
       "volume": 0.7,
       "loop": false,
@@ -2929,6 +2935,38 @@
       "volume": 0.52,
       "loop": true,
       "note": "通关结局彩蛋（笑脸黄门 / Partygoer）：真实八音盒微降调失真 + 老旧广播带通 + 远距走廊混响，16s 无缝循环，克制、细思极恐"
+    },
+    "entity_screamer_inhale": {
+      "file": [
+        "sfx/entity_screamer_inhale_1.mp3",
+        "sfx/entity_screamer_inhale_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/breathless-man-s1103.html",
+        "https://bigsoundbank.com/breathless-woman-s1345.html",
+        "https://opengameart.org/content/80-cc0-creature-sfx"
+      ],
+      "sourceTitle": [
+        "Breathless Man (s1103) + Creature Throat Rasp (roar_01)",
+        "Breathless Woman (s1345) + Creature Throat Rasp (roar_02)"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck / OpenGameArt"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.881,
+        1.881
+      ],
+      "peakDbfs": [
+        -2.8,
+        -2.7
+      ],
+      "volume": 0.88,
+      "loop": false,
+      "note": "v4.1 尖叫者（ent-screamer-1）1.85s 蓄力前摇：真实 CC0 干涩急促人声倒吸气叠加喉咙撕裂震颤，后半段渐强紧扣爆发瞬间，支持中途 0.06s 防爆音取消"
     }
   },
   "aliases": {
@@ -3060,5 +3098,8 @@
       "license": "CC0 1.0"
     }
   ],
-  "mixConfig": "level0-audio-mix.json"
+  "mixConfig": {
+    "level0": "level0-audio-mix.json",
+    "level2Lab": "level2-lab-audio-mix.json"
+  }
 }

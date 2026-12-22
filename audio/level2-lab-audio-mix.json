@@ -1,5 +1,5 @@
 {
-  "version": "4.0",
+  "version": "4.1",
   "game": "Backroom X",
   "level": "Level 2 - Laboratory",
   "description": "第二关「实验室」全套动态音频混音参数：通风/冷库底噪与仪器微滴答、猎犬/石像/尖叫的人 3 实体空间化、6s 全图尖叫 Debuff、32m+ 信号弹吸引、西侧监控室 4 段精确时间轴、75s 逃生门通电递增高潮与笑脸黄门结局彩蛋",
@@ -51,14 +51,14 @@
     "lab_explore": {
       "manifestKey": "lab_explore",
       "targetGain": 0.72,
-      "crossfadeInSec": 3.0,
+      "crossfadeInSec": 3,
       "crossfadeOutSec": 2.5
     },
     "lab_chase": {
       "manifestKey": "lab_chase",
       "targetGain": 0.85,
       "crossfadeInSec": 0.35,
-      "holdAfterEscapeSec": 6.0,
+      "holdAfterEscapeSec": 6,
       "releaseToExploreSec": 2.5
     },
     "lab_escape_75s": {
@@ -74,7 +74,7 @@
       "bus": "amb",
       "loop": true,
       "baseGain": 0.5,
-      "fadeInSec": 2.0,
+      "fadeInSec": 2,
       "duckDuringCctvGain": 0.18,
       "duckDuringEndingGain": 0.0001
     },
@@ -82,8 +82,8 @@
       "manifestKey": "env_lab_instrument_tick",
       "bus": "sfxEnv",
       "intervalSecRange": [
-        6.0,
-        18.0
+        6,
+        18
       ],
       "gainRange": [
         0.18,
@@ -107,7 +107,7 @@
   },
   "entitySpatialProfiles": {
     "hound": {
-      "audibleRadiusMeters": 24.0,
+      "audibleRadiusMeters": 24,
       "maxGainRadiusMeters": 2.5,
       "rolloffModel": "exponential",
       "lowpassNearHz": 16000,
@@ -125,7 +125,7 @@
         "growl": {
           "manifestKey": "entity_hound_growl",
           "gain": 0.75,
-          "cooldownSec": 4.0
+          "cooldownSec": 4
         },
         "pounce": {
           "manifestKey": "entity_hound_pounce",
@@ -139,7 +139,7 @@
       }
     },
     "statue": {
-      "audibleRadiusMeters": 28.0,
+      "audibleRadiusMeters": 28,
       "maxGainRadiusMeters": 3.5,
       "rolloffModel": "linear_heavy_sub",
       "lowpassNearHz": 12000,
@@ -162,8 +162,8 @@
       }
     },
     "screamer": {
-      "audibleRadiusMeters": 22.0,
-      "maxGainRadiusMeters": 3.0,
+      "audibleRadiusMeters": 22,
+      "maxGainRadiusMeters": 3,
       "rolloffModel": "exponential",
       "lowpassNearHz": 14000,
       "lowpassFarHz": 850,
@@ -179,59 +179,82 @@
         },
         "globalScream": {
           "manifestKey": "entity_screamer_global_scream",
-          "gain": 0.84,
-          "bypassDistanceAttenuation": true
+          "gain": 0.92,
+          "bypassDistanceAttenuation": false,
+          "acousticModule": "screamer-webaudio-dsp.ts#playGlobalScream"
+        },
+        "inhale": {
+          "manifestKey": "entity_screamer_inhale",
+          "gain": 0.88,
+          "durationSec": 1.85,
+          "cancelFadeSec": 0.06
         }
       }
     }
   },
   "screamerGlobalDebuffCurve": {
-    "description": "尖叫的人触发全图穿透性尖叫 + 6.0 秒全图减速/视野受限期间的压迫与耳鸣动态曲线",
+    "description": "v4.1 尖叫者（ent-screamer-1）1.85s 蓄力前摇 + 穿透性尖叫爆发 + 6.0s 高频耳鸣与环境/BGM 总线闷耳听觉剥夺曲线（对齐 screamer-webaudio-dsp.ts）",
+    "inhaleSfxKey": "entity_screamer_inhale",
     "triggerSfxKey": "entity_screamer_global_scream",
     "debuffLoopKey": "sfx_screamer_debuff_loop",
-    "totalDebuffDurationSec": 6.0,
+    "totalDebuffDurationSec": 6,
+    "recoveryRampSec": 1.5,
     "timeline": [
       {
-        "atSec": 0.0,
-        "action": "play_global_scream",
-        "gain": 0.84,
-        "duckBgmTo": 0.35,
-        "duckAmbTo": 0.25,
-        "rampSec": 0.06
+        "atSec": -1.85,
+        "action": "play_inhale_windup",
+        "manifestKey": "entity_screamer_inhale",
+        "gainRamp": [
+          0.28,
+          0.95
+        ],
+        "highshelf2800HzDbRamp": [
+          -4,
+          5
+        ],
+        "throatPeak1100HzDb": 4.5,
+        "cancelFadeSec": 0.06
       },
       {
-        "atSec": 0.25,
+        "atSec": 0,
+        "action": "play_global_scream_and_trigger_debuff",
+        "manifestKey": "entity_screamer_global_scream",
+        "gain": 0.92,
+        "duckEnvAndBgmBusGainTo": 0.3,
+        "duckEnvAndBgmLowpassHz": 420,
+        "duckAttackSec": 0.08,
+        "tinnitusPrimaryHz": 4850,
+        "tinnitusHarmonicHz": 6120,
+        "tinnitusVibratoHz": 4.5,
+        "tinnitusMaxPeakDbfs": -14
+      },
+      {
+        "atSec": 0.05,
         "action": "start_debuff_loop",
-        "targetGain": 0.62,
-        "fadeInSec": 0.45,
-        "sfxEnvLowpassHz": 650,
-        "sfxEntityLowpassHz": 900
+        "manifestKey": "sfx_screamer_debuff_loop",
+        "targetGain": 0.68,
+        "fadeInSec": 0.25
       },
       {
-        "atSec": 4.2,
-        "action": "begin_debuff_recovery",
-        "debuffLoopGain": 0.3,
-        "sfxEnvLowpassHz": 2800,
-        "rampSec": 1.2
+        "atSec": 4.5,
+        "action": "begin_smooth_recovery",
+        "recoveryRampSec": 1.5,
+        "restoreEnvAndBgmBusGainTo": 1,
+        "restoreEnvAndBgmLowpassHz": 18000,
+        "fadeOutTinnitusAndLoopTo": 0.0001
       },
       {
-        "atSec": 6.0,
-        "action": "end_debuff",
-        "debuffLoopGain": 0.0001,
-        "stopLoopAfterSec": 0.6,
-        "restoreBgmGain": 0.78,
-        "restoreAmbGain": 0.68,
-        "restoreLowpassHz": 18000,
-        "rampSec": 0.8
+        "atSec": 6,
+        "action": "end_debuff_and_release_nodes"
       }
     ]
   },
   "flareDecoySpatialProfile": {
     "fireSfxKey": "item_flaregun_fire",
     "burnLoopKey": "item_flare_burn_loop",
-    "attractRadiusMeters": 36.0,
-    "audibleRadiusMeters": 34.0,
-    "maxGainRadiusMeters": 3.0,
+    "attractRadiusMeters": 36,
+    "audibleRadiusMeters": 34,
+    "maxGainRadiusMeters": 3,
     "burnLoopGain": 0.74,
     "fadeInSec": 0.15,
     "fadeOutSec": 0.8,
@@ -247,7 +270,7 @@
     "segments": [
       {
         "index": 1,
-        "atSec": 0.0,
+        "atSec": 0,
         "manifestKey": "lab_cctv_start",
         "durationSec": 1.829,
         "gain": 0.76,
@@ -265,7 +288,7 @@
         "index": 3,
         "atSec": 4.65,
         "manifestKey": "lab_cctv_static_2s",
-        "durationSec": 2.0,
+        "durationSec": 2,
         "gain": 0.68,
         "note": "精确 2.0s 无信号雪花白噪（峰值 <= -4 dBFS）"
       },
@@ -287,24 +310,24 @@
     "alarmLoopKey": "lab_escape_alarm_loop",
     "bgmKey": "lab_escape_75s",
     "doorReleaseSfxKey": "lab_escape_door_release",
-    "totalCountdownSec": 75.0,
+    "totalCountdownSec": 75,
     "phases": [
       {
         "phase": "0_to_45s_power_up",
-        "startSec": 0.0,
-        "endSec": 45.0,
+        "startSec": 0,
+        "endSec": 45,
         "bgmGainStart": 0.58,
         "bgmGainEnd": 0.76,
         "alarmLoopGainStart": 0.36,
         "alarmLoopGainEnd": 0.56,
         "alarmLowpassHzStart": 1100,
         "alarmLowpassHzEnd": 1900,
-        "alarmPlaybackRate": 1.0
+        "alarmPlaybackRate": 1
       },
       {
         "phase": "45_to_65s_escalate",
-        "startSec": 45.0,
-        "endSec": 65.0,
+        "startSec": 45,
+        "endSec": 65,
         "bgmGainStart": 0.76,
         "bgmGainEnd": 0.88,
         "alarmLoopGainStart": 0.56,
@@ -315,8 +338,8 @@
       },
       {
         "phase": "65_to_75s_climax",
-        "startSec": 65.0,
-        "endSec": 75.0,
+        "startSec": 65,
+        "endSec": 75,
         "bgmGainStart": 0.88,
         "bgmGainEnd": 0.96,
         "alarmLoopGainStart": 0.74,
@@ -327,7 +350,7 @@
       },
       {
         "phase": "75s_door_release",
-        "atSec": 75.0,
+        "atSec": 75,
         "stopAlarmFadeSec": 0.35,
         "playDoorReleaseKey": "lab_escape_door_release",
         "doorReleaseGain": 0.92,
@@ -341,7 +364,7 @@
     "manifestKey": "lab_ending_partygoer_box",
     "bus": "sfxEvent",
     "loop": true,
-    "triggerStartDistanceMeters": 18.0,
+    "triggerStartDistanceMeters": 18,
     "fullPresenceDistanceMeters": 3.5,
     "musicBoxGainCurve": {
       "at18m": 0.0001,
@@ -354,11 +377,129 @@
       "at3_5m": 3800
     },
     "environmentSilenceCurve": {
-      "at18mBgmAndAmbScale": 1.0,
+      "at18mBgmAndAmbScale": 1,
       "at10mBgmAndAmbScale": 0.25,
       "at5mBgmAndAmbScale": 0.0001,
-      "muteAllEntitiesAtMeters": 8.0,
+      "muteAllEntitiesAtMeters": 8,
       "rampTauSec": 0.35
+    }
+  },
+  "screamerAcousticV41": {
+    "dspModule": "/workspace/backrooms-spec/screamer-webaudio-dsp.ts",
+    "inhale": {
+      "manifestKey": "entity_screamer_inhale",
+      "durationSec": 1.85,
+      "startGain": 0.28,
+      "endGain": 0.95,
+      "highshelfFreqHz": 2800,
+      "highshelfStartDb": -4,
+      "highshelfEndDb": 5,
+      "throatPeakFreqHz": 1100,
+      "throatPeakQ": 2.2,
+      "throatPeakDb": 4.5,
+      "cancelFadeSec": 0.06
+    },
+    "globalScream": {
+      "manifestKey": "entity_screamer_global_scream",
+      "formantBands": [
+        {
+          "frequencyHz": 900,
+          "q": 4.5,
+          "gainLinear": 0.85
+        },
+        {
+          "frequencyHz": 2400,
+          "q": 5.2,
+          "gainLinear": 1
+        },
+        {
+          "frequencyHz": 3600,
+          "q": 6,
+          "gainLinear": 0.78
+        }
+      ],
+      "formantParallelWetGain": 0.42,
+      "softClipCurve": "tanh",
+      "softClipDrive": 2.6,
+      "subImpact": {
+        "startFreqHz": 110,
+        "endFreqHz": 60,
+        "pitchDropSec": 0.32,
+        "attackSec": 0.018,
+        "holdSec": 0.24,
+        "releaseSec": 1.15,
+        "baseGain": 0.48
+      },
+      "corridorReverb": {
+        "tapDelaysSec": [
+          0.044,
+          0.091,
+          0.158,
+          0.246
+        ],
+        "tapGains": [
+          0.46,
+          0.36,
+          0.26,
+          0.18
+        ],
+        "feedbackGain": 0.34,
+        "dampingLowpassHz": 3400,
+        "tailDurationSec": 1.65
+      }
+    },
+    "acousticTiers": {
+      "near_direct": {
+        "condition": "distanceMeters < 8.0 && wallCount === 0 && !playerInCrawlspace",
+        "lowpassHz": 12500,
+        "presenceDbAt3200Hz": 4.5,
+        "subBoostDbAt80Hz": 1.5,
+        "subGain": 1,
+        "dryGain": 1,
+        "reverbWet": 0.25
+      },
+      "mid_far_through_wall": {
+        "condition": "(distanceMeters >= 8.0 || wallCount >= 1) && !playerInCrawlspace",
+        "lowpassFormulaHz": "max(380, 1100 - max(1, wallCount) * 240)",
+        "presenceDbAt3200Hz": -2,
+        "subBoostDbAt80Hz": 6,
+        "subGain": 1.15,
+        "dryGain": 0.78,
+        "reverbWet": 0.42
+      },
+      "inside_crawlspace": {
+        "condition": "playerInCrawlspace === true",
+        "lowpassHz": 1150,
+        "tubeResonanceFreqHz": 360,
+        "tubeResonanceQ": 3,
+        "tubeResonanceDb": 5.5,
+        "echoDelaysSec": [
+          0.062,
+          0.118
+        ],
+        "echoFeedback": 0.38,
+        "subGain": 0.92,
+        "dryGain": 0.82,
+        "reverbWet": 0.32
+      }
+    },
+    "postHitDebuff": {
+      "manifestKey": "sfx_screamer_debuff_loop",
+      "durationSec": 6,
+      "recoveryRampSec": 1.5,
+      "tinnitusPrimaryHz": 4850,
+      "tinnitusHarmonicHz": 6120,
+      "tinnitusVibratoHz": 4.5,
+      "tinnitusVibratoDepthHz": 18,
+      "tinnitusPrimaryPeakGain": 0.145,
+      "tinnitusHarmonicPeakGain": 0.055,
+      "tinnitusMaxCeilingDbfs": -14,
+      "debuffLoopGain": 0.68,
+      "duckAttackSec": 0.08,
+      "duckLowpassHz": 420,
+      "duckBusGain": 0.3,
+      "restoreLowpassHz": 18000,
+      "restoreBusGain": 1
     }
   }
 }
