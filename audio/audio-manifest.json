@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "4.0",
   "game": "Backroom X",
   "baseDir": "/audio",
   "assetRoot": "/workspace/backrooms-spec/audio-assets",
@@ -83,6 +83,42 @@
       "volume": 0.8,
       "loop": false,
       "note": "平行时空转场，黑屏静默 1.5s 后 3s 淡入"
+    },
+    "lab_explore": {
+      "file": "bgm/bgm_lab_explore.mp3",
+      "title": "Night Cave",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20Cave.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 110.237,
+      "peakDbfs": -2.5,
+      "volume": 0.72,
+      "loop": true,
+      "note": "第二关「实验室」常态探索 BGM：冷峻、潮湿、空旷的地下科研压抑感（区别于 Level 0 的 Oppressive Gloom），3s 等功率交叉淡化"
+    },
+    "lab_chase": {
+      "file": "bgm/bgm_lab_chase.mp3",
+      "title": "Anxiety",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Anxiety.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 110.916,
+      "peakDbfs": -2.7,
+      "volume": 0.85,
+      "loop": true,
+      "note": "第二关「实验室」狭长走廊高压追逐 BGM，0.35s 极速切入，脱战后维持 6s 高压再经 2.5s 回落"
+    },
+    "lab_escape_75s": {
+      "file": "bgm/bgm_lab_escape_75s.mp3",
+      "title": "Interloper",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 262.687,
+      "peakDbfs": -2.7,
+      "volume": 0.88,
+      "loop": true,
+      "note": "第二关主逃生门 75 秒通电开启倒计时高潮递增压迫 BGM，配合 level2-lab-audio-mix.json escapeDoor75sCurve 分段推升"
     }
   },
   "amb": {
@@ -93,10 +129,71 @@
       "sourceTitle": "Neon or Transformer #1",
       "author": "Joseph SARDIN / BigSoundBank",
       "license": "CC0 1.0",
-      "durationSec": 9.352,
+      "durationSec": 7.8,
+      "volume": 0.48,
+      "loop": true,
+      "note": "常驻荧光灯/镇流器电流嗡鸣底噪，1.5s 等功率无缝循环，去直流偏置，-23.1 LUFS"
+    },
+    "amb_level0_roomtone": {
+      "file": "amb/amb_level0_roomtone.mp3",
+      "group": "amb",
+      "sourceUrl": "https://opengameart.org/content/100-cc0-sfx-2",
+      "sourceTitle": "100 CC0 SFX #2 (sfx100v2_loop_ambient_04)",
+      "author": "rubberduck",
+      "license": "CC0 1.0",
+      "durationSec": 8.5,
+      "volume": 0.42,
+      "loop": true,
+      "note": "Level 0 极低频潮湿空房间底噪层（<320Hz 低通，1.5s 无缝循环，-25.9 LUFS），与荧光灯底噪双轨叠加"
+    },
+    "amb_sub_tension_loop": {
+      "file": "amb/amb_sub_tension_loop.mp3",
+      "group": "amb",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unseen%20Horrors.mp3",
+      "sourceTitle": "Unseen Horrors (sub-bass excerpt <165Hz)",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 10,
+      "volume": 0.65,
+      "loop": true,
+      "note": "实体逼近/追击/「生死一线」动态低音压迫层（取自真实暗黑管弦录音 <165Hz 低通，2.0s 无缝循环，-20.2 LUFS）"
+    },
+    "amb_menu_poster_bed": {
+      "file": "amb/amb_menu_poster_bed.mp3",
+      "group": "menu",
+      "sourceUrl": [
+        "https://bigsoundbank.com/apartment-closed-window-s2387.html",
+        "https://bigsoundbank.com/disque-vinyle-s2547.html"
+      ],
+      "sourceTitle": [
+        "Apartment (Closed Window)",
+        "Vinyl Record (Subtle Noise Bed)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 8.046,
+      "volume": 0.36,
+      "loop": true,
+      "note": "主页面常驻冷峻空房间+极轻微模拟胶片底噪无缝循环（去直流偏置，约 -24 LUFS，克制不吵耳）"
+    },
+    "amb_lab_ventilation": {
+      "file": "amb/amb_lab_ventilation.mp3",
+      "group": "amb",
+      "sourceUrl": [
+        "https://bigsoundbank.com/refrigeration-unit-s3597.html",
+        "https://bigsoundbank.com/ventilation-5-s3598.html"
+      ],
+      "sourceTitle": [
+        "Refrigeration Unit (s3597)",
+        "Ventilation #5 (s3598)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 18.051,
+      "peakDbfs": -9.6,
       "volume": 0.5,
       "loop": true,
-      "note": "常驻荧光灯/镇流器电流嗡鸣底噪，循环"
+      "note": "第二关地下实验室通风管道与冷库低频嗡鸣，18s 无缝循环，-23 LUFS，去直流偏置，与 Level 0 荧光灯底噪完全区分"
     }
   },
   "sfx": {
@@ -276,7 +373,7 @@
         1.28,
         1.332
       ],
-      "volume": 1.0,
+      "volume": 1,
       "loop": false,
       "note": "0.35s 扑击前摇刺耳嘶吼/跳杀尖啸",
       "variants": 2
@@ -513,7 +610,7 @@
         2.064,
         2.168
       ],
-      "volume": 1.0,
+      "volume": 1,
       "loop": false,
       "note": "室内封闭空间回响枪声：真实枪声 + 短回声，带回响尾",
       "variants": 3
@@ -1802,7 +1899,7 @@
         2.038,
         0.313
       ],
-      "volume": 1.0,
+      "volume": 1,
       "loop": false,
       "note": "重击",
       "variants": 3
@@ -1858,9 +1955,980 @@
       "author": "Tabasco",
       "license": "CC0 1.0",
       "durationSec": 2.22,
-      "volume": 1.0,
+      "volume": 1,
       "loop": false,
       "note": "剧情杀前置：有余弹时最后失真枪声（低通 2.5kHz + 回响）"
+    },
+    "env_light_micro_buzz": {
+      "file": [
+        "sfx/env_light_micro_buzz_1.mp3",
+        "sfx/env_light_micro_buzz_2.mp3",
+        "sfx/env_light_micro_buzz_3.mp3"
+      ],
+      "group": "light",
+      "sourceUrl": [
+        "https://bigsoundbank.com/sound-s2145.html",
+        "https://bigsoundbank.com/sound-s2146.html",
+        "https://bigsoundbank.com/sound-s2119.html"
+      ],
+      "sourceTitle": [
+        "Flashing Light Bulb #3",
+        "Flashing Light Bulb #4",
+        "Neon or Transformer #2 (micro swell)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.642,
+        0.85,
+        0.58
+      ],
+      "volume": 0.28,
+      "loop": false,
+      "note": "偶发微弱镇流器滋滋声/电流抖动（3 变体），建议每 8~22s 随机空间定位触发，区别于剧烈闪烁 env_light_flicker",
+      "variants": 3
+    },
+    "sfx_adrenaline_breath_loop": {
+      "file": "sfx/sfx_adrenaline_breath_loop.mp3",
+      "group": "player",
+      "sourceUrl": "https://bigsoundbank.com/breathless-man-s1103.html",
+      "sourceTitle": "Breathless Man (4.0s-11.2s tense rapid loop)",
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 6.4,
+      "volume": 0.55,
+      "loop": true,
+      "note": "追击与「生死一线」专用紧绷急促呼吸无缝循环（与 player_panting_stop 同源人声，脱战可无缝衔接）",
+      "variants": 1
+    },
+    "sfx_adrenaline_trigger": {
+      "file": "sfx/sfx_adrenaline_trigger.mp3",
+      "group": "status",
+      "sourceUrl": "https://opengameart.org/content/various-sound-effects-0",
+      "sourceTitle": "Various Sound Effects (snd_ambient_impact1 lowpass)",
+      "author": "Spring",
+      "license": "CC0 1.0",
+      "durationSec": 0.72,
+      "volume": 0.42,
+      "loop": false,
+      "note": "「生死一线」首次触发瞬间的极轻微低频听觉锁定脉冲（<220Hz，无 UI 电子音）",
+      "variants": 1
+    },
+    "ui_menu_poster_transition": {
+      "file": [
+        "sfx/ui_menu_poster_transition_1.mp3",
+        "sfx/ui_menu_poster_transition_2.mp3"
+      ],
+      "group": "menu",
+      "sourceUrl": [
+        "https://bigsoundbank.com/disque-vinyl-debut-s0587.html",
+        "https://bigsoundbank.com/8mm-projector-1-s2823.html"
+      ],
+      "sourceTitle": [
+        "Vinyl Record Start",
+        "8mm Projector #1"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.593,
+        1.829
+      ],
+      "volume": 0.32,
+      "loop": false,
+      "note": "主页面海报缓慢切换时的微妙胶片/空间转场质感（1.59s / 1.83s，高频收敛柔和）",
+      "variants": 2
+    },
+    "item_wirebox_throw": {
+      "file": [
+        "sfx/item_wirebox_throw_1.mp3",
+        "sfx/item_wirebox_throw_2.mp3"
+      ],
+      "group": "wirebox",
+      "sourceUrl": [
+        "https://opengameart.org/content/100-cc0-sfx-2",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://opengameart.org/content/metal-interactions"
+      ],
+      "sourceTitle": [
+        "100 CC0 SFX #2 (air_03) + metal_spring_01",
+        "metal_swing1"
+      ],
+      "author": [
+        "rubberduck",
+        "AntumDeluge"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.392,
+        0.47
+      ],
+      "volume": 0.62,
+      "loop": false,
+      "note": "铁丝盒诱饵投掷出手前摇/挥动+轻金属晃动声",
+      "variants": 2
+    },
+    "item_wirebox_land": {
+      "file": [
+        "sfx/item_wirebox_land_1.mp3",
+        "sfx/item_wirebox_land_2.mp3"
+      ],
+      "group": "wirebox",
+      "sourceUrl": [
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://bigsoundbank.com/metal-trash-can-s1266.html"
+      ],
+      "sourceTitle": [
+        "metal_falling_02 + Metal Trash Can",
+        "Metal Trash Can + metal_sheet_03"
+      ],
+      "author": [
+        "rubberduck",
+        "Joseph SARDIN / BigSoundBank"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.784,
+        0.888
+      ],
+      "volume": 0.84,
+      "loop": false,
+      "note": "铁丝盒落地金属盒碰撞声（清脆且带盒体空腔共鸣）",
+      "variants": 2
+    },
+    "item_wirebox_noise_loop": {
+      "file": "sfx/item_wirebox_noise_loop.mp3",
+      "group": "wirebox",
+      "sourceUrl": [
+        "https://bigsoundbank.com/large-spring-s0206.html",
+        "https://bigsoundbank.com/spring-handle-electric-fence-s0622.html",
+        "https://opengameart.org/content/31-pings-and-metal-filing-sounds"
+      ],
+      "sourceTitle": [
+        "Large Spring",
+        "Spring Handle Electric Fence",
+        "pings and scrapes #21"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "bart"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": 4.049,
+      "volume": 0.82,
+      "loop": true,
+      "note": "铁丝盒落地后持续 5 秒的金属震颤+高频铁丝刮擦无缝循环（32m 吸引与屏蔽听觉压迫感，峰值严格 <= -2.0 dBFS）",
+      "variants": 1
+    },
+    "item_wirebox_destroy": {
+      "file": [
+        "sfx/item_wirebox_destroy_1.mp3",
+        "sfx/item_wirebox_destroy_2.mp3"
+      ],
+      "group": "wirebox",
+      "sourceUrl": [
+        "https://bigsoundbank.com/can-that-are-crushed-s0118.html",
+        "https://bigsoundbank.com/metal-trash-can-s1266.html",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+        "https://bigsoundbank.com/large-spring-s0206.html"
+      ],
+      "sourceTitle": [
+        "Can Crushed + Metal Trash Can + metal_spring_02",
+        "Can Crushed + metal_hit_02 + Large Spring"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.993,
+        1.123
+      ],
+      "volume": 0.92,
+      "loop": false,
+      "note": "实体摧毁铁丝盒独立音效（金属盒砸扁/撕裂/铁丝崩断，配合 15ms 骤停噪音循环实现戛然而止冲击）",
+      "variants": 2
+    },
+    "item_potent_almond_sip": {
+      "file": [
+        "sfx/item_potent_almond_sip_1.mp3",
+        "sfx/item_potent_almond_sip_2.mp3"
+      ],
+      "group": "potent_almond",
+      "sourceUrl": [
+        "https://opengameart.org/content/liquid-bottle-drink-set",
+        "https://opengameart.org/content/liquid-bottle-drink-set"
+      ],
+      "sourceTitle": [
+        "bottle-open-01 + swallow-01",
+        "bottle-open-04 + swallow-02"
+      ],
+      "author": "qubodup",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.784,
+        1.176
+      ],
+      "volume": 0.68,
+      "loop": false,
+      "note": "强效杏仁水短按饮用：开盖+小口吞咽声",
+      "variants": 2
+    },
+    "item_potent_almond_refresh": {
+      "file": "sfx/item_potent_almond_refresh.mp3",
+      "group": "potent_almond",
+      "sourceUrl": "https://bigsoundbank.com/sigh-by-the-mouth-s1405.html",
+      "sourceTitle": "Sigh by the Mouth (soft relief exhale)",
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 0.993,
+      "volume": 0.56,
+      "loop": false,
+      "note": "强效杏仁水短按饮用后轻度提神回息声（自然克制）",
+      "variants": 1
+    },
+    "item_potent_almond_gulp": {
+      "file": "sfx/item_potent_almond_gulp.mp3",
+      "group": "potent_almond",
+      "sourceUrl": "https://bigsoundbank.com/drink-from-the-gourd-3-s3249.html",
+      "sourceTitle": "Drink from the Gourd #3",
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 1.593,
+      "volume": 0.78,
+      "loop": false,
+      "note": "强效杏仁水长按猛喝一口：连续大口灌饮吞咽声",
+      "variants": 1
+    },
+    "item_potent_almond_boost": {
+      "file": "sfx/item_potent_almond_boost.mp3",
+      "group": "potent_almond",
+      "sourceUrl": [
+        "https://bigsoundbank.com/man-breathing-s2195.html",
+        "https://bigsoundbank.com/heartbeat-3-s0770.html"
+      ],
+      "sourceTitle": [
+        "Man Breathing (sharp adrenaline inhale)",
+        "Heartbeat #3 (<220Hz visceral pulse)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 1.097,
+      "volume": 0.76,
+      "loop": false,
+      "note": "强效杏仁水长按强烈肾上腺素提速声（真实冲刺吸气+低频心跳脉冲，无电子科幻音）",
+      "variants": 1
+    },
+    "item_potent_almond_fatigue": {
+      "file": "sfx/item_potent_almond_fatigue.mp3",
+      "group": "potent_almond",
+      "sourceUrl": [
+        "https://bigsoundbank.com/sigh-by-the-mouth-s1405.html",
+        "https://bigsoundbank.com/breathless-man-s1103.html"
+      ],
+      "sourceTitle": [
+        "Sigh by the Mouth (heavy exhausted exhale)",
+        "Breathless Man (low-passed pant)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 1.463,
+      "volume": 0.74,
+      "loop": false,
+      "note": "强效杏仁水提速 3 秒后进入 1 秒减速疲劳期的沉重喘息+低频泄力反馈",
+      "variants": 1
+    },
+    "item_potent_almond_cooldown": {
+      "file": [
+        "sfx/item_potent_almond_cooldown_1.mp3",
+        "sfx/item_potent_almond_cooldown_2.mp3"
+      ],
+      "group": "potent_almond",
+      "sourceUrl": [
+        "https://opengameart.org/content/liquid-bottle-drink-set",
+        "https://bigsoundbank.com/knock-on-a-light-door-s0374.html"
+      ],
+      "sourceTitle": [
+        "bottle-close-01 (damped cap tap)",
+        "Knock on a Light Door (muted hollow tap)"
+      ],
+      "author": [
+        "qubodup",
+        "Joseph SARDIN / BigSoundBank"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.235,
+        0.287
+      ],
+      "volume": 0.44,
+      "loop": false,
+      "note": "强效杏仁水冷却提示（克制非电子音：闷敲瓶盖/阻尼轻磕声）",
+      "variants": 2
+    },
+    "ui_hotbar_switch": {
+      "file": [
+        "sfx/ui_hotbar_switch_1.mp3",
+        "sfx/ui_hotbar_switch_2.mp3",
+        "sfx/ui_hotbar_switch_3.mp3"
+      ],
+      "group": "ui",
+      "sourceUrl": [
+        "https://bigsoundbank.com/microphone-switch-1-s2026.html",
+        "https://bigsoundbank.com/microphone-switch-2-s2027.html",
+        "https://bigsoundbank.com/microphone-switch-3-s2028.html"
+      ],
+      "sourceTitle": [
+        "Microphone Switch #1",
+        "Microphone Switch #2",
+        "Microphone Switch #3"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.157,
+        0.157,
+        0.183
+      ],
+      "volume": 0.34,
+      "loop": false,
+      "note": "3 格物品栏切换低沉克制机械阻尼微咔哒（<2.6kHz 高音收敛）",
+      "variants": 3
+    },
+    "ui_talent_refund_one": {
+      "file": [
+        "sfx/ui_talent_refund_one_1.mp3",
+        "sfx/ui_talent_refund_one_2.mp3"
+      ],
+      "group": "ui",
+      "sourceUrl": [
+        "https://bigsoundbank.com/switch-5-s0321.html",
+        "https://bigsoundbank.com/electric-switch-2-s0052.html"
+      ],
+      "sourceTitle": [
+        "Switch #5 (unlatch)",
+        "Electric Switch #2 (step-back)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.261,
+        0.287
+      ],
+      "volume": 0.48,
+      "loop": false,
+      "note": "天赋单点退还声（低沉倒退/回扣机械音，与加点清晰区分）",
+      "variants": 2
+    },
+    "ui_talent_refund_all": {
+      "file": "sfx/ui_talent_refund_all.mp3",
+      "group": "ui",
+      "sourceUrl": "https://bigsoundbank.com/industrial-switch-3-s3063.html",
+      "sourceTitle": "Industrial Switch #3 (heavy mechanical reset)",
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 0.653,
+      "volume": 0.62,
+      "loop": false,
+      "note": "整支天赋清除声（沉稳机械释放/合闸复位感）",
+      "variants": 1
+    },
+    "entity_call_reinforce": {
+      "file": [
+        "sfx/entity_call_reinforce_1.mp3",
+        "sfx/entity_call_reinforce_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://opengameart.org/content/ghost-monster-voice-moaning-growling",
+        "https://opengameart.org/content/80-cc0-creature-sfx"
+      ],
+      "sourceTitle": [
+        "Ghost/Monster voice moaning/growling (qubodup-GhostMoan01)",
+        "80 CC0 creature SFX (monster_04)"
+      ],
+      "author": [
+        "qubodup",
+        "rubberduck"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        2.638,
+        2.534
+      ],
+      "peakDbfs": [
+        -5.8,
+        -5.1
+      ],
+      "volume": 0.63,
+      "loop": false,
+      "note": "实体发现玩家呼叫支援：真实录音降调+低中频塑形+走廊回荡尾韵，>3.5kHz 收敛；随机选变体，参数见 level0-audio-mix.json entityCallReinforce"
+    },
+    "env_lab_instrument_tick": {
+      "file": [
+        "sfx/env_lab_instrument_tick_1.mp3",
+        "sfx/env_lab_instrument_tick_2.mp3",
+        "sfx/env_lab_instrument_tick_3.mp3"
+      ],
+      "group": "env",
+      "sourceUrl": [
+        "https://bigsoundbank.com/67-hz-electrocardiogram-s0456.html",
+        "https://bigsoundbank.com/electronic-device-beeps-s0760.html",
+        "https://bigsoundbank.com/electrical-fence-s1252.html"
+      ],
+      "sourceTitle": [
+        "67 Hz Electrocardiogram (s0456)",
+        "Electronic Device Beeps (s0760)",
+        "Electrical Fence Relay (s1252)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.515,
+        1.202,
+        1.411
+      ],
+      "peakDbfs": [
+        -4.9,
+        -15.2,
+        -6.0
+      ],
+      "volume": 0.3,
+      "loop": false,
+      "note": "实验室微弱仪器滴答/冷库继电器/微电流质感，6~18s 随机空间轻触发，克制不吵"
+    },
+    "entity_hound_pawsteps": {
+      "file": [
+        "sfx/entity_hound_pawsteps_1.mp3",
+        "sfx/entity_hound_pawsteps_2.mp3",
+        "sfx/entity_hound_pawsteps_3.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/fast-steps-on-concrete-s1318.html",
+        "https://bigsoundbank.com/fast-steps-on-concrete-s1319.html",
+        "https://bigsoundbank.com/footsteps-on-gravels-2-s1117.html"
+      ],
+      "sourceTitle": [
+        "Fast Steps on Concrete #1 (s1318)",
+        "Fast Steps on Concrete #2 (s1319)",
+        "Footsteps on Gravels #2 (s1117)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.731,
+        0.731,
+        0.784
+      ],
+      "peakDbfs": [
+        -3.4,
+        -3.5,
+        -4.0
+      ],
+      "volume": 0.72,
+      "loop": false,
+      "note": "猎犬（hound）急促抓地爪步声（3 变体随机）"
+    },
+    "entity_hound_growl": {
+      "file": [
+        "sfx/entity_hound_growl_1.mp3",
+        "sfx/entity_hound_growl_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/small-dogs-bark-growl-s1060.html",
+        "https://bigsoundbank.com/growling-cat-1-s1885.html"
+      ],
+      "sourceTitle": [
+        "Dogs Bark & Growl (s1060)",
+        "Growling Feral Snarl (s1885)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        2.821,
+        2.664
+      ],
+      "peakDbfs": [
+        -3.5,
+        -4.3
+      ],
+      "volume": 0.75,
+      "loop": false,
+      "note": "猎犬低沉野兽威胁低吼（降调+走廊尾韵）"
+    },
+    "entity_hound_pounce": {
+      "file": [
+        "sfx/entity_hound_pounce_1.mp3",
+        "sfx/entity_hound_pounce_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://opengameart.org/content/80-cc0-creature-sfx",
+        "https://bigsoundbank.com/small-dogs-bark-growl-2-s1061.html"
+      ],
+      "sourceTitle": [
+        "80 CC0 Creature SFX (barking_01/02, roar_01)",
+        "Dogs Bark & Growl #2 (s1061)"
+      ],
+      "author": [
+        "rubberduck",
+        "Joseph SARDIN / BigSoundBank"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.47,
+        0.549
+      ],
+      "peakDbfs": [
+        -6.0,
+        -5.5
+      ],
+      "volume": 0.85,
+      "loop": false,
+      "note": "猎犬短促凶猛扑击嘶吼"
+    },
+    "entity_hound_flash_stun": {
+      "file": [
+        "sfx/entity_hound_flash_stun_1.mp3",
+        "sfx/entity_hound_flash_stun_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/dogs-barking-and-crying-1-s1544.html",
+        "https://bigsoundbank.com/dogs-barking-and-crying-2-s1545.html"
+      ],
+      "sourceTitle": [
+        "Dogs Barking and Crying #1 (s1544)",
+        "Dogs Barking and Crying #2 (s1545)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        2.299,
+        2.299
+      ],
+      "peakDbfs": [
+        -3.5,
+        -3.5
+      ],
+      "volume": 0.78,
+      "loop": false,
+      "note": "猎犬被手电强光额外长时间眩晕时的尖锐痛苦退缩/呜咽声（>4.5kHz 柔化控峰防刺耳）"
+    },
+    "entity_statue_scrape_step": {
+      "file": [
+        "sfx/entity_statue_scrape_step_1.mp3",
+        "sfx/entity_statue_scrape_step_2.mp3",
+        "sfx/entity_statue_scrape_step_3.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/knife-blade-scraped-on-a-stone-1-s0327.html",
+        "https://bigsoundbank.com/door-slamming-s0103.html"
+      ],
+      "sourceTitle": [
+        "Blade Scraped on Stone (s0327)",
+        "Heavy Slam Thud (s0103)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.437,
+        1.567,
+        1.332
+      ],
+      "peakDbfs": [
+        -2.9,
+        -3.0,
+        -2.9
+      ],
+      "volume": 0.8,
+      "loop": false,
+      "note": "石像（statue）沉重石块拖地摩擦与闷雷般石足重踏（3 变体）"
+    },
+    "entity_statue_heavy_slam": {
+      "file": [
+        "sfx/entity_statue_heavy_slam_1.mp3",
+        "sfx/entity_statue_heavy_slam_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/fall-of-stone-s1022.html",
+        "https://bigsoundbank.com/hammer-fall-on-concrete-s1108.html",
+        "https://bigsoundbank.com/explosion-far-away-s1023.html"
+      ],
+      "sourceTitle": [
+        "Fall of Stone (s1022)",
+        "Hammer Fall on Concrete (s1108)",
+        "Distant Sub Boom (s1023)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        2.038,
+        2.038
+      ],
+      "peakDbfs": [
+        -2.9,
+        -2.9
+      ],
+      "volume": 0.88,
+      "loop": false,
+      "note": "石像宽范围重击闷响（强低频冲击，峰值 <= -2.0 dBFS）"
+    },
+    "entity_screamer_crawl": {
+      "file": [
+        "sfx/entity_screamer_crawl_1.mp3",
+        "sfx/entity_screamer_crawl_2.mp3",
+        "sfx/entity_screamer_crawl_3.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/floor-cloth-s0668.html",
+        "https://bigsoundbank.com/brush-on-concrete-s1107.html",
+        "https://bigsoundbank.com/cloth-s0013.html"
+      ],
+      "sourceTitle": [
+        "Floor Cloth Drag (s0668)",
+        "Brush on Concrete (s1107)",
+        "Cloth Rub (s0013)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.489,
+        1.489,
+        1.489
+      ],
+      "peakDbfs": [
+        -3.9,
+        -4.1,
+        -4.0
+      ],
+      "volume": 0.68,
+      "loop": false,
+      "note": "尖叫的人（screamer）断腿在湿冷地面爬行摩擦拖曳声（3 变体）"
+    },
+    "entity_screamer_global_scream": {
+      "file": [
+        "sfx/entity_screamer_global_scream_1.mp3",
+        "sfx/entity_screamer_global_scream_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://www.freesound.org/people/pushkin/sounds/241591/",
+        "https://www.freesound.org/people/Archeos/sounds/261419/"
+      ],
+      "sourceTitle": [
+        "Annalisa Loeffler Scream #03 (Freesound 241591)",
+        "WomanScream (Freesound 261419)"
+      ],
+      "author": [
+        "pushkin",
+        "Archeos"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        2.56,
+        2.116
+      ],
+      "peakDbfs": [
+        -5.7,
+        -4.9
+      ],
+      "volume": 0.84,
+      "loop": false,
+      "note": "尖叫的人全图穿透性尖叫：带实验室长走廊混响尾韵，>4.5kHz 柔化压限且峰值 <= -2.5 dBFS，绝不刺耳破音"
+    },
+    "sfx_screamer_debuff_loop": {
+      "file": "sfx/sfx_screamer_debuff_loop.mp3",
+      "group": "tension",
+      "sourceUrl": [
+        "https://bigsoundbank.com/2-6-khz-feedback-s3579.html",
+        "https://bigsoundbank.com/boiler-at-the-geofon-s2751.html"
+      ],
+      "sourceTitle": [
+        "2.6 kHz Acoustic Feedback (s3579)",
+        "Boiler at the Geofon Sub-Rumble (s2751)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 6.034,
+      "peakDbfs": -7.3,
+      "volume": 0.6,
+      "loop": true,
+      "note": "伴随 6 秒全图减速/视野受限期间的耳鸣压迫低频循环（6s 无缝循环，-20 LUFS，配合 screamerGlobalDebuffCurve）"
+    },
+    "lab_airlock_open": {
+      "file": "sfx/lab_airlock_open.mp3",
+      "group": "interact",
+      "sourceUrl": [
+        "https://bigsoundbank.com/hisses-loud-short-s1169.html",
+        "https://bigsoundbank.com/automatic-hatch-opening-s1803.html"
+      ],
+      "sourceTitle": [
+        "Loud Short Hiss (s1169)",
+        "Automatic Hatch Opening (s1803)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 2.9,
+      "peakDbfs": -3.5,
+      "volume": 0.8,
+      "loop": false,
+      "note": "气密性闸门泄压嘶声 + 液压重门开启"
+    },
+    "lab_airlock_close": {
+      "file": "sfx/lab_airlock_close.mp3",
+      "group": "interact",
+      "sourceUrl": [
+        "https://bigsoundbank.com/automatic-hatch-closing-s1804.html",
+        "https://bigsoundbank.com/pneumatic-cylinder-small-1-s1491.html",
+        "https://bigsoundbank.com/freezer-closure-s0446.html"
+      ],
+      "sourceTitle": [
+        "Automatic Hatch Closing (s1804)",
+        "Pneumatic Cylinder (s1491)",
+        "Freezer Closure Seal (s0446)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 2.586,
+      "peakDbfs": -3.4,
+      "volume": 0.82,
+      "loop": false,
+      "note": "气密性闸门液压闭合 + 气密锁死重响"
+    },
+    "lab_crawlspace_move": {
+      "file": [
+        "sfx/lab_crawlspace_move_1.mp3",
+        "sfx/lab_crawlspace_move_2.mp3",
+        "sfx/lab_crawlspace_move_3.mp3"
+      ],
+      "group": "player",
+      "sourceUrl": [
+        "https://bigsoundbank.com/cloth-s0013.html",
+        "https://bigsoundbank.com/plastic-ventilation-grille-1-s2440.html"
+      ],
+      "sourceTitle": [
+        "Cloth Friction (s0013)",
+        "Ventilation Grille Scrape (s2440)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.228,
+        1.228,
+        1.228
+      ],
+      "peakDbfs": [
+        -4.0,
+        -4.0,
+        -4.0
+      ],
+      "volume": 0.65,
+      "loop": false,
+      "note": "过人洞/狭小管道钻爬衣物与金属水泥摩擦声（3 变体）"
+    },
+    "item_flaregun_fire": {
+      "file": "sfx/item_flaregun_fire.mp3",
+      "group": "weapon",
+      "sourceUrl": [
+        "https://bigsoundbank.com/fireworks-2-s2672.html",
+        "https://bigsoundbank.com/hisses-loud-short-s1169.html"
+      ],
+      "sourceTitle": [
+        "Pyrotechnic Mortar Launch (s2672)",
+        "Short Ignition Hiss (s1169)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 1.515,
+      "peakDbfs": -3.0,
+      "volume": 0.86,
+      "loop": false,
+      "note": "信号枪发射沉闷爆鸣（与手枪尖锐爆裂声明显区分）"
+    },
+    "item_flare_burn_loop": {
+      "file": "sfx/item_flare_burn_loop.mp3",
+      "group": "item",
+      "sourceUrl": [
+        "https://bigsoundbank.com/blowtorch-s0930.html",
+        "https://bigsoundbank.com/welding-oxyacetylene-s0932.html"
+      ],
+      "sourceTitle": [
+        "Blowtorch Burn (s0930)",
+        "Oxyacetylene Welding Hiss (s0932)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 8.046,
+      "peakDbfs": -3.4,
+      "volume": 0.74,
+      "loop": true,
+      "note": "信号弹强力燃烧化学嘶嘶声（8s 无缝循环，32m+ 强力吸引实体）"
+    },
+    "lab_cctv_start": {
+      "file": "sfx/lab_cctv_start.mp3",
+      "group": "event",
+      "sourceUrl": [
+        "https://bigsoundbank.com/magnetoscope-insertion-vhs-s2690.html",
+        "https://bigsoundbank.com/cassette-player-play-s0565.html"
+      ],
+      "sourceTitle": [
+        "VHS Insertion (s2690)",
+        "Cassette Player Play (s0565)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 1.829,
+      "peakDbfs": -4.3,
+      "volume": 0.76,
+      "loop": false,
+      "note": "西侧监控室录像段 1：老式录像带/CRT 监控启动咔哒与磁头声"
+    },
+    "lab_cctv_cage_tear": {
+      "file": "sfx/lab_cctv_cage_tear.mp3",
+      "group": "event",
+      "sourceUrl": [
+        "https://bigsoundbank.com/fall-2-sheet-steel-bars-1-s1776.html",
+        "https://bigsoundbank.com/iron-bar-falling-1-s0234.html",
+        "https://bigsoundbank.com/grinding-metal-gate-1-s0303.html"
+      ],
+      "sourceTitle": [
+        "Steel Bars Crash (s1776)",
+        "Iron Bar Impact (s0234)",
+        "Grinding Metal Gate (s0303)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 2.978,
+      "peakDbfs": -3.2,
+      "volume": 0.88,
+      "loop": false,
+      "note": "西侧监控室录像段 2：铁笼被巨物猛烈撞击与金属扭曲撕裂声"
+    },
+    "lab_cctv_static_2s": {
+      "file": "sfx/lab_cctv_static_2s.mp3",
+      "group": "event",
+      "sourceUrl": [
+        "https://bigsoundbank.com/crackling-radio-1-s0312.html",
+        "https://bigsoundbank.com/pink-noise-s0432.html"
+      ],
+      "sourceTitle": [
+        "Crackling Radio #1 (s0312)",
+        "Pink Noise Static (s0432)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 2.038,
+      "peakDbfs": -7.1,
+      "volume": 0.68,
+      "loop": false,
+      "note": "西侧监控室录像段 3：精确 2.0s 无信号雪花白噪（真实 CC0 静态噪声，20ms 微淡入淡出，峰值 <= -4 dBFS）"
+    },
+    "lab_cctv_dead_reverb": {
+      "file": "sfx/lab_cctv_dead_reverb.mp3",
+      "group": "event",
+      "sourceUrl": [
+        "https://bigsoundbank.com/electric-transformer-4-s2437.html",
+        "https://bigsoundbank.com/boiler-at-the-geofon-s2751.html"
+      ],
+      "sourceTitle": [
+        "Electric Transformer #4 (s2437)",
+        "Boiler Geofon Cavern Tail (s2751)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 3.03,
+      "peakDbfs": -7.3,
+      "volume": 0.62,
+      "loop": false,
+      "note": "西侧监控室录像段 4：信号恢复后的死寂空旷残响（约 3.0s 渐隐入死寂）"
+    },
+    "lab_escape_keypad": {
+      "file": [
+        "sfx/lab_escape_keypad_1.mp3",
+        "sfx/lab_escape_keypad_2.mp3"
+      ],
+      "group": "interact",
+      "sourceUrl": [
+        "https://bigsoundbank.com/beeps-of-digital-code-s0758.html",
+        "https://bigsoundbank.com/walkie-talkie-keypad-tones-s0590.html"
+      ],
+      "sourceTitle": [
+        "Beeps of Digital Code (s0758)",
+        "Keypad Tones (s0590)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.392,
+        0.392
+      ],
+      "peakDbfs": [
+        -4.0,
+        -4.0
+      ],
+      "volume": 0.7,
+      "loop": false,
+      "note": "实验室主逃生门重型密码键盘按键音（2 变体）"
+    },
+    "lab_escape_alarm_loop": {
+      "file": "sfx/lab_escape_alarm_loop.mp3",
+      "group": "event",
+      "sourceUrl": [
+        "https://bigsoundbank.com/evacuation-alarm-1-s3411.html",
+        "https://bigsoundbank.com/big-diesel-engine-s0967.html"
+      ],
+      "sourceTitle": [
+        "Evacuation Alarm #1 (s3411)",
+        "Big Diesel Engine Rumble (s0967)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 8.046,
+      "peakDbfs": -3.4,
+      "volume": 0.76,
+      "loop": true,
+      "note": "主逃生门合闸通电低沉工业警报 + 重门缓慢启动机械轰鸣（8s 无缝循环，供 75s 倒计时渐强）"
+    },
+    "lab_escape_door_release": {
+      "file": "sfx/lab_escape_door_release.mp3",
+      "group": "event",
+      "sourceUrl": [
+        "https://bigsoundbank.com/pneumatic-brake-released-s1490.html",
+        "https://bigsoundbank.com/hisses-loud-long-s1170.html",
+        "https://bigsoundbank.com/automatic-hatch-opening-s1803.html"
+      ],
+      "sourceTitle": [
+        "Pneumatic Brake Released (s1490)",
+        "Loud Long Steam Hiss (s1170)",
+        "Heavy Hatch Opening (s1803)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 3.605,
+      "peakDbfs": -2.9,
+      "volume": 0.9,
+      "loop": false,
+      "note": "第 75 秒主逃生门彻底开启瞬间的巨型泄压与解锁重响"
+    },
+    "lab_ending_partygoer_box": {
+      "file": "sfx/lab_ending_partygoer_box.mp3",
+      "group": "event",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Music%20Box%20Theme.mp3",
+      "sourceTitle": "Music Box Theme",
+      "author": "Kevin MacLeod",
+      "license": "CC BY 4.0",
+      "durationSec": 16.039,
+      "peakDbfs": -5.3,
+      "volume": 0.52,
+      "loop": true,
+      "note": "通关结局彩蛋（笑脸黄门 / Partygoer）：真实八音盒微降调失真 + 老旧广播带通 + 远距走廊混响，16s 无缝循环，克制、细思极恐"
     }
   },
   "aliases": {
@@ -1991,5 +3059,6 @@
       "author": "zer0_sol",
       "license": "CC0 1.0"
     }
-  ]
+  ],
+  "mixConfig": "level0-audio-mix.json"
 }

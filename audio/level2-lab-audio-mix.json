@@ -1,0 +1,364 @@
+{
+  "version": "4.0",
+  "game": "Backroom X",
+  "level": "Level 2 - Laboratory",
+  "description": "第二关「实验室」全套动态音频混音参数：通风/冷库底噪与仪器微滴答、猎犬/石像/尖叫的人 3 实体空间化、6s 全图尖叫 Debuff、32m+ 信号弹吸引、西侧监控室 4 段精确时间轴、75s 逃生门通电递增高潮与笑脸黄门结局彩蛋",
+  "antiPopDefaults": {
+    "minRampSec": 0.015,
+    "defaultTauSec": 0.08,
+    "crossfadeCurve": "equal_power_cos_sin",
+    "zeroGainFloor": 0.0001,
+    "dcBlockHighpassHz": 25,
+    "masterLimiter": {
+      "thresholdDb": -1.5,
+      "kneeDb": 6,
+      "ratio": 12,
+      "attackSec": 0.003,
+      "releaseSec": 0.08
+    }
+  },
+  "buses": {
+    "bgm": {
+      "defaultGain": 0.78,
+      "defaultLowpassHz": 18000
+    },
+    "amb": {
+      "defaultGain": 0.68,
+      "defaultLowpassHz": 18000
+    },
+    "sfxPlayer": {
+      "defaultGain": 0.9,
+      "defaultLowpassHz": 18000
+    },
+    "sfxEnv": {
+      "defaultGain": 0.85,
+      "defaultLowpassHz": 18000
+    },
+    "sfxEntity": {
+      "defaultGain": 0.92,
+      "defaultLowpassHz": 18000
+    },
+    "sfxEvent": {
+      "defaultGain": 0.92,
+      "defaultLowpassHz": 18000
+    },
+    "sfxTension": {
+      "defaultGain": 0.88,
+      "defaultLowpassHz": 18000
+    }
+  },
+  "bgmStages": {
+    "lab_explore": {
+      "manifestKey": "lab_explore",
+      "targetGain": 0.72,
+      "crossfadeInSec": 3.0,
+      "crossfadeOutSec": 2.5
+    },
+    "lab_chase": {
+      "manifestKey": "lab_chase",
+      "targetGain": 0.85,
+      "crossfadeInSec": 0.35,
+      "holdAfterEscapeSec": 6.0,
+      "releaseToExploreSec": 2.5
+    },
+    "lab_escape_75s": {
+      "manifestKey": "lab_escape_75s",
+      "targetGain": 0.88,
+      "crossfadeInSec": 1.2,
+      "overridesChaseBgm": true
+    }
+  },
+  "ambientLayers": {
+    "ventilationBed": {
+      "manifestKey": "amb_lab_ventilation",
+      "bus": "amb",
+      "loop": true,
+      "baseGain": 0.5,
+      "fadeInSec": 2.0,
+      "duckDuringCctvGain": 0.18,
+      "duckDuringEndingGain": 0.0001
+    },
+    "instrumentTicks": {
+      "manifestKey": "env_lab_instrument_tick",
+      "bus": "sfxEnv",
+      "intervalSecRange": [
+        6.0,
+        18.0
+      ],
+      "gainRange": [
+        0.18,
+        0.32
+      ],
+      "playbackRateRange": [
+        0.95,
+        1.05
+      ],
+      "spatialPanRange": [
+        -0.75,
+        0.75
+      ],
+      "lowpassHzRange": [
+        1800,
+        4200
+      ],
+      "muteDuringEscape75s": true,
+      "muteDuringEnding": true
+    }
+  },
+  "entitySpatialProfiles": {
+    "hound": {
+      "audibleRadiusMeters": 24.0,
+      "maxGainRadiusMeters": 2.5,
+      "rolloffModel": "exponential",
+      "lowpassNearHz": 16000,
+      "lowpassFarHz": 950,
+      "occludedWallLowpassHz": 700,
+      "sfx": {
+        "pawsteps": {
+          "manifestKey": "entity_hound_pawsteps",
+          "gain": 0.72,
+          "playbackRateJitter": [
+            0.94,
+            1.08
+          ]
+        },
+        "growl": {
+          "manifestKey": "entity_hound_growl",
+          "gain": 0.75,
+          "cooldownSec": 4.0
+        },
+        "pounce": {
+          "manifestKey": "entity_hound_pounce",
+          "gain": 0.85
+        },
+        "flashStun": {
+          "manifestKey": "entity_hound_flash_stun",
+          "gain": 0.78,
+          "note": "手电强光额外长眩晕退缩声，高频已控峰"
+        }
+      }
+    },
+    "statue": {
+      "audibleRadiusMeters": 28.0,
+      "maxGainRadiusMeters": 3.5,
+      "rolloffModel": "linear_heavy_sub",
+      "lowpassNearHz": 12000,
+      "lowpassFarHz": 550,
+      "occludedWallLowpassHz": 420,
+      "sfx": {
+        "scrapeStep": {
+          "manifestKey": "entity_statue_scrape_step",
+          "gain": 0.8,
+          "playbackRateJitter": [
+            0.92,
+            1.04
+          ]
+        },
+        "heavySlam": {
+          "manifestKey": "entity_statue_heavy_slam",
+          "gain": 0.88,
+          "cameraShakeSyncMs": 30
+        }
+      }
+    },
+    "screamer": {
+      "audibleRadiusMeters": 22.0,
+      "maxGainRadiusMeters": 3.0,
+      "rolloffModel": "exponential",
+      "lowpassNearHz": 14000,
+      "lowpassFarHz": 850,
+      "occludedWallLowpassHz": 600,
+      "sfx": {
+        "crawl": {
+          "manifestKey": "entity_screamer_crawl",
+          "gain": 0.68,
+          "playbackRateJitter": [
+            0.93,
+            1.05
+          ]
+        },
+        "globalScream": {
+          "manifestKey": "entity_screamer_global_scream",
+          "gain": 0.84,
+          "bypassDistanceAttenuation": true
+        }
+      }
+    }
+  },
+  "screamerGlobalDebuffCurve": {
+    "description": "尖叫的人触发全图穿透性尖叫 + 6.0 秒全图减速/视野受限期间的压迫与耳鸣动态曲线",
+    "triggerSfxKey": "entity_screamer_global_scream",
+    "debuffLoopKey": "sfx_screamer_debuff_loop",
+    "totalDebuffDurationSec": 6.0,
+    "timeline": [
+      {
+        "atSec": 0.0,
+        "action": "play_global_scream",
+        "gain": 0.84,
+        "duckBgmTo": 0.35,
+        "duckAmbTo": 0.25,
+        "rampSec": 0.06
+      },
+      {
+        "atSec": 0.25,
+        "action": "start_debuff_loop",
+        "targetGain": 0.62,
+        "fadeInSec": 0.45,
+        "sfxEnvLowpassHz": 650,
+        "sfxEntityLowpassHz": 900
+      },
+      {
+        "atSec": 4.2,
+        "action": "begin_debuff_recovery",
+        "debuffLoopGain": 0.3,
+        "sfxEnvLowpassHz": 2800,
+        "rampSec": 1.2
+      },
+      {
+        "atSec": 6.0,
+        "action": "end_debuff",
+        "debuffLoopGain": 0.0001,
+        "stopLoopAfterSec": 0.6,
+        "restoreBgmGain": 0.78,
+        "restoreAmbGain": 0.68,
+        "restoreLowpassHz": 18000,
+        "rampSec": 0.8
+      }
+    ]
+  },
+  "flareDecoySpatialProfile": {
+    "fireSfxKey": "item_flaregun_fire",
+    "burnLoopKey": "item_flare_burn_loop",
+    "attractRadiusMeters": 36.0,
+    "audibleRadiusMeters": 34.0,
+    "maxGainRadiusMeters": 3.0,
+    "burnLoopGain": 0.74,
+    "fadeInSec": 0.15,
+    "fadeOutSec": 0.8,
+    "lowpassNearHz": 15000,
+    "lowpassFarHz": 1200,
+    "note": "信号弹强力燃烧嘶嘶声，32m+ 强力吸引周围实体"
+  },
+  "westCctvTimeline": {
+    "description": "西侧监控室录像 4 段精确时间轴（总长约 9.8s），期间自动压低实验室环境底噪与探索 BGM",
+    "duckBgmTo": 0.15,
+    "duckAmbTo": 0.18,
+    "duckRampSec": 0.35,
+    "segments": [
+      {
+        "index": 1,
+        "atSec": 0.0,
+        "manifestKey": "lab_cctv_start",
+        "durationSec": 1.829,
+        "gain": 0.76,
+        "note": "CRT/录像机启动咔哒与磁头声"
+      },
+      {
+        "index": 2,
+        "atSec": 1.75,
+        "manifestKey": "lab_cctv_cage_tear",
+        "durationSec": 2.978,
+        "gain": 0.88,
+        "note": "铁笼被巨物撞击撕裂高潮"
+      },
+      {
+        "index": 3,
+        "atSec": 4.65,
+        "manifestKey": "lab_cctv_static_2s",
+        "durationSec": 2.0,
+        "gain": 0.68,
+        "note": "精确 2.0s 无信号雪花白噪（峰值 <= -4 dBFS）"
+      },
+      {
+        "index": 4,
+        "atSec": 6.65,
+        "manifestKey": "lab_cctv_dead_reverb",
+        "durationSec": 3.03,
+        "gain": 0.62,
+        "note": "信号恢复后死寂空旷残响"
+      }
+    ],
+    "restoreAtSec": 9.8,
+    "restoreRampSec": 1.8
+  },
+  "escapeDoor75sCurve": {
+    "description": "主逃生门 75 秒通电开启高潮：密码按键 -> 合闸通电警报与重门机械轰鸣 + lab_escape_75s BGM 分段递增 -> 第 75 秒彻底开启泄压",
+    "keypadSfxKey": "lab_escape_keypad",
+    "alarmLoopKey": "lab_escape_alarm_loop",
+    "bgmKey": "lab_escape_75s",
+    "doorReleaseSfxKey": "lab_escape_door_release",
+    "totalCountdownSec": 75.0,
+    "phases": [
+      {
+        "phase": "0_to_45s_power_up",
+        "startSec": 0.0,
+        "endSec": 45.0,
+        "bgmGainStart": 0.58,
+        "bgmGainEnd": 0.76,
+        "alarmLoopGainStart": 0.36,
+        "alarmLoopGainEnd": 0.56,
+        "alarmLowpassHzStart": 1100,
+        "alarmLowpassHzEnd": 1900,
+        "alarmPlaybackRate": 1.0
+      },
+      {
+        "phase": "45_to_65s_escalate",
+        "startSec": 45.0,
+        "endSec": 65.0,
+        "bgmGainStart": 0.76,
+        "bgmGainEnd": 0.88,
+        "alarmLoopGainStart": 0.56,
+        "alarmLoopGainEnd": 0.74,
+        "alarmLowpassHzStart": 1900,
+        "alarmLowpassHzEnd": 3400,
+        "alarmPlaybackRate": 1.05
+      },
+      {
+        "phase": "65_to_75s_climax",
+        "startSec": 65.0,
+        "endSec": 75.0,
+        "bgmGainStart": 0.88,
+        "bgmGainEnd": 0.96,
+        "alarmLoopGainStart": 0.74,
+        "alarmLoopGainEnd": 0.86,
+        "alarmLowpassHzStart": 3400,
+        "alarmLowpassHzEnd": 6000,
+        "alarmPlaybackRate": 1.12
+      },
+      {
+        "phase": "75s_door_release",
+        "atSec": 75.0,
+        "stopAlarmFadeSec": 0.35,
+        "playDoorReleaseKey": "lab_escape_door_release",
+        "doorReleaseGain": 0.92,
+        "bgmDuckAfterRelease": 0.55,
+        "bgmDuckRampSec": 1.2
+      }
+    ]
+  },
+  "endingPartygoerEasterEgg": {
+    "description": "通关结局彩蛋：走向彩色光束笑脸黄门时的诡异轻快失真八音盒微弱回声，随距离渐入且其余环境/BGM 彻底归于死寂",
+    "manifestKey": "lab_ending_partygoer_box",
+    "bus": "sfxEvent",
+    "loop": true,
+    "triggerStartDistanceMeters": 18.0,
+    "fullPresenceDistanceMeters": 3.5,
+    "musicBoxGainCurve": {
+      "at18m": 0.0001,
+      "at10m": 0.24,
+      "at3_5m": 0.52
+    },
+    "musicBoxLowpassHzCurve": {
+      "at18m": 900,
+      "at10m": 2000,
+      "at3_5m": 3800
+    },
+    "environmentSilenceCurve": {
+      "at18mBgmAndAmbScale": 1.0,
+      "at10mBgmAndAmbScale": 0.25,
+      "at5mBgmAndAmbScale": 0.0001,
+      "muteAllEntitiesAtMeters": 8.0,
+      "rampTauSec": 0.35
+    }
+  }
+}

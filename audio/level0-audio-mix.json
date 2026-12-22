@@ -1,0 +1,700 @@
+{
+  "version": "3.3",
+  "game": "Backroom X",
+  "level": "Level 0",
+  "description": "Level 0 心理恐怖双层底噪、交互质感随机抖动与实体逼近/追击/「生死一线」零爆音动态混音参数表",
+  "antiPopDefaults": {
+    "minRampSec": 0.015,
+    "defaultTauSec": 0.08,
+    "crossfadeCurve": "equal_power_cos_sin",
+    "zeroGainFloor": 0.0001,
+    "dcBlockHighpassHz": 25,
+    "masterLimiter": {
+      "thresholdDb": -1.5,
+      "kneeDb": 6,
+      "ratio": 12,
+      "attackSec": 0.003,
+      "releaseSec": 0.08
+    },
+    "notes": "所有 GainNode/BiquadFilterNode 改动禁止直接赋值 .value = x，必须使用 cancelAndHoldAtTime(now) + setTargetAtTime(target, now, tauSec) 或 linearRampToValueAtTime(target, now + >=0.015)。"
+  },
+  "buses": {
+    "bgm": {
+      "defaultGain": 0.8,
+      "defaultLowpassHz": 18000
+    },
+    "amb": {
+      "defaultGain": 0.72,
+      "defaultLowpassHz": 18000
+    },
+    "sfxPlayer": {
+      "defaultGain": 0.9,
+      "defaultLowpassHz": 18000,
+      "affectedByAdrenalineTunnel": false
+    },
+    "sfxEnv": {
+      "defaultGain": 0.85,
+      "defaultLowpassHz": 18000,
+      "affectedByAdrenalineTunnel": true
+    },
+    "sfxTension": {
+      "defaultGain": 0.92,
+      "defaultLowpassHz": 18000,
+      "affectedByAdrenalineTunnel": false
+    }
+  },
+  "ambientLayers": {
+    "amb_fluorescent_hum": {
+      "manifestKey": "amb_fluorescent_hum",
+      "bus": "amb",
+      "loop": true,
+      "baseGain": 0.48,
+      "baseLowpassHz": 5800,
+      "entityNearDuckDb": -2.5,
+      "adrenalineDuckDb": -5,
+      "adrenalineLowpassHz": 1800,
+      "lufsTarget": -23.1
+    },
+    "amb_level0_roomtone": {
+      "manifestKey": "amb_level0_roomtone",
+      "bus": "amb",
+      "loop": true,
+      "baseGain": 0.42,
+      "baseLowpassHz": 320,
+      "exploreQuietBoostDb": 1.5,
+      "adrenalineDuckDb": -3,
+      "lufsTarget": -25.9,
+      "note": "极低频潮湿空房间窒息感静默垫底，与荧光灯底噪独立双轨叠加"
+    },
+    "env_light_micro_buzz": {
+      "manifestKey": "env_light_micro_buzz",
+      "bus": "sfxEnv",
+      "scheduler": {
+        "minIntervalSec": 8,
+        "maxIntervalSec": 22,
+        "gainMin": 0.18,
+        "gainMax": 0.34,
+        "pitchMin": 0.94,
+        "pitchMax": 1.06,
+        "panRange": [
+          -0.75,
+          0.75
+        ],
+        "avoidRepeatLastVariant": true,
+        "suppressDuringStates": [
+          "scripted_death",
+          "chapter_transition"
+        ],
+        "duckInAdrenalineDb": -6
+      },
+      "note": "偶发微弱镇流器电流滋滋声，区别于剧烈故障闪烁 env_light_flicker"
+    }
+  },
+  "interactiveRandomization": {
+    "footstep_sneak": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.35,
+      "pitchMin": 0.95,
+      "pitchMax": 1.05,
+      "gainJitterDb": [
+        -1.5,
+        1
+      ],
+      "lowpassHz": 4500,
+      "cooldownMs": 360,
+      "maxConcurrent": 2
+    },
+    "footstep_walk": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.56,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06,
+      "gainJitterDb": [
+        -1.8,
+        1.2
+      ],
+      "lowpassHz": 4200,
+      "cooldownMs": 280,
+      "maxConcurrent": 2
+    },
+    "footstep_run": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.84,
+      "pitchMin": 0.93,
+      "pitchMax": 1.07,
+      "gainJitterDb": [
+        -1.5,
+        1.5
+      ],
+      "lowpassHz": 5500,
+      "cooldownMs": 190,
+      "maxConcurrent": 2
+    },
+    "player_panting_stop": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.72,
+      "pitchMin": 0.97,
+      "pitchMax": 1.03,
+      "gainJitterDb": [
+        -1,
+        0.5
+      ],
+      "lowpassHz": 6500,
+      "cooldownMs": 3500,
+      "maxConcurrent": 1
+    },
+    "door_metal_creak": {
+      "bus": "sfxEnv",
+      "baseGain": 0.78,
+      "pitchMin": 0.92,
+      "pitchMax": 1.06,
+      "gainJitterDb": [
+        -1.5,
+        1
+      ],
+      "lowpassHz": 9500,
+      "cooldownMs": 600,
+      "maxConcurrent": 1
+    },
+    "door_locked_rattle": {
+      "bus": "sfxEnv",
+      "baseGain": 0.84,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06,
+      "gainJitterDb": [
+        -1.2,
+        1
+      ],
+      "lowpassHz": 11000,
+      "cooldownMs": 350,
+      "maxConcurrent": 2
+    },
+    "breaker_switch": {
+      "bus": "sfxEnv",
+      "baseGain": 0.78,
+      "pitchMin": 0.95,
+      "pitchMax": 1.05,
+      "gainJitterDb": [
+        -1.2,
+        1
+      ],
+      "lowpassHz": 12000,
+      "cooldownMs": 160,
+      "maxConcurrent": 2
+    },
+    "breaker_error_spark": {
+      "bus": "sfxEnv",
+      "baseGain": 0.8,
+      "pitchMin": 0.93,
+      "pitchMax": 1.08,
+      "gainJitterDb": [
+        -1.5,
+        1
+      ],
+      "lowpassHz": 10000,
+      "cooldownMs": 300,
+      "maxConcurrent": 2
+    },
+    "breaker_power_on": {
+      "bus": "sfxEnv",
+      "baseGain": 0.85,
+      "pitchMin": 0.98,
+      "pitchMax": 1.02,
+      "gainJitterDb": [
+        -0.8,
+        0.8
+      ],
+      "lowpassHz": 10000,
+      "cooldownMs": 1500,
+      "maxConcurrent": 1
+    },
+    "item_note_flip": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.62,
+      "pitchMin": 0.94,
+      "pitchMax": 1.07,
+      "gainJitterDb": [
+        -1.5,
+        1
+      ],
+      "lowpassHz": 9000,
+      "cooldownMs": 180,
+      "maxConcurrent": 2
+    },
+    "item_key_pickup": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.6,
+      "pitchMin": 0.96,
+      "pitchMax": 1.06,
+      "gainJitterDb": [
+        -1.2,
+        1
+      ],
+      "lowpassHz": 14000,
+      "cooldownMs": 150,
+      "maxConcurrent": 2
+    },
+    "item_battery_pickup": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.56,
+      "pitchMin": 0.95,
+      "pitchMax": 1.05,
+      "gainJitterDb": [
+        -1.2,
+        1
+      ],
+      "lowpassHz": 12000,
+      "cooldownMs": 150,
+      "maxConcurrent": 2
+    },
+    "item_fuse_pickup": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.58,
+      "pitchMin": 0.95,
+      "pitchMax": 1.05,
+      "gainJitterDb": [
+        -1.2,
+        1
+      ],
+      "lowpassHz": 12000,
+      "cooldownMs": 150,
+      "maxConcurrent": 2
+    },
+    "item_almond_shake": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.58,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06,
+      "gainJitterDb": [
+        -1.5,
+        1
+      ],
+      "lowpassHz": 10000,
+      "cooldownMs": 220,
+      "maxConcurrent": 1
+    },
+    "item_almond_drink": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.65,
+      "pitchMin": 0.97,
+      "pitchMax": 1.03,
+      "gainJitterDb": [
+        -1,
+        0.8
+      ],
+      "lowpassHz": 9000,
+      "cooldownMs": 500,
+      "maxConcurrent": 1
+    },
+    "ui_slot_switch": {
+      "bus": "sfxPlayer",
+      "baseGain": 0.4,
+      "pitchMin": 0.97,
+      "pitchMax": 1.04,
+      "gainJitterDb": [
+        -1,
+        0.5
+      ],
+      "lowpassHz": 10000,
+      "cooldownMs": 70,
+      "maxConcurrent": 2
+    },
+    "env_light_flicker": {
+      "bus": "sfxEnv",
+      "baseGain": 0.62,
+      "pitchMin": 0.92,
+      "pitchMax": 1.08,
+      "gainJitterDb": [
+        -2,
+        1
+      ],
+      "lowpassHz": 8000,
+      "cooldownMs": 400,
+      "maxConcurrent": 2
+    },
+    "env_light_micro_buzz": {
+      "bus": "sfxEnv",
+      "baseGain": 0.28,
+      "pitchMin": 0.94,
+      "pitchMax": 1.06,
+      "gainJitterDb": [
+        -2.5,
+        1.5
+      ],
+      "lowpassHz": 6800,
+      "cooldownMs": 6000,
+      "maxConcurrent": 1
+    }
+  },
+  "tensionStateMachine": {
+    "formula": {
+      "proximity": "clamp(1 - entityDist / visionRange, 0, 1)",
+      "adrenalineIntensity": "clamp((adrenalineSpeedBonusPct - 5) / 10, 0, 1)",
+      "equalPowerFadeOut": "Math.cos(t * Math.PI * 0.5)",
+      "equalPowerFadeIn": "Math.sin(t * Math.PI * 0.5)"
+    },
+    "states": {
+      "explore_unease": {
+        "bgmKey": "explore_unease",
+        "bgmGain": 0.68,
+        "subTensionGain": 0,
+        "heartbeatGain": 0,
+        "heartbeatBpmRange": [
+          0,
+          0
+        ],
+        "adrenalineBreathGain": 0,
+        "ambLowpassHz": 18000,
+        "ambDuckDb": 0,
+        "tauSec": 0.35
+      },
+      "entity_near": {
+        "bgmKey": "entity_near",
+        "bgmCrossfadeSec": 1.2,
+        "bgmGainCurve": {
+          "at0": 0.35,
+          "at1": 0.85
+        },
+        "subTensionGainCurve": {
+          "at0": 0.05,
+          "at1": 0.55
+        },
+        "heartbeatKey": "sfx_heartbeat_slow",
+        "heartbeatSwitchToFastAtProximity": 0.72,
+        "heartbeatGainCurve": {
+          "at0": 0.12,
+          "at1": 0.62
+        },
+        "heartbeatBpmCurve": {
+          "at0": 58,
+          "at1": 110
+        },
+        "adrenalineBreathGain": 0,
+        "ambLowpassHzCurve": {
+          "at0": 18000,
+          "at1": 11000
+        },
+        "ambDuckDbCurve": {
+          "at0": 0,
+          "at1": -2.5
+        },
+        "tauSec": 0.18
+      },
+      "chase_or_gunfire": {
+        "bgmKey": "chase_or_gunfire",
+        "bgmCrossfadeSec": 0.35,
+        "bgmGain": 0.9,
+        "subTensionGain": 0.62,
+        "heartbeatKey": "sfx_heartbeat_fast",
+        "heartbeatGain": 0.62,
+        "heartbeatBpm": 115,
+        "adrenalineBreathKey": "sfx_adrenaline_breath_loop",
+        "adrenalineBreathGain": 0.28,
+        "ambLowpassHz": 9500,
+        "ambDuckDb": -2.5,
+        "tauSec": 0.12
+      },
+      "adrenaline_edge": {
+        "note": "2级天赋「生死一线」（移速 +5%~15%）叠加层：不切歌、不打断追击 BGM，叠加听觉隧道与动态低音/心跳/急促呼吸",
+        "keepsChaseBgm": true,
+        "bgmGainCurve": {
+          "at0": 0.86,
+          "at1": 0.76
+        },
+        "onEnterOneShot": {
+          "manifestKey": "sfx_adrenaline_trigger",
+          "bus": "sfxTension",
+          "gain": 0.42,
+          "cooldownMs": 4000
+        },
+        "subTensionKey": "amb_sub_tension_loop",
+        "subTensionGainCurve": {
+          "at0": 0.65,
+          "at1": 0.92
+        },
+        "heartbeatKey": "sfx_heartbeat_fast",
+        "heartbeatGainCurve": {
+          "at0": 0.64,
+          "at1": 0.92
+        },
+        "heartbeatBpmCurve": {
+          "at0": 115,
+          "at1": 152
+        },
+        "heartbeatPlaybackRateCurve": {
+          "at0": 1.08,
+          "at1": 1.43
+        },
+        "adrenalineBreathKey": "sfx_adrenaline_breath_loop",
+        "adrenalineBreathGainCurve": {
+          "at0": 0.38,
+          "at1": 0.72
+        },
+        "adrenalineBreathPlaybackRateCurve": {
+          "at0": 1,
+          "at1": 1.12
+        },
+        "ambLowpassHzCurve": {
+          "at0": 6500,
+          "at1": 1800
+        },
+        "sfxEnvLowpassHzCurve": {
+          "at0": 8500,
+          "at1": 2600
+        },
+        "ambDuckDbCurve": {
+          "at0": -4,
+          "at1": -6
+        },
+        "filterTauSec": 0.25,
+        "gainTauSec": 0.15
+      }
+    },
+    "disengageAndRecovery": {
+      "adrenalineLingerSec": 1,
+      "lingerBehavior": "脱战瞬间保留「生死一线」听觉状态 1.0s（与移速残留 1 秒严格对齐），期间心跳 BPM 从当前值滑落至 105、呼吸从当前音量滑落至 0.25",
+      "filterReopenDelaySec": 1,
+      "filterReopenDurationSec": 1.8,
+      "filterReopenTauSec": 0.45,
+      "subTensionFadeOutSec": 2.2,
+      "heartbeatFadeOutSec": 2.6,
+      "adrenalineBreathFadeOutSec": 1.2,
+      "postRunPantingTriggerAtSec": 0.8,
+      "postRunPantingKey": "player_panting_stop",
+      "chaseBgmHoldSec": 5,
+      "chaseToExploreCrossfadeSec": 3.5,
+      "postChaseSilenceGapSec": 2.5
+    }
+  },
+  "menuPoster": {
+    "description": "主页面海报缓慢转场与冷峻阈限空间氛围配置（克制、不吵耳）",
+    "bedAsset": "amb_menu_poster_bed",
+    "bedGain": 0.36,
+    "bedFadeInSec": 1.8,
+    "bedFadeOutOnEnterGameSec": 1.2,
+    "transitionAsset": "ui_menu_poster_transition",
+    "transitionGain": 0.3,
+    "transitionPitchJitter": [
+      0.96,
+      1.03
+    ],
+    "transitionTriggerLeadSec": 0.15,
+    "transitionCooldownSec": 2.5
+  },
+  "wireboxDecoy": {
+    "description": "铁丝盒（诱饵）全流程音效与 32m 空间吸引/戛然而止打断混音规范",
+    "assets": {
+      "throw": "item_wirebox_throw",
+      "land": "item_wirebox_land",
+      "noiseLoop": "item_wirebox_noise_loop",
+      "destroy": "item_wirebox_destroy"
+    },
+    "timeline": {
+      "throwGain": 0.62,
+      "landGain": 0.84,
+      "noiseLoopDurationSec": 5,
+      "noiseLoopFadeInSec": 0.04,
+      "noiseLoopNormalEndFadeOutSec": 0.18,
+      "noiseLoopMaxGain": 0.82,
+      "noiseLoopPeakCeilingDbfs": -2
+    },
+    "spatial32m": {
+      "refDistanceMeters": 3,
+      "maxDistanceMeters": 32,
+      "rolloffModel": "inverse_clamped",
+      "lowpassHzNear": 11500,
+      "lowpassHzAt16m": 4200,
+      "lowpassHzAt32m": 1350,
+      "hearingMaskingDuckDb": {
+        "within8m": -5,
+        "at16m": -2,
+        "beyond24m": 0,
+        "affectedBuses": [
+          "amb",
+          "bgm"
+        ],
+        "tauSec": 0.12
+      }
+    },
+    "destroyInterruptTransition": {
+      "description": "实体摧毁铁丝盒时的零爆音“戛然而止”过渡：15ms 极速硬切噪音循环 + t=0ms 播砸毁声 + 0.4s 环境底噪闪避 -4dB",
+      "noiseLoopCutMethod": "setTargetAtTime(0.0001, now, 0.005)",
+      "noiseLoopCutWindowMs": 15,
+      "noiseLoopStopDelayMs": 25,
+      "destroyTriggerDelayMs": 0,
+      "destroyGain": 0.92,
+      "ambientDuckDb": -4,
+      "ambientDuckHoldSec": 0.4,
+      "ambientDuckRecoverTauSec": 0.25
+    }
+  },
+  "potentAlmondWater": {
+    "description": "强效杏仁水短按/长按/冷却全套音效与 3s 提速 + 1s 减速疲劳期时间轴",
+    "assets": {
+      "sip": "item_potent_almond_sip",
+      "refresh": "item_potent_almond_refresh",
+      "gulp": "item_potent_almond_gulp",
+      "boost": "item_potent_almond_boost",
+      "fatigue": "item_potent_almond_fatigue",
+      "cooldown": "item_potent_almond_cooldown"
+    },
+    "shortPressTimeline": [
+      {
+        "atSec": 0,
+        "asset": "item_potent_almond_sip",
+        "gain": 0.68,
+        "note": "前后摇开盖+小口吞咽"
+      },
+      {
+        "atSec": 0.85,
+        "asset": "item_potent_almond_refresh",
+        "gain": 0.56,
+        "note": "轻度提神回息声"
+      }
+    ],
+    "longPressTimeline": {
+      "steps": [
+        {
+          "atSec": 0,
+          "asset": "item_potent_almond_gulp",
+          "gain": 0.78,
+          "note": "连续大口灌饮"
+        },
+        {
+          "atSec": 0.55,
+          "asset": "item_potent_almond_boost",
+          "gain": 0.76,
+          "note": "肾上腺素提速冲刺脉冲"
+        },
+        {
+          "atSec": 3,
+          "asset": "item_potent_almond_fatigue",
+          "gain": 0.74,
+          "note": "进入 1 秒减速疲劳期沉重喘息与泄力"
+        }
+      ],
+      "boostWindowSec": [
+        0,
+        3
+      ],
+      "boostBreathHeartOverlay": {
+        "breathLoopGainBonus": 0.14,
+        "subBassGainBonus": 0.1,
+        "tauSec": 0.18
+      },
+      "fatigueWindowSec": [
+        3,
+        4
+      ],
+      "fatigueMasterLowpassHz": 1850,
+      "fatigueLowpassEnterTauSec": 0.08,
+      "fatigueLowpassRecoverAtSec": 4,
+      "fatigueLowpassRecoverTauSec": 0.25
+    },
+    "cooldownFeedback": {
+      "asset": "item_potent_almond_cooldown",
+      "gain": 0.44,
+      "pitchJitter": [
+        0.95,
+        1.04
+      ],
+      "minTriggerIntervalMs": 320,
+      "note": "克制非电子音（空瓶盖/阻尼轻磕），320ms 防刷屏节流"
+    }
+  },
+  "hotbarAndTalentUi": {
+    "description": "3 格物品栏切换与天赋「取消 / 取消全部」UI 反馈音效（低沉克制，避开电子提示音）",
+    "hotbarSwitch": {
+      "asset": "ui_hotbar_switch",
+      "gain": 0.34,
+      "pitchJitter": [
+        0.96,
+        1.04
+      ],
+      "minTriggerIntervalMs": 55,
+      "bus": "ui"
+    },
+    "talentRefundOne": {
+      "asset": "ui_talent_refund_one",
+      "gain": 0.48,
+      "pitchJitter": [
+        0.97,
+        1.03
+      ],
+      "minTriggerIntervalMs": 70,
+      "bus": "ui"
+    },
+    "talentRefundAll": {
+      "asset": "ui_talent_refund_all",
+      "gain": 0.62,
+      "pitchJitter": [
+        0.99,
+        1.01
+      ],
+      "minTriggerIntervalMs": 250,
+      "bus": "ui"
+    }
+  },
+  "entityCallReinforce": {
+    "sfxKey": "entity_call_reinforce",
+    "variants": 2,
+    "randomVariant": true,
+    "gainDb": -4.0,
+    "linearGain": 0.63,
+    "bus": "sfx",
+    "playbackRate": {
+      "min": 0.94,
+      "max": 1.04
+    },
+    "spatial": {
+      "panningModel": "equalpower",
+      "distanceModel": "inverse",
+      "refDistanceM": 4,
+      "maxDistanceM": 48,
+      "rolloffFactor": 0.9,
+      "minGain": 0.12
+    },
+    "occlusionLowpass": {
+      "openLineHz": 3500,
+      "curveByWallCount": [
+        {
+          "walls": 0,
+          "cutoffHz": 3500
+        },
+        {
+          "walls": 1,
+          "cutoffHz": 1600
+        },
+        {
+          "walls": 2,
+          "cutoffHz": 900
+        },
+        {
+          "walls": 3,
+          "cutoffHz": 550
+        }
+      ],
+      "distanceExtraCutoff": {
+        "startM": 12,
+        "endM": 40,
+        "minHz": 700
+      },
+      "rampSec": 0.05
+    },
+    "perEntityCooldownSec": 6.0,
+    "globalCooldownSec": 2.5,
+    "maxConcurrent": 1,
+    "ambDuck": {
+      "targetBus": "amb",
+      "depthDb": -3.5,
+      "attackSec": 0.08,
+      "holdSec": 1.2,
+      "releaseSec": 0.9
+    },
+    "antiPop": {
+      "startRampSec": 0.015,
+      "stopFadeSec": 0.12
+    },
+    "notes": "实体发现玩家瞬间在实体位置播放；冷却期内其他实体的呼叫不再发声（仍可逻辑触发支援）。"
+  }
+}

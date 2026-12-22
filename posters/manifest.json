@@ -1,0 +1,107 @@
+{
+  "version": "3.2",
+  "usage": "Backroom X 主页面缓慢转场背景海报（横向 16:9，适配手机/iPad/桌面 object-fit: cover）",
+  "transition": {
+    "holdDurationMs": 8500,
+    "crossfadeDurationMs": 2400,
+    "easing": "cubic-bezier(0.37, 0, 0.63, 1)",
+    "overlayVignetteCSS": "radial-gradient(ellipse at center, rgba(10,12,9,0.18) 0%, rgba(8,10,8,0.72) 72%, rgba(6,7,6,0.92) 100%)",
+    "readabilityScrimLeftCSS": "linear-gradient(90deg, rgba(8,10,8,0.82) 0%, rgba(8,10,8,0.42) 45%, rgba(8,10,8,0.12) 100%)",
+    "subtleFilmGrainOpacity": 0.05,
+    "reducedMotionFallback": "Disable Ken Burns scale/pan, keep 2400ms opacity crossfade only"
+  },
+  "posters": [
+    {
+      "id": "poster-01-yellow-corridor",
+      "file": "posters/poster-01-yellow-corridor.jpg",
+      "aspectRatio": "16:9",
+      "title": "无尽湿黄长廊",
+      "description": "Level 0 剥落黄墙、腐朽踢脚线与 60Hz 荧光灯海透视延伸",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.07,
+        "panX": [
+          0.0,
+          -1.5
+        ],
+        "panY": [
+          0.0,
+          -0.8
+        ]
+      },
+      "focalPoint": {
+        "x": 0.5,
+        "y": 0.48
+      }
+    },
+    {
+      "id": "poster-02-shadow-pillar",
+      "file": "posters/poster-02-shadow-pillar.jpg",
+      "aspectRatio": "16:9",
+      "title": "柱阵远端黑影",
+      "description": "承重柱大厅闪烁荧光灯与远端柱后微探出的黑影剪影",
+      "kenBurns": {
+        "scaleFrom": 1.02,
+        "scaleTo": 1.09,
+        "panX": [
+          -1.0,
+          1.2
+        ],
+        "panY": [
+          0.0,
+          -0.5
+        ]
+      },
+      "focalPoint": {
+        "x": 0.5,
+        "y": 0.48
+      }
+    },
+    {
+      "id": "poster-03-power-corridor",
+      "file": "posters/poster-03-power-corridor.jpg",
+      "aspectRatio": "16:9",
+      "title": "闪烁配电暗廊",
+      "description": "锈蚀主配电箱、微红指示灯、黄黑警告条与深邃暗廊",
+      "kenBurns": {
+        "scaleFrom": 1.0,
+        "scaleTo": 1.06,
+        "panX": [
+          1.0,
+          -1.0
+        ],
+        "panY": [
+          -0.5,
+          0.5
+        ]
+      },
+      "focalPoint": {
+        "x": 0.5,
+        "y": 0.48
+      }
+    },
+    {
+      "id": "poster-04-false-exit",
+      "file": "posters/poster-04-false-exit.jpg",
+      "aspectRatio": "16:9",
+      "title": "EXIT 伪出口与湿鞋印",
+      "description": "厚重锈蚀铁门、幽绿 EXIT 灯、只进不出的潮湿鞋印与墙缝黑影",
+      "kenBurns": {
+        "scaleFrom": 1.03,
+        "scaleTo": 1.1,
+        "panX": [
+          0.0,
+          0.0
+        ],
+        "panY": [
+          0.8,
+          -0.8
+        ]
+      },
+      "focalPoint": {
+        "x": 0.5,
+        "y": 0.48
+      }
+    }
+  ]
+}
