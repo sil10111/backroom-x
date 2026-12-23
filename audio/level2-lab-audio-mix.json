@@ -1,5 +1,5 @@
 {
-  "version": "4.2",
+  "version": "4.3",
   "game": "Backroom X",
   "level": "Level 2 - Laboratory",
   "description": "第二关「实验室」全套动态音频混音参数：通风/冷库底噪与仪器微滴答、猎犬/石像/尖叫的人 3 实体空间化、2s 全图尖叫 Debuff、32m+ 信号弹吸引、西侧监控室 4 段精确时间轴、75s 逃生门通电递增高潮与笑脸黄门结局彩蛋",
@@ -752,6 +752,139 @@
         }
       ],
       "note": "sanity <= 40 起渐入静电干扰底噪与极左/极右随机幻听低语，同时反向压低实体定位总线高频清晰度与增益，制造低理智下的声学信息压制与误导"
+    }
+  },
+  "surfaceFootstepRouting": {
+    "signature": "footstep(mode: 'sneak'|'walk'|'run'|'crawl', surface: 'carpet'|'lab_tile'|'metal_vent')",
+    "bus": "sfx",
+    "fallback": {
+      "key": "footstep_walk",
+      "stepIntervalMs": 480,
+      "gain": 0.7,
+      "pitchJitter": 0.05,
+      "recDb": 45,
+      "propagationM": 6
+    },
+    "routes": {
+      "carpet": {
+        "sneak": {
+          "key": "footstep_sneak",
+          "stepIntervalMs": 720,
+          "gain": 0.4,
+          "pitchJitter": 0.04,
+          "recDb": 28,
+          "propagationM": 2,
+          "reuse": true
+        },
+        "walk": {
+          "key": "footstep_walk",
+          "stepIntervalMs": 480,
+          "gain": 0.7,
+          "pitchJitter": 0.05,
+          "recDb": 45,
+          "propagationM": 6,
+          "reuse": true
+        },
+        "run": {
+          "key": "footstep_carpet_run",
+          "stepIntervalMs": 300,
+          "gain": 0.8,
+          "pitchJitter": 0.06,
+          "recDb": 60,
+          "propagationM": 12
+        },
+        "crawl": {
+          "key": "footstep_vent_crawl",
+          "stepIntervalMs": 560,
+          "gain": 0.35,
+          "pitchJitter": 0.05,
+          "recDb": 30,
+          "propagationM": 2,
+          "note": "地毯上爬行罕见：借用爬行变体 + lowpass 1800Hz"
+        }
+      },
+      "lab_tile": {
+        "sneak": {
+          "key": "footstep_sneak",
+          "stepIntervalMs": 720,
+          "gain": 0.42,
+          "pitchJitter": 0.04,
+          "recDb": 32,
+          "propagationM": 3,
+          "reuse": true,
+          "alt": {
+            "key": "footstep_lab_walk",
+            "gain": 0.42,
+            "note": "可选：用 lab_walk 降增益 0.42 保留硬面质感"
+          }
+        },
+        "walk": {
+          "key": "footstep_lab_walk",
+          "stepIntervalMs": 460,
+          "gain": 0.7,
+          "pitchJitter": 0.05,
+          "recDb": 52,
+          "propagationM": 9
+        },
+        "run": {
+          "key": "footstep_lab_run",
+          "stepIntervalMs": 290,
+          "gain": 0.85,
+          "pitchJitter": 0.06,
+          "recDb": 68,
+          "propagationM": 16
+        },
+        "crawl": {
+          "key": "footstep_vent_crawl",
+          "stepIntervalMs": 560,
+          "gain": 0.4,
+          "pitchJitter": 0.05,
+          "recDb": 34,
+          "propagationM": 3
+        }
+      },
+      "metal_vent": {
+        "sneak": {
+          "key": "footstep_vent_crawl",
+          "stepIntervalMs": 760,
+          "gain": 0.35,
+          "pitchJitter": 0.04,
+          "recDb": 30,
+          "propagationM": 3
+        },
+        "walk": {
+          "key": "footstep_vent_crawl",
+          "stepIntervalMs": 560,
+          "gain": 0.6,
+          "pitchJitter": 0.05,
+          "recDb": 48,
+          "propagationM": 8,
+          "note": "管道内强制爬行，walk 映射为 crawl"
+        },
+        "run": {
+          "key": "footstep_vent_crawl",
+          "stepIntervalMs": 420,
+          "gain": 0.7,
+          "pitchJitter": 0.06,
+          "recDb": 55,
+          "propagationM": 10,
+          "note": "管道内无法奔跑，加快步频"
+        },
+        "crawl": {
+          "key": "footstep_vent_crawl",
+          "stepIntervalMs": 560,
+          "gain": 0.6,
+          "pitchJitter": 0.05,
+          "recDb": 48,
+          "propagationM": 8,
+          "note": "替代单次 lab_crawlspace_move；进入管道时仍可播一次 lab_crawlspace_move 作为入洞音"
+        }
+      }
+    },
+    "rules": {
+      "noRepeatVariant": true,
+      "pitchJitterRange": "±4%–6%",
+      "recDbNote": "REC 分贝/传播距离供实体听力与声纹 UI 使用"
     }
   }
 }

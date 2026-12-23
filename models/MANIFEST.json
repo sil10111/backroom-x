@@ -1,0 +1,351 @@
+{
+ "generated": "2026-12-23",
+ "loader": "THREE.GLTFLoader, no Draco/Meshopt required",
+ "models": [
+  {
+   "file": "bleach_bottle.glb",
+   "category": "handheld/bottle",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/bleach_bottle",
+   "author": "Poly Haven",
+   "bytes": 95728,
+   "triangles": 2026,
+   "bboxMeters": {
+    "x": 0.088,
+    "y": 0.294,
+    "z": 0.061
+   },
+   "materials": [
+    "bleach_bottle"
+   ],
+   "nodes": [
+    "bleach_bottle"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  },
+  {
+   "file": "gothic_statue.glb",
+   "category": "entity/classical human statue",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/gothic_statue",
+   "author": "Poly Haven",
+   "bytes": 573820,
+   "triangles": 10137,
+   "bboxMeters": {
+    "x": 1.473,
+    "y": 1.74,
+    "z": 1.564
+   },
+   "materials": [
+    "gothic_statue"
+   ],
+   "nodes": [
+    "gothic_statue"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). scale to 1.45 tiles height"
+  },
+  {
+   "file": "hanging_industrial_lamp.glb",
+   "category": "lab/ceiling fixture",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "author": "Poly Haven",
+   "bytes": 346240,
+   "triangles": 5900,
+   "bboxMeters": {
+    "x": 0.55,
+    "y": 1.355,
+    "z": 0.55
+   },
+   "materials": [
+    "hanging_industrial_lamp",
+    "hanging_industrial_lamp_glass"
+   ],
+   "nodes": [
+    "hanging_industrial_lamp"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). use emissive + setColorAt flicker, no PointLight"
+  },
+  {
+   "file": "industrial_storage_cart.glb",
+   "category": "lab/cart",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/industrial_storage_cart",
+   "author": "Poly Haven",
+   "bytes": 419988,
+   "triangles": 9720,
+   "bboxMeters": {
+    "x": 1.603,
+    "y": 1.377,
+    "z": 1.103
+   },
+   "materials": [
+    "industrial_storage_cart"
+   ],
+   "nodes": [
+    "industrial_storage_cart"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  },
+  {
+   "file": "marble_bust_01.glb",
+   "category": "entity/stone bust (statue head ref)",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/marble_bust_01",
+   "author": "Poly Haven",
+   "bytes": 306648,
+   "triangles": 8728,
+   "bboxMeters": {
+    "x": 0.272,
+    "y": 0.515,
+    "z": 0.3
+   },
+   "materials": [
+    "marble_bust_01"
+   ],
+   "nodes": [
+    "marble_bust_01"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  },
+  {
+   "file": "medical_box.glb",
+   "category": "handheld/electrical box (alt) / pickup",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/medical_box",
+   "author": "Poly Haven",
+   "bytes": 160868,
+   "triangles": 1858,
+   "bboxMeters": {
+    "x": 0.525,
+    "y": 0.098,
+    "z": 0.35
+   },
+   "materials": [
+    "medical_box"
+   ],
+   "nodes": [
+    "medical_box_latch"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  },
+  {
+   "file": "metal_office_desk.glb",
+   "category": "lab/lab table",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/metal_office_desk",
+   "author": "Poly Haven",
+   "bytes": 188448,
+   "triangles": 3449,
+   "bboxMeters": {
+    "x": 2,
+    "y": 0.788,
+    "z": 0.947
+   },
+   "materials": [
+    "metal_office_desk"
+   ],
+   "nodes": [
+    "metal_office_desk_drawer_06"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  },
+  {
+   "file": "metal_tool_chest.glb",
+   "category": "lab/metal cabinet",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/metal_tool_chest",
+   "author": "Poly Haven",
+   "bytes": 342320,
+   "triangles": 6680,
+   "bboxMeters": {
+    "x": 0.685,
+    "y": 0.652,
+    "z": 0.407
+   },
+   "materials": [
+    "metal_tool_chest"
+   ],
+   "nodes": [
+    "metal_tool_chest_chest"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  },
+  {
+   "file": "modular_industrial_pipes_01.glb",
+   "category": "lab/industrial pipes & valve",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+   "author": "Poly Haven",
+   "bytes": 580016,
+   "triangles": 8604,
+   "bboxMeters": {
+    "x": 1.403,
+    "y": 1.955,
+    "z": 0.307
+   },
+   "materials": [
+    "modular_industrial_pipes_01_group01",
+    "modular_industrial_pipes_01_group02"
+   ],
+   "nodes": [
+    "modular_industrial_pipes_01_pipe01",
+    "modular_industrial_pipes_01_pipe05"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). instanced along walls"
+  },
+  {
+   "file": "portable_searchlight.glb",
+   "category": "lab/floor lamp prop",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/portable_searchlight",
+   "author": "Poly Haven",
+   "bytes": 318152,
+   "triangles": 9401,
+   "bboxMeters": {
+    "x": 0.165,
+    "y": 0.185,
+    "z": 0.253
+   },
+   "materials": [
+    "portable_searchlight",
+    "portable_searchlight_glass"
+   ],
+   "nodes": [
+    "portable_searchlight"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  },
+  {
+   "file": "power_box_01.glb",
+   "category": "lab/fuse-breaker panel",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/power_box_01",
+   "author": "Poly Haven",
+   "bytes": 534828,
+   "triangles": 10635,
+   "bboxMeters": {
+    "x": 0.461,
+    "y": 0.503,
+    "z": 0.399
+   },
+   "materials": [
+    "power_box_01"
+   ],
+   "nodes": [
+    "power_box_01_door"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). wall-mount, back face to wall"
+  },
+  {
+   "file": "signal_flashlight.glb",
+   "category": "handheld/flashlight (alt, signal lamp)",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/signal_flashlight",
+   "author": "Poly Haven",
+   "bytes": 218816,
+   "triangles": 4895,
+   "bboxMeters": {
+    "x": 0.071,
+    "y": 0.15,
+    "z": 0.045
+   },
+   "materials": [
+    "signal_flashlight",
+    "signal_flashlight_glass"
+   ],
+   "nodes": [
+    "signal_flashlight_clip",
+    "signal_flashlight"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  },
+  {
+   "file": "utility_box_01.glb",
+   "category": "lab/fuse-breaker panel (small)",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/utility_box_01",
+   "author": "Poly Haven",
+   "bytes": 147972,
+   "triangles": 2202,
+   "bboxMeters": {
+    "x": 0.52,
+    "y": 1.119,
+    "z": 0.432
+   },
+   "materials": [
+    "utility_box_01"
+   ],
+   "nodes": [
+    "utility_box_01_box"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). wall-mount"
+  },
+  {
+   "file": "vintage_flashlight.glb",
+   "category": "handheld/flashlight",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/vintage_flashlight",
+   "author": "Poly Haven",
+   "bytes": 257784,
+   "triangles": 5337,
+   "bboxMeters": {
+    "x": 0.096,
+    "y": 0.144,
+    "z": 0.305
+   },
+   "materials": [
+    "vintage_flashlight",
+    "vintage_flashlight_glass"
+   ],
+   "nodes": [
+    "vintage_flashlight"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). Z-forward check; scale ~1 (real meters)"
+  },
+  {
+   "file": "vintage_radio_transceiver.glb",
+   "category": "handheld/radio-electrical box",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/vintage_radio_transceiver",
+   "author": "Poly Haven",
+   "bytes": 815996,
+   "triangles": 12594,
+   "bboxMeters": {
+    "x": 0.574,
+    "y": 0.434,
+    "z": 0.413
+   },
+   "materials": [
+    "vintage_radio_transceiver",
+    "vintage_radio_transceiver_accessories"
+   ],
+   "nodes": [
+    "vintage_radio_transceiver",
+    "vintage_radio_transceiver_cable"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  },
+  {
+   "file": "worn_metal_rack.glb",
+   "category": "lab/metal shelf",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/worn_metal_rack",
+   "author": "Poly Haven",
+   "bytes": 241680,
+   "triangles": 3186,
+   "bboxMeters": {
+    "x": 0.915,
+    "y": 1.9,
+    "z": 0.6
+   },
+   "materials": [
+    "worn_metal_rack"
+   ],
+   "nodes": [
+    "worn_metal_rack"
+   ],
+   "notes": "Y-up, meters (1 tile≈1m: scale 1). PBR textures 512px WebP (needs Three r135+). "
+  }
+ ]
+}
