@@ -1,5 +1,5 @@
 {
-  "version": "4.1",
+  "version": "4.2",
   "game": "Backroom X",
   "baseDir": "/audio",
   "assetRoot": "/workspace/backrooms-spec/audio-assets",
@@ -194,6 +194,96 @@
       "volume": 0.5,
       "loop": true,
       "note": "第二关地下实验室通风管道与冷库低频嗡鸣，18s 无缝循环，-23 LUFS，去直流偏置，与 Level 0 荧光灯底噪完全区分"
+    },
+    "amb_lab_server_rack": {
+      "file": "amb/amb_lab_server_rack.mp3",
+      "group": "amb",
+      "sourceUrl": [
+        "https://bigsoundbank.com/computer-2-ventilation-s0126.html",
+        "https://bigsoundbank.com/air-extractor-s1032.html"
+      ],
+      "sourceTitle": [
+        "Computer 2 (Ventilation) (s0126)",
+        "Air Extractor (s1032)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 14.028,
+      "peakDbfs": -9,
+      "lufs": -22.5,
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.52,
+      "loop": true,
+      "note": "v4.2 实验室服务器机柜分区 3D 底噪：高频刀片风扇嘶鸣与机箱散热共振，44.1kHz 单声道 160k，14s 等功率无缝循环，约 -22 LUFS"
+    },
+    "amb_lab_transformer_hum": {
+      "file": "amb/amb_lab_transformer_hum.mp3",
+      "group": "amb",
+      "sourceUrl": [
+        "https://bigsoundbank.com/electric-transformer-1-s0064.html",
+        "https://bigsoundbank.com/electric-transformer-4-s2437.html"
+      ],
+      "sourceTitle": [
+        "Electric Transformer #1 (s0064)",
+        "Electric Transformer #4 (s2437)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 14.028,
+      "peakDbfs": -12.5,
+      "lufs": -21.4,
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.55,
+      "loop": true,
+      "note": "v4.2 配电室高压变压器分区 3D 底噪：50/60Hz 沉重电磁嗡鸣，44.1kHz 单声道 160k，14s 等功率无缝循环，约 -21 LUFS"
+    },
+    "amb_lab_monitor_console": {
+      "file": "amb/amb_lab_monitor_console.mp3",
+      "group": "amb",
+      "sourceUrl": [
+        "https://bigsoundbank.com/electric-meter-s1091.html",
+        "https://bigsoundbank.com/neon-or-transformer-1-s2118.html"
+      ],
+      "sourceTitle": [
+        "Electric Meter (s1091)",
+        "Neon or Transformer #1 (s2118)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 14.028,
+      "peakDbfs": -11.4,
+      "lufs": -24.4,
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.44,
+      "loop": true,
+      "note": "v4.2 监控台电子仪器/CRT 分区 3D 底噪：微弱电流与显像管高频嗡鸣，44.1kHz 单声道 160k，14s 等功率无缝循环，约 -24 LUFS"
+    },
+    "amb_low_sanity_interference": {
+      "file": "amb/amb_low_sanity_interference.mp3",
+      "group": "amb",
+      "sourceUrl": [
+        "https://bigsoundbank.com/radio-interference-1-s0310.html",
+        "https://bigsoundbank.com/crackling-radio-1-s0312.html",
+        "https://bigsoundbank.com/pink-noise-s0432.html"
+      ],
+      "sourceTitle": [
+        "Radio Interference #1 (s0310)",
+        "Crackling Radio #1 (s0312)",
+        "Pink Noise (s0432)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": 16.039,
+      "peakDbfs": -3.1,
+      "lufs": -19.5,
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.72,
+      "loop": true,
+      "note": "v4.2 低理智听觉干扰底噪（sanity <= 40 渐入）：真实收音机静电与低频共振塑形，压制中高频脚步听声辨位，44.1kHz 单声道 160k，16s 无缝循环，约 -19 LUFS"
     }
   },
   "sfx": {
@@ -2967,6 +3057,300 @@
       "volume": 0.88,
       "loop": false,
       "note": "v4.1 尖叫者（ent-screamer-1）1.85s 蓄力前摇：真实 CC0 干涩急促人声倒吸气叠加喉咙撕裂震颤，后半段渐强紧扣爆发瞬间，支持中途 0.06s 防爆音取消"
+    },
+    "entity_hound_bark_alert": {
+      "file": [
+        "sfx/entity_hound_bark_alert_1.mp3",
+        "sfx/entity_hound_bark_alert_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/barking-dog-2-s2954.html",
+        "https://bigsoundbank.com/barking-dog-3-s2955.html",
+        "https://opengameart.org/content/80-cc0-creature-sfx"
+      ],
+      "sourceTitle": [
+        "Barking Dog #2 (s2954) + barking_01",
+        "Barking Dog #3 (s2955) + barking_02"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck / OpenGameArt"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.593,
+        1.724
+      ],
+      "peakDbfs": [
+        -2.8,
+        -2.8
+      ],
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.86,
+      "loop": false,
+      "note": "v4.2 猎犬发现玩家/追击尖锐凶狠犬吠（单声道干声，强方位辨识度，适配 PannerNode）"
+    },
+    "entity_hound_patrol_snarl": {
+      "file": [
+        "sfx/entity_hound_patrol_snarl_1.mp3",
+        "sfx/entity_hound_patrol_snarl_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/small-dogs-bark-growl-2-s1061.html",
+        "https://bigsoundbank.com/growling-cat-1-s1885.html",
+        "https://opengameart.org/content/80-cc0-creature-sfx"
+      ],
+      "sourceTitle": [
+        "Dogs Bark & Growl #2 (s1061) + nose",
+        "Growling Feral Snarl (s1885) + Dogs Bark & Growl (s1060)"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck / OpenGameArt"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        2.09,
+        2.194
+      ],
+      "peakDbfs": [
+        -3.8,
+        -3.9
+      ],
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.72,
+      "loop": false,
+      "note": "v4.2 猎犬巡逻嗅探与低频喉咙咕噜低吼（单声道干声，适合远距听声辨位）"
+    },
+    "entity_screamer_raspy_breath": {
+      "file": [
+        "sfx/entity_screamer_raspy_breath_1.mp3",
+        "sfx/entity_screamer_raspy_breath_2.mp3",
+        "sfx/entity_screamer_raspy_breath_3.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://opengameart.org/content/horror-breathing",
+        "https://opengameart.org/content/spooky-sounds",
+        "https://bigsoundbank.com/breathless-man-s1103.html",
+        "https://opengameart.org/content/80-cc0-creature-sfx"
+      ],
+      "sourceTitle": [
+        "Horror Breathing + cough_01",
+        "Creepy Mouth Breathing + breath",
+        "Breathless Man (s1103) + Crackly Groan"
+      ],
+      "author": [
+        "OpenGameArt CC0 Contributors",
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck / OpenGameArt"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.985,
+        2.116,
+        1.907
+      ],
+      "peakDbfs": [
+        -4.2,
+        -4.2,
+        -4.2
+      ],
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.76,
+      "loop": false,
+      "note": "v4.2 尖叫者喉咙干涩喘息与破风箱式低鸣（单声道干声，区别于爬行声与 1.85s 蓄力倒吸气）"
+    },
+    "entity_statue_stone_shift": {
+      "file": [
+        "sfx/entity_statue_stone_shift_1.mp3",
+        "sfx/entity_statue_stone_shift_2.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://opengameart.org/content/scrapes",
+        "https://bigsoundbank.com/fall-of-stone-s1022.html",
+        "https://bigsoundbank.com/knife-blade-scraped-on-a-stone-1-s0327.html"
+      ],
+      "sourceTitle": [
+        "Scrape #1 + Fall of Stone (s1022)",
+        "Scrape #4 + Blade Scraped on Stone (s0327)"
+      ],
+      "author": [
+        "OpenGameArt CC0 Contributors",
+        "Joseph SARDIN / BigSoundBank"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.62,
+        1.489
+      ],
+      "peakDbfs": [
+        -3.2,
+        -3.2
+      ],
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.84,
+      "loop": false,
+      "note": "v4.2 石像微转或启动前的沉重石块错位摩擦声（强低中频单声道干声，方位指向性极强）"
+    },
+    "entity_shadow_breath_cloth": {
+      "file": [
+        "sfx/entity_shadow_breath_cloth_1.mp3",
+        "sfx/entity_shadow_breath_cloth_2.mp3",
+        "sfx/entity_shadow_breath_cloth_3.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/man-breathing-s2195.html",
+        "https://bigsoundbank.com/breathless-woman-s1345.html",
+        "https://bigsoundbank.com/cloth-s0013.html",
+        "https://bigsoundbank.com/floor-cloth-s0668.html",
+        "https://opengameart.org/content/horror-breathing"
+      ],
+      "sourceTitle": [
+        "Man Breathing (s2195) + Cloth Friction (s0013)",
+        "Breathless Woman (s1345) + Floor Cloth Drag (s0668)",
+        "Horror Breathing + Cloth Friction (s0013)"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "OpenGameArt CC0 Contributors"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.985,
+        1.907,
+        1.855
+      ],
+      "peakDbfs": [
+        -4.6,
+        -4.5,
+        -4.6
+      ],
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.7,
+      "loop": false,
+      "note": "v4.2 黑影低沉湿冷呼吸与潮湿衣料摩擦声（单声道干声，补充已有黑影拖沓脚步声）"
+    },
+    "entity_listen_alert": {
+      "file": [
+        "sfx/entity_listen_alert_1.mp3",
+        "sfx/entity_listen_alert_2.mp3",
+        "sfx/entity_listen_alert_3.mp3"
+      ],
+      "group": "entity",
+      "sourceUrl": [
+        "https://bigsoundbank.com/bones-cracking-s0596.html",
+        "https://bigsoundbank.com/man-breathing-s2195.html",
+        "https://bigsoundbank.com/cracking-ice-1-s2205.html",
+        "https://bigsoundbank.com/breathless-man-s1103.html",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"
+      ],
+      "sourceTitle": [
+        "Bones Cracking (s0596) + Man Breathing (s2195)",
+        "Bones Cracking (s0596) + wood_cracking_01",
+        "Cracking Ice #1 (s2205) + Breathless Man (s1103)"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck / OpenGameArt"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        0.653,
+        0.627,
+        0.758
+      ],
+      "peakDbfs": [
+        -5.2,
+        -5.6,
+        -4.6
+      ],
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.78,
+      "loop": false,
+      "note": "v4.2 通用实体「聆听动作」预警微音效（0.63–0.76s，-5.6 ~ -4.6 dBFS）：停步侧耳倾听时的颈骨关节脆响与骤停倒吸微响"
+    },
+    "lab_airlock_heavy_slam": {
+      "file": [
+        "sfx/lab_airlock_heavy_slam_1.mp3",
+        "sfx/lab_airlock_heavy_slam_2.mp3"
+      ],
+      "group": "env",
+      "sourceUrl": [
+        "https://bigsoundbank.com/grinding-metal-barrier-closure-1-s2358.html",
+        "https://bigsoundbank.com/grinding-metal-barrier-closure-2-s2359.html",
+        "https://bigsoundbank.com/door-slamming-4-s1501.html",
+        "https://bigsoundbank.com/door-slamming-s0103.html",
+        "https://opengameart.org/content/100-cc0-metal-and-wood-sfx"
+      ],
+      "sourceTitle": [
+        "Metal Barrier Closure #1 (s2358) + Door Slamming #4 (s1501) + metal_slam_01",
+        "Metal Barrier Closure #2 (s2359) + Door Slamming #1 (s0103) + metal_slam_01"
+      ],
+      "author": [
+        "Joseph SARDIN / BigSoundBank",
+        "rubberduck / OpenGameArt"
+      ],
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.881,
+        1.933
+      ],
+      "peakDbfs": [
+        -2.3,
+        -2.2
+      ],
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.94,
+      "loop": false,
+      "note": "v4.2 气密闸门重型闭合冲击噪音（高分贝事件，-2.0 dBFS 干声冲击波 + 低频震颤，可触发 REC 声纹与实体警觉）"
+    },
+    "sfx_low_sanity_whisper": {
+      "file": [
+        "sfx/sfx_low_sanity_whisper_1.mp3",
+        "sfx/sfx_low_sanity_whisper_2.mp3",
+        "sfx/sfx_low_sanity_whisper_3.mp3"
+      ],
+      "group": "amb",
+      "sourceUrl": [
+        "https://bigsoundbank.com/whisper-1-s3255.html",
+        "https://bigsoundbank.com/whisper-2-s3256.html",
+        "https://bigsoundbank.com/radio-interference-1-s0310.html",
+        "https://bigsoundbank.com/radio-frequency-sweep-2-s2618.html"
+      ],
+      "sourceTitle": [
+        "Whisper #1 (s3255) + Radio Interference #1 (s0310)",
+        "Whisper #2 (s3256) + Man Breathing (s2195)",
+        "Whisper #1 (s3255) + Radio Frequency Sweep #2 (s2618)"
+      ],
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0 1.0",
+      "durationSec": [
+        1.959,
+        2.064,
+        2.142
+      ],
+      "peakDbfs": [
+        -4.9,
+        -4.9,
+        -4.9
+      ],
+      "channels": 1,
+      "bitrateKbps": 160,
+      "volume": 0.68,
+      "loop": false,
+      "note": "v4.2 低理智耳畔幻听低语/错觉杂音（单声道干声，供前端随机硬摆极左/极右声道 pan=±0.85~1.0 制造听觉误导）"
     }
   },
   "aliases": {
@@ -3100,6 +3484,6 @@
   ],
   "mixConfig": {
     "level0": "level0-audio-mix.json",
-    "level2Lab": "level2-lab-audio-mix.json"
+    "level2Lab": "/workspace/backrooms-spec/level2-lab-audio-mix.json"
   }
 }

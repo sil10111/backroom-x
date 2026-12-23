@@ -1,8 +1,8 @@
 {
-  "version": "4.1",
+  "version": "4.2",
   "game": "Backroom X",
   "level": "Level 2 - Laboratory",
-  "description": "第二关「实验室」全套动态音频混音参数：通风/冷库底噪与仪器微滴答、猎犬/石像/尖叫的人 3 实体空间化、6s 全图尖叫 Debuff、32m+ 信号弹吸引、西侧监控室 4 段精确时间轴、75s 逃生门通电递增高潮与笑脸黄门结局彩蛋",
+  "description": "第二关「实验室」全套动态音频混音参数：通风/冷库底噪与仪器微滴答、猎犬/石像/尖叫的人 3 实体空间化、2s 全图尖叫 Debuff、32m+ 信号弹吸引、西侧监控室 4 段精确时间轴、75s 逃生门通电递增高潮与笑脸黄门结局彩蛋",
   "antiPopDefaults": {
     "minRampSec": 0.015,
     "defaultTauSec": 0.08,
@@ -193,12 +193,12 @@
     }
   },
   "screamerGlobalDebuffCurve": {
-    "description": "v4.1 尖叫者（ent-screamer-1）1.85s 蓄力前摇 + 穿透性尖叫爆发 + 6.0s 高频耳鸣与环境/BGM 总线闷耳听觉剥夺曲线（对齐 screamer-webaudio-dsp.ts）",
+    "description": "v4.1 尖叫者（ent-screamer-1）1.85s 蓄力前摇 + 穿透性尖叫爆发 + 2.0s 高频耳鸣与环境/BGM 总线闷耳听觉剥夺曲线（对齐 screamer-webaudio-dsp.ts）",
     "inhaleSfxKey": "entity_screamer_inhale",
     "triggerSfxKey": "entity_screamer_global_scream",
     "debuffLoopKey": "sfx_screamer_debuff_loop",
-    "totalDebuffDurationSec": 6,
-    "recoveryRampSec": 1.5,
+    "totalDebuffDurationSec": 2,
+    "recoveryRampSec": 0.7,
     "timeline": [
       {
         "atSec": -1.85,
@@ -236,15 +236,15 @@
         "fadeInSec": 0.25
       },
       {
-        "atSec": 4.5,
+        "atSec": 1.3,
         "action": "begin_smooth_recovery",
-        "recoveryRampSec": 1.5,
+        "recoveryRampSec": 0.7,
         "restoreEnvAndBgmBusGainTo": 1,
         "restoreEnvAndBgmLowpassHz": 18000,
         "fadeOutTinnitusAndLoopTo": 0.0001
       },
       {
-        "atSec": 6,
+        "atSec": 2,
         "action": "end_debuff_and_release_nodes"
       }
     ]
@@ -485,8 +485,8 @@
     },
     "postHitDebuff": {
       "manifestKey": "sfx_screamer_debuff_loop",
-      "durationSec": 6,
-      "recoveryRampSec": 1.5,
+      "durationSec": 2,
+      "recoveryRampSec": 0.7,
       "tinnitusPrimaryHz": 4850,
       "tinnitusHarmonicHz": 6120,
       "tinnitusVibratoHz": 4.5,
@@ -500,6 +500,258 @@
       "duckBusGain": 0.3,
       "restoreLowpassHz": 18000,
       "restoreBusGain": 1
+    }
+  },
+  "acousticSystemV42": {
+    "description": "v4.2 完整声学系统：3D 空间听声辨位、实体聆听预警、「隔墙有耳」天赋加成、分区设备 REC 分贝/声学掩蔽、低理智听觉干扰与幻听误导",
+    "pannerDefaults": {
+      "panningModel": "HRTF",
+      "distanceModel": "inverse",
+      "coneInnerAngle": 360,
+      "coneOuterAngle": 360,
+      "coneOuterGain": 1,
+      "monoAssetSpec": "44.1kHz mono 160kbps MP3, dry (no heavy reverb), DC highpass 25Hz, peak <= -2.0 dBFS"
+    },
+    "entity3dSpatialTable": {
+      "hound": {
+        "keys": [
+          "entity_hound_pawsteps",
+          "entity_hound_patrol_snarl",
+          "entity_hound_growl",
+          "entity_hound_bark_alert",
+          "entity_hound_pounce",
+          "entity_hound_flash_stun"
+        ],
+        "refDistance": 2.2,
+        "maxDistance": 20,
+        "rolloffFactor": 1.45,
+        "wallOcclusionLpfHzPerWall": [
+          1800,
+          920,
+          480
+        ],
+        "wallOcclusionGainFactorPerWall": 0.62,
+        "earThroughWallTalent": {
+          "maxDistanceMultiplier": 1.45,
+          "lpfRelaxMultiplier": 1.65,
+          "wallGainBoostMultiplier": 1.28
+        }
+      },
+      "screamer": {
+        "keys": [
+          "entity_screamer_crawl",
+          "entity_screamer_raspy_breath",
+          "entity_screamer_inhale",
+          "entity_screamer_global_scream"
+        ],
+        "refDistance": 2.5,
+        "maxDistance": 22,
+        "rolloffFactor": 1.35,
+        "wallOcclusionLpfHzPerWall": [
+          1650,
+          840,
+          440
+        ],
+        "wallOcclusionGainFactorPerWall": 0.65,
+        "earThroughWallTalent": {
+          "maxDistanceMultiplier": 1.4,
+          "lpfRelaxMultiplier": 1.6,
+          "wallGainBoostMultiplier": 1.25
+        }
+      },
+      "statue": {
+        "keys": [
+          "entity_statue_stone_shift",
+          "entity_statue_scrape_step",
+          "entity_statue_heavy_slam"
+        ],
+        "refDistance": 3,
+        "maxDistance": 26,
+        "rolloffFactor": 1.2,
+        "wallOcclusionLpfHzPerWall": [
+          1400,
+          760,
+          400
+        ],
+        "wallOcclusionGainFactorPerWall": 0.72,
+        "earThroughWallTalent": {
+          "maxDistanceMultiplier": 1.35,
+          "lpfRelaxMultiplier": 1.55,
+          "wallGainBoostMultiplier": 1.22
+        }
+      },
+      "shadow": {
+        "keys": [
+          "entity_shadow_patrol",
+          "entity_shadow_sprint",
+          "entity_shadow_breath_cloth",
+          "entity_shadow_pounce",
+          "entity_shadow_roar"
+        ],
+        "refDistance": 2,
+        "maxDistance": 18,
+        "rolloffFactor": 1.55,
+        "wallOcclusionLpfHzPerWall": [
+          1550,
+          780,
+          420
+        ],
+        "wallOcclusionGainFactorPerWall": 0.58,
+        "earThroughWallTalent": {
+          "maxDistanceMultiplier": 1.5,
+          "lpfRelaxMultiplier": 1.7,
+          "wallGainBoostMultiplier": 1.32
+        }
+      },
+      "entity_listen_alert": {
+        "keys": [
+          "entity_listen_alert"
+        ],
+        "refDistance": 2.4,
+        "maxDistance": 16,
+        "rolloffFactor": 1.3,
+        "wallOcclusionLpfHzPerWall": [
+          2200,
+          1150,
+          620
+        ],
+        "wallOcclusionGainFactorPerWall": 0.68,
+        "earThroughWallTalent": {
+          "maxDistanceMultiplier": 1.55,
+          "lpfRelaxMultiplier": 1.75,
+          "wallGainBoostMultiplier": 1.35
+        },
+        "note": "实体停步进入聆听姿态瞬间触发；开启「隔墙有耳」时显著延长可闻距离并保留颈骨脆响高频提示"
+      }
+    },
+    "zoneEquipmentNoiseTable": {
+      "amb_lab_server_rack": {
+        "manifestKey": "amb_lab_server_rack",
+        "type": "continuous_zone_amb",
+        "recBaseDb": 62,
+        "propagationRadiusM": 11.5,
+        "maskingRadiusM": 8.5,
+        "acousticMaskingWeight": 0.68,
+        "pannerRefDistance": 1.8,
+        "pannerMaxDistance": 12,
+        "pannerRolloff": 1.6,
+        "note": "服务器机柜区高频风扇噪音，对玩家轻步与黑影低沉脚步具较强掩蔽"
+      },
+      "amb_lab_transformer_hum": {
+        "manifestKey": "amb_lab_transformer_hum",
+        "type": "continuous_zone_amb",
+        "recBaseDb": 68,
+        "propagationRadiusM": 14,
+        "maskingRadiusM": 10,
+        "acousticMaskingWeight": 0.78,
+        "pannerRefDistance": 2.2,
+        "pannerMaxDistance": 14.5,
+        "pannerRolloff": 1.4,
+        "note": "配电室高压变压器 50/60Hz 强嗡鸣，对石像低频摩擦与远处低吼掩蔽权重最高"
+      },
+      "amb_lab_monitor_console": {
+        "manifestKey": "amb_lab_monitor_console",
+        "type": "continuous_zone_amb",
+        "recBaseDb": 46,
+        "propagationRadiusM": 7.5,
+        "maskingRadiusM": 5,
+        "acousticMaskingWeight": 0.32,
+        "pannerRefDistance": 1.4,
+        "pannerMaxDistance": 8,
+        "pannerRolloff": 1.7,
+        "note": "监控台微弱电流底噪，轻度掩蔽，便于听清走廊异常动静"
+      },
+      "lab_airlock_heavy_slam": {
+        "manifestKey": "lab_airlock_heavy_slam",
+        "type": "impulse_event_sfx",
+        "recBaseDb": 96,
+        "propagationRadiusM": 32,
+        "maskingRadiusM": 16,
+        "acousticMaskingWeight": 0.95,
+        "pannerRefDistance": 3.5,
+        "pannerMaxDistance": 34,
+        "pannerRolloff": 1.1,
+        "entityAlertRadiusM": 28,
+        "note": "气密闸门重型闭合瞬态高分贝冲击，可穿透多层墙体并在 REC 声纹仪表触发高幅峰值与实体聆听吸引"
+      }
+    },
+    "lowSanityInterferenceCurve": {
+      "activationThresholdSanity": 40,
+      "ambientBedKey": "amb_low_sanity_interference",
+      "whisperSfxKey": "sfx_low_sanity_whisper",
+      "bedGainCurve": [
+        {
+          "sanity": 40,
+          "gain": 0
+        },
+        {
+          "sanity": 30,
+          "gain": 0.22
+        },
+        {
+          "sanity": 20,
+          "gain": 0.44
+        },
+        {
+          "sanity": 10,
+          "gain": 0.6
+        },
+        {
+          "sanity": 0,
+          "gain": 0.72
+        }
+      ],
+      "whisperIntervalSecCurve": [
+        {
+          "sanity": 40,
+          "minIntervalSec": 12,
+          "maxIntervalSec": 16
+        },
+        {
+          "sanity": 25,
+          "minIntervalSec": 7.5,
+          "maxIntervalSec": 11
+        },
+        {
+          "sanity": 10,
+          "minIntervalSec": 4.5,
+          "maxIntervalSec": 7
+        },
+        {
+          "sanity": 0,
+          "minIntervalSec": 3.5,
+          "maxIntervalSec": 5.2
+        }
+      ],
+      "whisperHardPanRange": [
+        -1,
+        -0.82,
+        0.82,
+        1
+      ],
+      "entityLocalizationBusDuckingCurve": [
+        {
+          "sanity": 40,
+          "entityBusGainMultiplier": 1,
+          "entityBusLpfHz": 18000
+        },
+        {
+          "sanity": 25,
+          "entityBusGainMultiplier": 0.86,
+          "entityBusLpfHz": 8500
+        },
+        {
+          "sanity": 10,
+          "entityBusGainMultiplier": 0.7,
+          "entityBusLpfHz": 4200
+        },
+        {
+          "sanity": 0,
+          "entityBusGainMultiplier": 0.58,
+          "entityBusLpfHz": 2600
+        }
+      ],
+      "note": "sanity <= 40 起渐入静电干扰底噪与极左/极右随机幻听低语，同时反向压低实体定位总线高频清晰度与增益，制造低理智下的声学信息压制与误导"
     }
   }
 }
