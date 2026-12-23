@@ -116,6 +116,10 @@
 - "rubberduck" — CC0 1.0 — https://opengameart.org/content/80-cc0-creature-sfx （用于：entity_call_reinforce）
 - "qubodup" — CC0 1.0 — https://opengameart.org/content/ghost-monster-voice-moaning-growling （用于：entity_call_reinforce）
 
+## 3D 实体模型
+
+- **"Free Pack - Human Skeleton" by PolyOne Studio (CC BY 4.0)** — 第二关尖叫者骨骼网格。动画来自 Quaternius Universal Animation Library（CC0 1.0）。
+
 ## v4.0 第二关「实验室」新增署名（Level 2 - Laboratory）
 
 ### BGM & 结局八音盒（Kevin MacLeod, CC BY 4.0，须署名）

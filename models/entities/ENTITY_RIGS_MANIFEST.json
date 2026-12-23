@@ -1,0 +1,604 @@
+{
+  "generated": "2026-12-23",
+  "loader": "THREE.GLTFLoader (standard glTF 2.0 + EXT_texture_webp, NO Draco/Meshopt decoder required; Three.js r135+)",
+  "totalModels": 5,
+  "totalBytes": 4542568,
+  "models": [
+    {
+      "file": "shadow_humanoid.glb",
+      "entities": [
+        "static_walker",
+        "pillar_mimic",
+        "x_anomaly",
+        "ent-shadow-lab"
+      ],
+      "role": "Level 0 & Level 2 Shadow Humanoid Entities (tall, gaunt, eerie silhouette with real fingers & procedural head-tilt support)",
+      "license": "CC0 1.0",
+      "author": "Quaternius (quaternius.com)",
+      "source": [
+        "https://quaternius.com/packs/universalbasecharacters.html (via https://github.com/Touhid-HZ/shooter-asset-library/blob/main/assets/characters/q-basechars-superhero-male-fullbody.glb)",
+        "https://quaternius.com/packs/universalanimationlibrary.html (via https://github.com/marginsystems/the-lost-storm/tree/main/public/models/animations/universal)"
+      ],
+      "bytes": 1156056,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "meshes": 3,
+      "triangles": 14318,
+      "materials": [
+        "MI_Hair_1",
+        "MI_Eyes",
+        "MI_Superhero_Male"
+      ],
+      "textureCount": 7,
+      "bboxMeters": {
+        "min": [
+          -0.929,
+          -0.01,
+          -0.163
+        ],
+        "max": [
+          0.929,
+          1.81,
+          0.128
+        ],
+        "size": {
+          "x": 1.859,
+          "y": 1.82,
+          "z": 0.291
+        }
+      },
+      "skinCount": 1,
+      "boneCount": 65,
+      "keyBones": {
+        "root": "root",
+        "pelvis": "pelvis",
+        "spine": [
+          "spine_01",
+          "spine_02",
+          "spine_03"
+        ],
+        "neck": "neck_01",
+        "head": "Head"
+      },
+      "animationCount": 12,
+      "animations": [
+        {
+          "name": "Idle_Loop",
+          "durationSec": 2.5,
+          "channels": 50
+        },
+        {
+          "name": "Zombie_Idle_Loop",
+          "durationSec": 1.333,
+          "channels": 52
+        },
+        {
+          "name": "Walk_Loop",
+          "durationSec": 1.333,
+          "channels": 52
+        },
+        {
+          "name": "Zombie_Walk_Loop",
+          "durationSec": 1.333,
+          "channels": 52
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "durationSec": 0.933,
+          "channels": 52
+        },
+        {
+          "name": "Sprint_Loop",
+          "durationSec": 0.667,
+          "channels": 52
+        },
+        {
+          "name": "Claw_Lunge",
+          "durationSec": 1.067,
+          "channels": 52
+        },
+        {
+          "name": "Zombie_Scratch",
+          "durationSec": 1.8,
+          "channels": 52
+        },
+        {
+          "name": "Crouch_Idle_Loop",
+          "durationSec": 2.933,
+          "channels": 51
+        },
+        {
+          "name": "Hit_Head",
+          "durationSec": 0.433,
+          "channels": 50
+        },
+        {
+          "name": "Death_Collapse",
+          "durationSec": 1.033,
+          "channels": 52
+        },
+        {
+          "name": "Leap",
+          "durationSec": 1.767,
+          "channels": 52
+        }
+      ],
+      "clipMapping": {
+        "idle": "Zombie_Idle_Loop",
+        "idleAlt": "Idle_Loop",
+        "crouchStalk": "Crouch_Idle_Loop",
+        "walk": "Zombie_Walk_Loop",
+        "walkAlt": "Walk_Loop",
+        "jog": "Jog_Fwd_Loop",
+        "chase": "Sprint_Loop",
+        "attack": "Claw_Lunge",
+        "attackAlt": "Zombie_Scratch",
+        "leap": "Leap",
+        "hit": "Hit_Head",
+        "death": "Death_Collapse"
+      },
+      "recommendedScale": {
+        "x": 0.9,
+        "y": 1.16,
+        "z": 0.9
+      },
+      "recommendedYOffset": 0.0,
+      "targetHeightMeters": 2.11,
+      "materialTint": {
+        "color": "#0b0b0f",
+        "roughness": 0.88,
+        "metalness": 0.08,
+        "emissive": "#140406",
+        "eyesMaterial": "MI_Eyes",
+        "eyesEmissive": "#ff2222",
+        "note": "Apply dark obsidian override on MI_Superhero_Male & MI_Hair_1; keep MI_Eyes glowing crimson/white for unsettling Backrooms shadow presence. Layer additive Z/X rotation on Head & neck_01 for listening head-tilt."
+      }
+    },
+    {
+      "file": "screamer_wraith.glb",
+      "entities": [
+        "screamer"
+      ],
+      "role": "Level 2 Screamer (tall, emaciated, realistic anatomical skeletal wraith with violent sprint & shriek animations)",
+      "license": "CC BY 4.0 (attribution required: 'Free Pack - Human Skeleton' by PolyOne Studio, CC BY 4.0)",
+      "author": "PolyOne Studio (mesh, CC BY 4.0) + Quaternius (rig & animations, CC0 1.0)",
+      "source": [
+        "https://sketchfab.com/3d-models/free-pack-human-skeleton-950d0a46531f492ab8715777e312a5bf (rigged variant via https://github.com/marginsystems/the-lost-storm/blob/main/public/models/characters/skeleton.glb)",
+        "https://quaternius.com/packs/universalanimationlibrary.html (via https://github.com/marginsystems/the-lost-storm/tree/main/public/models/animations/clips)"
+      ],
+      "bytes": 905756,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "meshes": 1,
+      "triangles": 8373,
+      "materials": [
+        "M_skeleton"
+      ],
+      "textureCount": 1,
+      "bboxMeters": {
+        "min": [
+          -0.901,
+          0.0,
+          -0.136
+        ],
+        "max": [
+          0.901,
+          1.825,
+          0.131
+        ],
+        "size": {
+          "x": 1.803,
+          "y": 1.825,
+          "z": 0.267
+        }
+      },
+      "skinCount": 1,
+      "boneCount": 53,
+      "keyBones": {
+        "root": "root",
+        "pelvis": "DEF-hips",
+        "spine": [
+          "DEF-spine.001",
+          "DEF-spine.002",
+          "DEF-spine.003"
+        ],
+        "neck": "DEF-neck",
+        "head": "DEF-head"
+      },
+      "animationCount": 10,
+      "animations": [
+        {
+          "name": "Idle_Loop",
+          "durationSec": 2.5,
+          "channels": 50
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "durationSec": 0.917,
+          "channels": 52
+        },
+        {
+          "name": "Sprint_Loop",
+          "durationSec": 0.667,
+          "channels": 52
+        },
+        {
+          "name": "Claw_Lunge",
+          "durationSec": 1.067,
+          "channels": 52
+        },
+        {
+          "name": "Leap",
+          "durationSec": 1.767,
+          "channels": 52
+        },
+        {
+          "name": "Hit_Head",
+          "durationSec": 0.417,
+          "channels": 50
+        },
+        {
+          "name": "Hit_Chest",
+          "durationSec": 0.333,
+          "channels": 50
+        },
+        {
+          "name": "Death_Collapse",
+          "durationSec": 1.033,
+          "channels": 52
+        },
+        {
+          "name": "Spell_Simple_Shoot",
+          "durationSec": 0.5,
+          "channels": 50
+        },
+        {
+          "name": "Punch_Cross",
+          "durationSec": 1.0,
+          "channels": 51
+        }
+      ],
+      "clipMapping": {
+        "idle": "Idle_Loop",
+        "walk": "Jog_Fwd_Loop",
+        "chase": "Sprint_Loop",
+        "scream": "Spell_Simple_Shoot",
+        "attack": "Claw_Lunge",
+        "attackAlt": "Punch_Cross",
+        "leap": "Leap",
+        "hit": "Hit_Head",
+        "hitAlt": "Hit_Chest",
+        "death": "Death_Collapse"
+      },
+      "recommendedScale": {
+        "x": 0.92,
+        "y": 1.18,
+        "z": 0.92
+      },
+      "recommendedYOffset": 0.0,
+      "targetHeightMeters": 2.15,
+      "materialTint": {
+        "color": "#5a524a",
+        "roughness": 0.78,
+        "metalness": 0.12,
+        "emissive": "#1e0505",
+        "note": "Tint M_skeleton charred/decayed bone-ash with faint crimson eye-socket glow; during scream state play Spell_Simple_Shoot (or additive backward pitch on DEF-neck & DEF-head for jaw-agape shriek)."
+      }
+    },
+    {
+      "file": "hound_beast.glb",
+      "entities": [
+        "hound"
+      ],
+      "role": "Level 2 Hound (feral quadrupedal beast with articulated 3-segment neck, head, ears, limbs & 12 built-in animations)",
+      "license": "CC0 1.0",
+      "author": "Quaternius (quaternius.com)",
+      "source": [
+        "https://quaternius.com/packs/ultimateanimatedanimals.html (via https://github.com/trebeljahr/quaternius-showcase/blob/main/public/glb/animals_pack/Wolf.glb)"
+      ],
+      "bytes": 608660,
+      "extensions": [],
+      "meshes": 1,
+      "triangles": 1962,
+      "materials": [
+        "Main",
+        "Main_Light",
+        "Eyes_Black",
+        "Nose"
+      ],
+      "textureCount": 0,
+      "bboxMeters": {
+        "min": [
+          -0.533,
+          -0.01,
+          -2.992
+        ],
+        "max": [
+          0.533,
+          2.671,
+          2.561
+        ],
+        "size": {
+          "x": 1.065,
+          "y": 2.681,
+          "z": 5.553
+        }
+      },
+      "skinCount": 1,
+      "boneCount": 51,
+      "keyBones": {
+        "root": "AnimalArmature",
+        "pelvis": "Body",
+        "spine": [
+          "Back",
+          "Torso",
+          "Torso2",
+          "Torso3"
+        ],
+        "neck": [
+          "Neck1",
+          "Neck2",
+          "Neck3"
+        ],
+        "head": "Head"
+      },
+      "animationCount": 12,
+      "animations": [
+        {
+          "name": "AnimalArmature|Attack",
+          "durationSec": 1.333,
+          "channels": 33
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "durationSec": 1.042,
+          "channels": 41
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "durationSec": 2.5,
+          "channels": 29
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "durationSec": 0.542,
+          "channels": 45
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "durationSec": 0.917,
+          "channels": 49
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "durationSec": 3.333,
+          "channels": 25
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "durationSec": 3.333,
+          "channels": 28
+        },
+        {
+          "name": "AnimalArmature|Idle_2_HeadLow",
+          "durationSec": 4.0,
+          "channels": 27
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "durationSec": 0.667,
+          "channels": 31
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "durationSec": 0.667,
+          "channels": 32
+        },
+        {
+          "name": "AnimalArmature|Jump_ToIdle",
+          "durationSec": 1.333,
+          "channels": 49
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "durationSec": 1.042,
+          "channels": 41
+        }
+      ],
+      "clipMapping": {
+        "idle": "AnimalArmature|Idle",
+        "idleAlt": "AnimalArmature|Idle_2",
+        "sniffListen": "AnimalArmature|Idle_2_HeadLow",
+        "walk": "AnimalArmature|Walk",
+        "chase": "AnimalArmature|Gallop",
+        "leap": "AnimalArmature|Gallop_Jump",
+        "attack": "AnimalArmature|Attack",
+        "feed": "AnimalArmature|Eating",
+        "hitLeft": "AnimalArmature|Idle_HitReact_Left",
+        "hitRight": "AnimalArmature|Idle_HitReact_Right",
+        "death": "AnimalArmature|Death"
+      },
+      "recommendedScale": {
+        "x": 0.42,
+        "y": 0.42,
+        "z": 0.42
+      },
+      "recommendedYOffset": 0.0,
+      "targetHeightMeters": 1.13,
+      "materialTint": {
+        "color": "#1a1414",
+        "roughness": 0.9,
+        "metalness": 0.05,
+        "eyesMaterial": "Eyes_Black",
+        "eyesEmissive": "#ff3b1f",
+        "note": "AnimalArmature has internal 100x Blender export scale (world height ~2.70m, length ~5.60m), so scale root by 0.42 for ~1.13m tall / ~2.35m long feral hound. Override Main/Main_Light to dark matted charcoal-blood fur and Eyes_Black to glowing predatory amber/red."
+      }
+    },
+    {
+      "file": "statue_rigged.glb",
+      "entities": [
+        "statue"
+      ],
+      "role": "Level 2 Statue — Rigged Weeping-Angel Variant (15K-tri sculpted humanoid stone figure that can snap between terrifying skeletal poses when unseen)",
+      "license": "CC0 1.0",
+      "author": "Quaternius (quaternius.com)",
+      "source": [
+        "https://quaternius.com/packs/universalbasecharacters.html (via https://github.com/Touhid-HZ/shooter-asset-library/blob/main/assets/characters/q-basechars-superhero-female-fullbody.glb)",
+        "https://quaternius.com/packs/universalanimationlibrary.html (via https://github.com/marginsystems/the-lost-storm/tree/main/public/models/animations/universal)"
+      ],
+      "bytes": 1298276,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "meshes": 3,
+      "triangles": 15060,
+      "materials": [
+        "MI_Hair_2",
+        "MI_Eyes",
+        "MI_Superhero_Female"
+      ],
+      "textureCount": 7,
+      "bboxMeters": {
+        "min": [
+          -0.834,
+          -0.008,
+          -0.162
+        ],
+        "max": [
+          0.834,
+          1.767,
+          0.14
+        ],
+        "size": {
+          "x": 1.669,
+          "y": 1.775,
+          "z": 0.303
+        }
+      },
+      "skinCount": 1,
+      "boneCount": 65,
+      "keyBones": {
+        "root": "root",
+        "pelvis": "pelvis",
+        "spine": [
+          "spine_01",
+          "spine_02",
+          "spine_03"
+        ],
+        "neck": "neck_01",
+        "head": "Head"
+      },
+      "animationCount": 6,
+      "animations": [
+        {
+          "name": "Idle_Loop",
+          "durationSec": 2.5,
+          "channels": 50
+        },
+        {
+          "name": "Zombie_Idle_Loop",
+          "durationSec": 1.333,
+          "channels": 52
+        },
+        {
+          "name": "Zombie_Walk_Loop",
+          "durationSec": 1.333,
+          "channels": 52
+        },
+        {
+          "name": "Claw_Lunge",
+          "durationSec": 1.067,
+          "channels": 52
+        },
+        {
+          "name": "Crouch_Idle_Loop",
+          "durationSec": 2.933,
+          "channels": 51
+        },
+        {
+          "name": "Leap",
+          "durationSec": 1.767,
+          "channels": 52
+        }
+      ],
+      "clipMapping": {
+        "poseStand": "Idle_Loop",
+        "poseEerie": "Zombie_Idle_Loop",
+        "poseStalk": "Zombie_Walk_Loop",
+        "poseReach": "Claw_Lunge",
+        "poseCrouch": "Crouch_Idle_Loop",
+        "poseLunge": "Leap"
+      },
+      "recommendedScale": {
+        "x": 1.02,
+        "y": 1.05,
+        "z": 1.02
+      },
+      "recommendedYOffset": 0.0,
+      "targetHeightMeters": 1.86,
+      "materialTint": {
+        "color": "#8c8b86",
+        "roughness": 0.92,
+        "metalness": 0.04,
+        "note": "Replace all material maps/colors with weathered concrete/marble stone shader (roughness 0.92, desaturate to #8c8b86) and freeze AnimationMixer timeScale=0 while observed; snap to poseReach/poseCrouch/poseStalk frames between sightings."
+      }
+    },
+    {
+      "file": "gothic_statue.glb",
+      "entities": [
+        "statue"
+      ],
+      "role": "Level 2 Statue — Static Classical Carved-Stone Variant (Poly Haven CC0 10K-tri classical statue, already proven in web-glbs)",
+      "license": "CC0 1.0",
+      "author": "Poly Haven",
+      "source": [
+        "https://polyhaven.com/a/gothic_statue"
+      ],
+      "bytes": 573820,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
+      "meshes": 1,
+      "triangles": 10137,
+      "materials": [
+        "gothic_statue"
+      ],
+      "textureCount": 3,
+      "bboxMeters": {
+        "min": [
+          -0.78,
+          -0.016,
+          -1.189
+        ],
+        "max": [
+          0.692,
+          1.724,
+          0.374
+        ],
+        "size": {
+          "x": 1.473,
+          "y": 1.74,
+          "z": 1.564
+        }
+      },
+      "skinCount": 0,
+      "boneCount": 0,
+      "keyBones": null,
+      "animationCount": 0,
+      "animations": [],
+      "clipMapping": {},
+      "recommendedScale": {
+        "x": 0.85,
+        "y": 0.85,
+        "z": 0.85
+      },
+      "recommendedYOffset": 1.03,
+      "targetHeightMeters": 1.48,
+      "materialTint": {
+        "note": "Already has carved-stone 512px WebP PBR textures; static mesh (0 skins/animations). Use statue_rigged.glb if skeletal pose-shifting is desired, or gothic_statue.glb for classic sculpted stone silhouette."
+      }
+    }
+  ]
+}
