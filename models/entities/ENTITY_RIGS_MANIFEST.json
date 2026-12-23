@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "loader": "THREE.GLTFLoader (standard glTF 2.0 + EXT_texture_webp, NO Draco/Meshopt decoder required; Three.js r135+)",
   "totalModels": 5,
-  "totalBytes": 4542568,
+  "totalBytes": 4781320,
   "models": [
     {
       "file": "shadow_humanoid.glb",
@@ -19,7 +19,7 @@
         "https://quaternius.com/packs/universalbasecharacters.html (via https://github.com/Touhid-HZ/shooter-asset-library/blob/main/assets/characters/q-basechars-superhero-male-fullbody.glb)",
         "https://quaternius.com/packs/universalanimationlibrary.html (via https://github.com/marginsystems/the-lost-storm/tree/main/public/models/animations/universal)"
       ],
-      "bytes": 1156056,
+      "bytes": 1216736,
       "extensions": [
         "EXT_texture_webp"
       ],
@@ -33,19 +33,19 @@
       "textureCount": 7,
       "bboxMeters": {
         "min": [
-          -0.929,
+          -1.035,
           -0.01,
-          -0.163
+          -0.149
         ],
         "max": [
-          0.929,
-          1.81,
+          1.035,
+          1.837,
           0.128
         ],
         "size": {
-          "x": 1.859,
-          "y": 1.82,
-          "z": 0.291
+          "x": 2.07,
+          "y": 1.847,
+          "z": 0.277
         }
       },
       "skinCount": 1,
@@ -153,7 +153,9 @@
         "eyesMaterial": "MI_Eyes",
         "eyesEmissive": "#ff2222",
         "note": "Apply dark obsidian override on MI_Superhero_Male & MI_Hair_1; keep MI_Eyes glowing crimson/white for unsettling Backrooms shadow presence. Layer additive Z/X rotation on Head & neck_01 for listening head-tilt."
-      }
+      },
+      "specialization": "v2 bespoke 畸变黑影: gaunt torso (chest/shoulders ~0.73x, waist pinched), rib undulation, slight hunch, asymmetric shoulders, elongated faceless head (nose/lips/chin flattened, mouth sealed, ears flattened into skull), deep hollow eye sockets with recessed shrunken red eye glints, brows sunk, thinned arms, forearms/hands elongated with tapered needle claws (~+30% finger length). Bespoke 512px WebP charred-tar albedo/normal/roughness (roughness 0.85-0.95).",
+      "specializationVersion": "v2"
     },
     {
       "file": "screamer_wraith.glb",
@@ -167,7 +169,7 @@
         "https://sketchfab.com/3d-models/free-pack-human-skeleton-950d0a46531f492ab8715777e312a5bf (rigged variant via https://github.com/marginsystems/the-lost-storm/blob/main/public/models/characters/skeleton.glb)",
         "https://quaternius.com/packs/universalanimationlibrary.html (via https://github.com/marginsystems/the-lost-storm/tree/main/public/models/animations/clips)"
       ],
-      "bytes": 905756,
+      "bytes": 917680,
       "extensions": [
         "EXT_texture_webp"
       ],
@@ -179,19 +181,19 @@
       "textureCount": 1,
       "bboxMeters": {
         "min": [
-          -0.901,
-          0.0,
-          -0.136
+          -0.909,
+          -0.0,
+          -0.107
         ],
         "max": [
-          0.901,
-          1.825,
+          0.909,
+          1.831,
           0.131
         ],
         "size": {
-          "x": 1.803,
-          "y": 1.825,
-          "z": 0.267
+          "x": 1.819,
+          "y": 1.831,
+          "z": 0.238
         }
       },
       "skinCount": 1,
@@ -285,7 +287,9 @@
         "metalness": 0.12,
         "emissive": "#1e0505",
         "note": "Tint M_skeleton charred/decayed bone-ash with faint crimson eye-socket glow; during scream state play Spell_Simple_Shoot (or additive backward pitch on DEF-neck & DEF-head for jaw-agape shriek)."
-      }
+      },
+      "specialization": "v2 bespoke 裂颚尖啸者: mandible + lower teeth rotated ~30deg open around the jaw hinge and stretched 1.22x downward into a gaping silent scream, cheekbones narrowed, eye sockets deepened, cranium slightly elongated, ribcage narrowed with irregular jagged rib tips, upper spine hunched forward, fingers elongated +28% into needle claws. Bespoke 512px WebP scorched wet specimen-bone albedo with soot and dried-crimson stains.",
+      "specializationVersion": "v2"
     },
     {
       "file": "hound_beast.glb",
@@ -298,8 +302,10 @@
       "source": [
         "https://quaternius.com/packs/ultimateanimatedanimals.html (via https://github.com/trebeljahr/quaternius-showcase/blob/main/public/glb/animals_pack/Wolf.glb)"
       ],
-      "bytes": 608660,
-      "extensions": [],
+      "bytes": 629380,
+      "extensions": [
+        "EXT_texture_webp"
+      ],
       "meshes": 1,
       "triangles": 1962,
       "materials": [
@@ -308,22 +314,22 @@
         "Eyes_Black",
         "Nose"
       ],
-      "textureCount": 0,
+      "textureCount": 1,
       "bboxMeters": {
         "min": [
-          -0.533,
-          -0.01,
-          -2.992
+          -0.524,
+          -0.011,
+          -2.081
         ],
         "max": [
-          0.533,
-          2.671,
-          2.561
+          0.524,
+          2.475,
+          2.56
         ],
         "size": {
-          "x": 1.065,
-          "y": 2.681,
-          "z": 5.553
+          "x": 1.049,
+          "y": 2.486,
+          "z": 4.641
         }
       },
       "skinCount": 1,
@@ -434,7 +440,9 @@
         "eyesMaterial": "Eyes_Black",
         "eyesEmissive": "#ff3b1f",
         "note": "AnimalArmature has internal 100x Blender export scale (world height ~2.70m, length ~5.60m), so scale root by 0.42 for ~1.13m tall / ~2.35m long feral hound. Override Main/Main_Light to dark matted charcoal-blood fur and Eyes_Black to glowing predatory amber/red."
-      }
+      },
+      "specialization": "v2 bespoke 畸形盲犬: upright wolf ears collapsed into flat scarred nubs, snout flattened/widened into blind predator muzzle, eyes sunken, flanks narrowed (~0.68x) with tucked belly and raised spine ridge, tail thinned ~0.45x, shortened 30% and drooping, front legs lengthened ~14%. Added cylindrical TEXCOORD_0 + bespoke 512px WebP hairless hide albedo (EXT_texture_webp).",
+      "specializationVersion": "v2"
     },
     {
       "file": "statue_rigged.glb",
@@ -448,7 +456,7 @@
         "https://quaternius.com/packs/universalbasecharacters.html (via https://github.com/Touhid-HZ/shooter-asset-library/blob/main/assets/characters/q-basechars-superhero-female-fullbody.glb)",
         "https://quaternius.com/packs/universalanimationlibrary.html (via https://github.com/marginsystems/the-lost-storm/tree/main/public/models/animations/universal)"
       ],
-      "bytes": 1298276,
+      "bytes": 1418432,
       "extensions": [
         "EXT_texture_webp"
       ],
@@ -462,19 +470,19 @@
       "textureCount": 7,
       "bboxMeters": {
         "min": [
-          -0.834,
-          -0.008,
-          -0.162
+          -0.832,
+          -0.011,
+          -0.164
         ],
         "max": [
-          0.834,
-          1.767,
-          0.14
+          0.835,
+          1.768,
+          0.141
         ],
         "size": {
-          "x": 1.669,
-          "y": 1.775,
-          "z": 0.303
+          "x": 1.667,
+          "y": 1.779,
+          "z": 0.305
         }
       },
       "skinCount": 1,
@@ -543,7 +551,9 @@
         "roughness": 0.92,
         "metalness": 0.04,
         "note": "Replace all material maps/colors with weathered concrete/marble stone shader (roughness 0.92, desaturate to #8c8b86) and freeze AnimationMixer timeScale=0 while observed; snap to poseReach/poseCrouch/poseStalk frames between sightings."
-      }
+      },
+      "specialization": "v2 bespoke 风化裂纹石像: low/medium-frequency eroded chipped-stone displacement along normals, diagonal fracture seam across torso/neck, contours slightly flattened, face flattened (nose/lips), mouth sealed, hollow blank eye pits, lashes/brows sunk into stone. Bespoke 512px WebP cracked laboratory concrete albedo/normal/roughness (roughness 0.92-0.98) with mold drips and rust bleed.",
+      "specializationVersion": "v2"
     },
     {
       "file": "gothic_statue.glb",
@@ -556,7 +566,7 @@
       "source": [
         "https://polyhaven.com/a/gothic_statue"
       ],
-      "bytes": 573820,
+      "bytes": 599092,
       "extensions": [
         "EXT_texture_webp"
       ],
@@ -568,19 +578,19 @@
       "textureCount": 3,
       "bboxMeters": {
         "min": [
-          -0.78,
-          -0.016,
-          -1.189
+          -0.783,
+          -0.017,
+          -1.19
         ],
         "max": [
-          0.692,
-          1.724,
-          0.374
+          0.69,
+          1.725,
+          0.375
         ],
         "size": {
           "x": 1.473,
-          "y": 1.74,
-          "z": 1.564
+          "y": 1.742,
+          "z": 1.565
         }
       },
       "skinCount": 0,
@@ -598,7 +608,10 @@
       "targetHeightMeters": 1.48,
       "materialTint": {
         "note": "Already has carved-stone 512px WebP PBR textures; static mesh (0 skins/animations). Use statue_rigged.glb if skeletal pose-shifting is desired, or gothic_statue.glb for classic sculpted stone silhouette."
-      }
+      },
+      "specialization": "v2 weathered variant: erosion/chip displacement along normals + same cracked concrete albedo/roughness as statue_rigged.",
+      "specializationVersion": "v2"
     }
-  ]
+  ],
+  "specialization": "T-35 v2: all entity meshes directly re-sculpted (vertex POSITION/NORMAL, bone-weight targeted) and re-textured with bespoke procedural 512px WebP; skins, joints, JOINTS_0/WEIGHTS_0, inverseBindMatrices, nodes and animation clips are byte-identical to v1, so existing AnimationMixer clip mappings remain valid. NOTE: the live game currently clears material.map on entity materials and applies flat tint colors, so the in-game look is driven by the geometry specialization; the embedded textures apply in any loader that keeps glTF materials."
 }
