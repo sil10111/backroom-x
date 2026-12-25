@@ -10,7 +10,7 @@
   },
   "player_fp_rig": {
     "file": "player_fp_rig.glb",
-    "bytes": 5331820,
+    "bytes": 7235512,
     "triangles": 47842,
     "vertices": 58726,
     "bone_count": 56,
@@ -205,7 +205,7 @@
   },
   "player_td_rig": {
     "file": "player_td_rig.glb",
-    "bytes": 3795980,
+    "bytes": 5641680,
     "triangles": 46458,
     "vertices": 34434,
     "bone_count": 55,
@@ -399,5 +399,14 @@
     "td_arms": "Upper arms and forearms thickened into bulky hazmat sleeves.",
     "td_tucked_leg": "Leg_R_Hip scale is 0.001 during TD_Idle, TD_Walk, TD_Sprint and TD_Hurt_Flinch, and returns to 1.0 during the TD_Kick extension.",
     "preserved": "Bone names, socket names and all 10 FP + 5 TD animation clip names unchanged."
+  },
+  "hand_grip_pass": {
+    "fp_hands": "Rebuilt anatomical gloved hands. Holding clips FP_Idle_Breath, FP_Walk_Loop, FP_Sprint_Loop, FP_Equip_Item and FP_Use_Item pose the right hand wrapped around the flashlight, with Socket_RightHand in the palm and +Y/+forward aligned to the beam. Left arm is lowered out of the forward view. FP_Reload_Pistol keeps the left-hand reload and uses the right grip. Kick and pounce clips are unchanged.",
+    "td_arms": "TD_Idle, TD_Walk, TD_Sprint, TD_Kick and TD_Hurt_Flinch bring both upper arms down beside the torso. The right elbow bends forward so the right hand holds the flashlight in front of the right hip, beam forward. Socket_TD_RightHand sits in the curled palm. The left arm hangs and swings slightly on walk and sprint.",
+    "socket_rest": "Rest-pose socket local transforms are unchanged; the palm placement is keyed on the socket bone inside the clips.",
+    "verification": [
+      "verify_fp_hand_grip.png",
+      "verify_td_natural_arms.png"
+    ]
   }
 }
