@@ -1,0 +1,696 @@
+{
+  "name": "Backroom X realistic PBR props v1",
+  "units": "meters",
+  "coordinateSystem": {
+    "space": "glTF",
+    "origin": "natural right-hand palm grip center",
+    "forward": "+Y",
+    "up": "+Z",
+    "right": "+X",
+    "note": "The written brief asked for forward along -Z and up along +Y. The exported player rig player_fp_rig.glb was measured instead: Socket_RightHand local +Y points along character forward, local +Z points up, local +X points right, and local -Z points down. Props are authored in the socket frame so parenting them directly to Socket_RightHand aims flashlights, the flare gun and the pistol straight ahead. If a caller expects the brief axes, rotate the prop -90 degrees about X (glTF -Z forward becomes +Y forward)."
+  },
+  "props": [
+    {
+      "file": "prop_flashlight.glb",
+      "nameZh": "强光手电 / 制式战术手电",
+      "dimensionsMeters": {
+        "x": 0.0432,
+        "y": 0.1927,
+        "z": 0.0432
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.0216,
+          -0.0859,
+          -0.0216
+        ],
+        "max": [
+          0.0216,
+          0.1068,
+          0.0216
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 5234,
+      "fileSizeBytes": 292780,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_flashlight_PBR",
+        "prop_flashlight_glass"
+      ],
+      "extensionsUsed": [
+        "KHR_materials_transmission",
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_high_power_flashlight.glb",
+      "nameZh": "高功率手电",
+      "dimensionsMeters": {
+        "x": 0.0804,
+        "y": 0.2731,
+        "z": 0.0804
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.0402,
+          -0.1171,
+          -0.0402
+        ],
+        "max": [
+          0.0402,
+          0.156,
+          0.0402
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 6566,
+      "fileSizeBytes": 339660,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_high_power_flashlight_PBR",
+        "prop_high_power_flashlight_glass"
+      ],
+      "extensionsUsed": [
+        "KHR_materials_transmission",
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_flare_gun.glb",
+      "nameZh": "信号枪",
+      "dimensionsMeters": {
+        "x": 0.0384,
+        "y": 0.1991,
+        "z": 0.1498
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.0192,
+          -0.0781,
+          -0.0899
+        ],
+        "max": [
+          0.0192,
+          0.121,
+          0.0598
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 3700,
+      "fileSizeBytes": 261696,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_flare_gun_PBR"
+      ],
+      "extensionsUsed": [
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_flare_round.glb",
+      "nameZh": "信号弹",
+      "dimensionsMeters": {
+        "x": 0.03,
+        "y": 0.03,
+        "z": 0.075
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.015,
+          -0.015,
+          -0.0375
+        ],
+        "max": [
+          0.015,
+          0.015,
+          0.0375
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 2724,
+      "fileSizeBytes": 189660,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_flare_round_PBR"
+      ],
+      "extensionsUsed": [
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_blue_flare_round.glb",
+      "nameZh": "实验性强化信号弹",
+      "dimensionsMeters": {
+        "x": 0.03,
+        "y": 0.03,
+        "z": 0.085
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.015,
+          -0.015,
+          -0.0425
+        ],
+        "max": [
+          0.015,
+          0.015,
+          0.0425
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 4456,
+      "fileSizeBytes": 218668,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_blue_flare_round_PBR",
+        "blue_phosphor"
+      ],
+      "extensionsUsed": [
+        "KHR_materials_emissive_strength",
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_almond_water.glb",
+      "nameZh": "杏仁水",
+      "dimensionsMeters": {
+        "x": 0.066,
+        "y": 0.066,
+        "z": 0.2005
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.033,
+          -0.033,
+          -0.1
+        ],
+        "max": [
+          0.033,
+          0.033,
+          0.1005
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 3418,
+      "fileSizeBytes": 162936,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_almond_water_PBR"
+      ],
+      "extensionsUsed": [
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_enhanced_almond_water.glb",
+      "nameZh": "强化杏仁水",
+      "dimensionsMeters": {
+        "x": 0.0745,
+        "y": 0.074,
+        "z": 0.215
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.0373,
+          -0.037,
+          -0.105
+        ],
+        "max": [
+          0.0373,
+          0.037,
+          0.11
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 4084,
+      "fileSizeBytes": 234500,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_enhanced_almond_water_PBR",
+        "prop_enhanced_almond_water_glass"
+      ],
+      "extensionsUsed": [
+        "KHR_materials_transmission",
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_medkit.glb",
+      "nameZh": "急救包",
+      "dimensionsMeters": {
+        "x": 0.242,
+        "y": 0.0928,
+        "z": 0.1995
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.121,
+          -0.048,
+          -0.106
+        ],
+        "max": [
+          0.121,
+          0.0448,
+          0.0935
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 1708,
+      "fileSizeBytes": 187812,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_medkit_PBR"
+      ],
+      "extensionsUsed": [
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_pistol_m9x.glb",
+      "nameZh": "M9-X 手枪",
+      "dimensionsMeters": {
+        "x": 0.0334,
+        "y": 0.1894,
+        "z": 0.1445
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.0167,
+          -0.0719,
+          -0.0946
+        ],
+        "max": [
+          0.0167,
+          0.1175,
+          0.0499
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 2776,
+      "fileSizeBytes": 266472,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_pistol_m9x_PBR"
+      ],
+      "extensionsUsed": [
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_battery.glb",
+      "nameZh": "备用电池",
+      "dimensionsMeters": {
+        "x": 0.06,
+        "y": 0.03,
+        "z": 0.0895
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.03,
+          -0.015,
+          -0.045
+        ],
+        "max": [
+          0.03,
+          0.015,
+          0.0445
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 2392,
+      "fileSizeBytes": 147280,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_battery_PBR"
+      ],
+      "extensionsUsed": [
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_nvg.glb",
+      "nameZh": "夜视仪",
+      "dimensionsMeters": {
+        "x": 0.1472,
+        "y": 0.136,
+        "z": 0.1042
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.0622,
+          -0.07,
+          -0.0262
+        ],
+        "max": [
+          0.085,
+          0.066,
+          0.078
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 6168,
+      "fileSizeBytes": 343472,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_nvg_PBR",
+        "prop_nvg_glass.001"
+      ],
+      "extensionsUsed": [
+        "KHR_materials_transmission",
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    },
+    {
+      "file": "prop_crawl_reinforcer.glb",
+      "nameZh": "过人洞加固器",
+      "dimensionsMeters": {
+        "x": 0.068,
+        "y": 0.338,
+        "z": 0.0739
+      },
+      "boundingBoxMeters": {
+        "min": [
+          -0.034,
+          -0.17,
+          -0.034
+        ],
+        "max": [
+          0.034,
+          0.168,
+          0.0399
+        ]
+      },
+      "gripOrigin": [
+        0,
+        0,
+        0
+      ],
+      "forwardAxis": "+Y",
+      "upAxis": "+Z",
+      "rightAxis": "+X",
+      "suggestedFirstPersonScale": 1.0,
+      "worldPickupScale": 1.0,
+      "triangles": 4204,
+      "fileSizeBytes": 271120,
+      "textures": {
+        "mimeTypes": [
+          "image/webp",
+          "image/webp",
+          "image/webp"
+        ],
+        "baseColor": true,
+        "metallicRoughness": true,
+        "normal": true,
+        "resolution": 512
+      },
+      "materials": [
+        "prop_crawl_reinforcer_PBR"
+      ],
+      "extensionsUsed": [
+        "EXT_texture_webp"
+      ],
+      "hasNaN": false,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    }
+  ]
+}

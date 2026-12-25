@@ -1,0 +1,403 @@
+{
+  "asset": "backroom-x-player-rigs-v1",
+  "coordinate_system": {
+    "space": "glTF",
+    "up": "+Y",
+    "forward": "-Z",
+    "right": "+X",
+    "units": "meters",
+    "fps": 30
+  },
+  "player_fp_rig": {
+    "file": "player_fp_rig.glb",
+    "bytes": 5331820,
+    "triangles": 47842,
+    "vertices": 58726,
+    "bone_count": 56,
+    "bones": [
+      "Root",
+      "Pelvis",
+      "Leg_R_Hip",
+      "Leg_R_Thigh",
+      "Leg_R_Shin",
+      "Leg_R_Ankle",
+      "Leg_R_Boot",
+      "Leg_R_Toe",
+      "Leg_L_Hip",
+      "Leg_L_Thigh",
+      "Leg_L_Shin",
+      "Leg_L_Ankle",
+      "Leg_L_Boot",
+      "Leg_L_Toe",
+      "Arm_R_Shoulder",
+      "Arm_R_UpperArm",
+      "Arm_R_Forearm",
+      "Arm_R_Wrist",
+      "Arm_R_Hand",
+      "Finger_R_Index_01",
+      "Finger_R_Index_02",
+      "Finger_R_Index_03",
+      "Finger_R_Middle_01",
+      "Finger_R_Middle_02",
+      "Finger_R_Middle_03",
+      "Finger_R_Ring_01",
+      "Finger_R_Ring_02",
+      "Finger_R_Ring_03",
+      "Finger_R_Pinky_01",
+      "Finger_R_Pinky_02",
+      "Finger_R_Pinky_03",
+      "Finger_R_Thumb_01",
+      "Finger_R_Thumb_02",
+      "Finger_R_Thumb_03",
+      "Socket_RightHand",
+      "Arm_L_Shoulder",
+      "Arm_L_UpperArm",
+      "Arm_L_Forearm",
+      "Arm_L_Wrist",
+      "Arm_L_Hand",
+      "Finger_L_Index_01",
+      "Finger_L_Index_02",
+      "Finger_L_Index_03",
+      "Finger_L_Middle_01",
+      "Finger_L_Middle_02",
+      "Finger_L_Middle_03",
+      "Finger_L_Ring_01",
+      "Finger_L_Ring_02",
+      "Finger_L_Ring_03",
+      "Finger_L_Pinky_01",
+      "Finger_L_Pinky_02",
+      "Finger_L_Pinky_03",
+      "Finger_L_Thumb_01",
+      "Finger_L_Thumb_02",
+      "Finger_L_Thumb_03",
+      "Socket_LeftHand"
+    ],
+    "camera_local": {
+      "camera_at": [
+        0,
+        0,
+        0
+      ],
+      "look": "-Z",
+      "root_translation": [
+        0,
+        -0.7,
+        0.02
+      ],
+      "note": "Rig is authored in camera-local glTF space. Parent the armature root to the first-person camera. No head or torso is modeled. Legs rest below y=-1.1 and enter frame only on kick clips."
+    },
+    "sockets": {
+      "Socket_RightHand": {
+        "parent": "Arm_R_Hand",
+        "local_translation": [
+          -0.0058,
+          0.0147,
+          -0.02
+        ],
+        "local_rotation_xyzw": [
+          -0.0664,
+          0.0,
+          -0.1411,
+          0.9878
+        ],
+        "held_item_forward": "-Z in idle"
+      },
+      "Socket_LeftHand": {
+        "parent": "Arm_L_Hand",
+        "local_translation": [
+          0.0058,
+          0.0147,
+          -0.02
+        ],
+        "local_rotation_xyzw": [
+          -0.0664,
+          0.0,
+          0.1411,
+          0.9878
+        ]
+      }
+    },
+    "bounding_box": {
+      "min": [
+        -0.355,
+        -1.859,
+        -0.747
+      ],
+      "max": [
+        0.354,
+        -0.221,
+        0.112
+      ]
+    },
+    "animations": [
+      {
+        "name": "FP_Idle_Breath",
+        "duration": 3.0,
+        "loop": true
+      },
+      {
+        "name": "FP_Walk_Loop",
+        "duration": 0.9,
+        "loop": true
+      },
+      {
+        "name": "FP_Sprint_Loop",
+        "duration": 0.533,
+        "loop": true
+      },
+      {
+        "name": "FP_Equip_Item",
+        "duration": 0.267,
+        "loop": false
+      },
+      {
+        "name": "FP_Use_Item",
+        "duration": 0.833,
+        "loop": false
+      },
+      {
+        "name": "FP_Reload_Pistol",
+        "duration": 1.133,
+        "loop": false
+      },
+      {
+        "name": "FP_Kick_Stand",
+        "duration": 0.6,
+        "loop": false,
+        "contact_time": 0.13,
+        "phases": {
+          "chamber": [
+            0.0,
+            0.1
+          ],
+          "snap_thrust": [
+            0.1,
+            0.14
+          ],
+          "impact_hold": [
+            0.14,
+            0.22
+          ],
+          "recover": [
+            0.22,
+            0.62
+          ]
+        }
+      },
+      {
+        "name": "FP_Pounce_Struggle_Loop",
+        "duration": 1.2,
+        "loop": true
+      },
+      {
+        "name": "FP_Pounce_Flare_Counter",
+        "duration": 0.933,
+        "loop": false,
+        "fire_time": 0.3
+      },
+      {
+        "name": "FP_Pounce_Kick_Counter",
+        "duration": 0.9,
+        "loop": false,
+        "contact_time": 0.28
+      }
+    ]
+  },
+  "player_td_rig": {
+    "file": "player_td_rig.glb",
+    "bytes": 3795980,
+    "triangles": 46458,
+    "vertices": 34434,
+    "bone_count": 55,
+    "bones": [
+      "Root",
+      "Pelvis",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Hood",
+      "Pack",
+      "Arm_R_Shoulder",
+      "Arm_R_UpperArm",
+      "Arm_R_Forearm",
+      "Arm_R_Wrist",
+      "Arm_R_Hand",
+      "Finger_R_Index_01",
+      "Finger_R_Index_02",
+      "Finger_R_Index_03",
+      "Finger_R_Middle_01",
+      "Finger_R_Middle_02",
+      "Finger_R_Middle_03",
+      "Finger_R_Ring_01",
+      "Finger_R_Ring_02",
+      "Finger_R_Ring_03",
+      "Finger_R_Pinky_01",
+      "Finger_R_Pinky_02",
+      "Finger_R_Pinky_03",
+      "Finger_R_Thumb_01",
+      "Finger_R_Thumb_02",
+      "Finger_R_Thumb_03",
+      "Socket_TD_RightHand",
+      "Arm_L_Shoulder",
+      "Arm_L_UpperArm",
+      "Arm_L_Forearm",
+      "Arm_L_Wrist",
+      "Arm_L_Hand",
+      "Finger_L_Index_01",
+      "Finger_L_Index_02",
+      "Finger_L_Index_03",
+      "Finger_L_Middle_01",
+      "Finger_L_Middle_02",
+      "Finger_L_Middle_03",
+      "Finger_L_Ring_01",
+      "Finger_L_Ring_02",
+      "Finger_L_Ring_03",
+      "Finger_L_Pinky_01",
+      "Finger_L_Pinky_02",
+      "Finger_L_Pinky_03",
+      "Finger_L_Thumb_01",
+      "Finger_L_Thumb_02",
+      "Finger_L_Thumb_03",
+      "Socket_TD_LeftHand",
+      "Leg_R_Hip",
+      "Leg_R_Thigh",
+      "Leg_R_Shin",
+      "Leg_R_Ankle",
+      "Leg_R_Boot",
+      "Leg_R_Toe"
+    ],
+    "root_translation": [
+      0,
+      0.95,
+      0.02
+    ],
+    "silhouette": "Oblique top-down upper body: hood, visor rim, shoulders, backpack, arms and gloves. Right leg is folded under the coat hem except during TD_Kick.",
+    "sockets": {
+      "Socket_TD_RightHand": {
+        "parent": "Arm_R_Hand",
+        "local_translation": [
+          -0.004,
+          0.0251,
+          -0.016
+        ],
+        "local_rotation_xyzw": [
+          0.0875,
+          0.0,
+          -0.1312,
+          0.9875
+        ]
+      },
+      "Socket_TD_LeftHand": {
+        "parent": "Arm_L_Hand",
+        "local_translation": [
+          0.004,
+          0.0251,
+          -0.016
+        ],
+        "local_rotation_xyzw": [
+          0.0875,
+          0.0,
+          0.1312,
+          0.9875
+        ]
+      }
+    },
+    "bounding_box": {
+      "min": [
+        -0.354,
+        0.481,
+        -0.6
+      ],
+      "max": [
+        0.354,
+        1.696,
+        0.225
+      ]
+    },
+    "animations": [
+      {
+        "name": "TD_Idle",
+        "duration": 2.6,
+        "loop": true
+      },
+      {
+        "name": "TD_Walk",
+        "duration": 0.833,
+        "loop": true
+      },
+      {
+        "name": "TD_Sprint",
+        "duration": 0.5,
+        "loop": true
+      },
+      {
+        "name": "TD_Kick",
+        "duration": 0.6,
+        "loop": false,
+        "contact_time": 0.13
+      },
+      {
+        "name": "TD_Hurt_Flinch",
+        "duration": 0.433,
+        "loop": false
+      }
+    ]
+  },
+  "textures": {
+    "embedded": true,
+    "format": "image/webp",
+    "resolution": "1024x1024",
+    "hazmat": {
+      "base": "#a88830 weathered Async mustard-ochre",
+      "maps": [
+        "baseColor",
+        "normal",
+        "metallicRoughness"
+      ],
+      "roughness": "0.78-0.92",
+      "detail": "subtle woven ripstop grain; harsh mottled blotches and diagonal streaks removed"
+    },
+    "rubber": {
+      "base": "#1f2127 matte dark charcoal-black",
+      "maps": [
+        "baseColor",
+        "normal",
+        "metallicRoughness"
+      ],
+      "roughness": "0.58-0.78"
+    },
+    "tape": {
+      "maps": [
+        "baseColor",
+        "normal"
+      ],
+      "roughness": 0.72,
+      "base": "#26282d dark charcoal ribbed duct tape"
+    },
+    "td_extra": [
+      "SmokyVisor roughness 0.18",
+      "ScuffedPolymer"
+    ],
+    "sole": {
+      "base": "#1a1c21 dark charcoal",
+      "maps": [
+        "baseColor",
+        "normal",
+        "metallicRoughness"
+      ]
+    }
+  },
+  "notes": [
+    "Limb chains are skin-modifier meshes fused with voxel remesh so elbows, wrists, fingers, knees and ankles stay continuous.",
+    "Sole lugs, eyelets and some straps remain separate shells seated on the boot/suit rather than welded joints.",
+    "FP_Kick_Stand exported duration is 0.60s (18 frames at 30fps); contact remains at 0.13s."
+  ],
+  "polish_pass": {
+    "boots": "Round sole lugs replaced with flat beveled chevron rubber tread bars seated under the sole, plus ribbed midsole welt, squared reinforced toe cap, dark lace-up tongue and collar, on both FP and TD boots.",
+    "materials": "Gloves and boots are matte dark charcoal rubber; hazmat is weathered mustard-ochre; wrist seals are flush dark charcoal ribbed tape cuffs.",
+    "td_wrist": "Floating yellow wrist ring removed; sleeve to tape cuff to glove transition is continuous.",
+    "td_arms": "Upper arms and forearms thickened into bulky hazmat sleeves.",
+    "td_tucked_leg": "Leg_R_Hip scale is 0.001 during TD_Idle, TD_Walk, TD_Sprint and TD_Hurt_Flinch, and returns to 1.0 during the TD_Kick extension.",
+    "preserved": "Bone names, socket names and all 10 FP + 5 TD animation clip names unchanged."
+  }
+}
