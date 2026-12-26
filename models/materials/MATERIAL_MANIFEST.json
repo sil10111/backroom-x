@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "source": "crafting-warehouse-v1/economy.json",
+  "units": "meters",
+  "note": "GLBs centered at origin, max dimension 0.18 m, glTF Y-up. GLBs use EXT_texture_webp + KHR_mesh_quantization. Icons are 256x256 RGBA PNG with transparent background.",
+  "materials": [
+    {
+      "id": "mat_low_tape",
+      "tier": "low",
+      "name": "潮湿绝缘胶卷",
+      "glb": "mat_low_tape.glb",
+      "icon": "icons/mat_low_tape.png",
+      "glbBytes": 316660,
+      "iconSize": [
+        256,
+        256
+      ],
+      "suggestedGamePaths": {
+        "model": "models/meta/mat_low_tape.glb",
+        "icon": "icons/meta/mat_low_tape.webp"
+      }
+    },
+    {
+      "id": "mat_low_relay",
+      "tier": "low",
+      "name": "生锈继电器",
+      "glb": "mat_low_relay.glb",
+      "icon": "icons/mat_low_relay.png",
+      "glbBytes": 269280,
+      "iconSize": [
+        256,
+        256
+      ],
+      "suggestedGamePaths": {
+        "model": "models/meta/mat_low_relay.glb",
+        "icon": "icons/meta/mat_low_relay.webp"
+      }
+    },
+    {
+      "id": "mat_low_fiber",
+      "tier": "low",
+      "name": "泛黄纤维布料",
+      "glb": "mat_low_fiber.glb",
+      "icon": "icons/mat_low_fiber.png",
+      "glbBytes": 292240,
+      "iconSize": [
+        256,
+        256
+      ],
+      "suggestedGamePaths": {
+        "model": "models/meta/mat_low_fiber.glb",
+        "icon": "icons/meta/mat_low_fiber.webp"
+      }
+    },
+    {
+      "id": "mat_mid_cell",
+      "tier": "mid",
+      "name": "高密锂电芯",
+      "glb": "mat_mid_cell.glb",
+      "icon": "icons/mat_mid_cell.png",
+      "glbBytes": 204236,
+      "iconSize": [
+        256,
+        256
+      ],
+      "suggestedGamePaths": {
+        "model": "models/meta/mat_mid_cell.glb",
+        "icon": "icons/meta/mat_mid_cell.webp"
+      }
+    },
+    {
+      "id": "mat_mid_valve",
+      "tier": "mid",
+      "name": "耐压密封阀",
+      "glb": "mat_mid_valve.glb",
+      "icon": "icons/mat_mid_valve.png",
+      "glbBytes": 348832,
+      "iconSize": [
+        256,
+        256
+      ],
+      "suggestedGamePaths": {
+        "model": "models/meta/mat_mid_valve.glb",
+        "icon": "icons/meta/mat_mid_valve.webp"
+      }
+    },
+    {
+      "id": "mat_mid_conduit",
+      "tier": "mid",
+      "name": "工业荧光导管",
+      "glb": "mat_mid_conduit.glb",
+      "icon": "icons/mat_mid_conduit.png",
+      "glbBytes": 192092,
+      "iconSize": [
+        256,
+        256
+      ],
+      "suggestedGamePaths": {
+        "model": "models/meta/mat_mid_conduit.glb",
+        "icon": "icons/meta/mat_mid_conduit.webp"
+      }
+    },
+    {
+      "id": "mat_high_phosphor",
+      "tier": "high",
+      "name": "异常蓝磷晶管",
+      "glb": "mat_high_phosphor.glb",
+      "icon": "icons/mat_high_phosphor.png",
+      "glbBytes": 296468,
+      "iconSize": [
+        256,
+        256
+      ],
+      "suggestedGamePaths": {
+        "model": "models/meta/mat_high_phosphor.glb",
+        "icon": "icons/meta/mat_high_phosphor.webp"
+      }
+    },
+    {
+      "id": "mat_high_prism",
+      "tier": "high",
+      "name": "军规光学棱镜",
+      "glb": "mat_high_prism.glb",
+      "icon": "icons/mat_high_prism.png",
+      "glbBytes": 98352,
+      "iconSize": [
+        256,
+        256
+      ],
+      "suggestedGamePaths": {
+        "model": "models/meta/mat_high_prism.glb",
+        "icon": "icons/meta/mat_high_prism.webp"
+      }
+    },
+    {
+      "id": "mat_high_core",
+      "tier": "high",
+      "name": "Async 实验级稳压核心",
+      "glb": "mat_high_core.glb",
+      "icon": "icons/mat_high_core.png",
+      "glbBytes": 155784,
+      "iconSize": [
+        256,
+        256
+      ],
+      "suggestedGamePaths": {
+        "model": "models/meta/mat_high_core.glb",
+        "icon": "icons/meta/mat_high_core.webp"
+      }
+    }
+  ]
+}
