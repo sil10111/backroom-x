@@ -147,6 +147,19 @@
         "model": "models/meta/mat_high_core.glb",
         "icon": "icons/meta/mat_high_core.webp"
       }
+    },
+    {
+      "id": "mat_exp_reinforce",
+      "tier": "exp",
+      "name": "实验性强化材料",
+      "glb": "mat_exp_reinforce.glb",
+      "icon": "icons/mat_exp_reinforce.png",
+      "glbBytes": 13664,
+      "iconSize": [256, 256],
+      "suggestedGamePaths": {
+        "model": "models/materials/mat_exp_reinforce.glb",
+        "icon": "models/materials/icons/mat_exp_reinforce.png"
+      }
     }
   ]
 }

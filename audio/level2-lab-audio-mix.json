@@ -50,7 +50,7 @@
   "bgmStages": {
     "lab_explore": {
       "manifestKey": "lab_explore",
-      "targetGain": 0.72,
+      "targetGain": 0.62,
       "crossfadeInSec": 3,
       "crossfadeOutSec": 2.5
     },
@@ -821,7 +821,7 @@
         "walk": {
           "key": "footstep_lab_walk",
           "stepIntervalMs": 460,
-          "gain": 0.7,
+          "gain": 1.05,
           "pitchJitter": 0.05,
           "recDb": 52,
           "propagationM": 9

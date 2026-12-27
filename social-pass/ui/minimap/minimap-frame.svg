@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+  <rect x="2.5" y="2.5" width="315" height="315" fill="none" stroke="rgba(196,184,146,0.9)" stroke-width="3"/>
+  <rect x="8" y="8" width="304" height="304" fill="none" stroke="rgba(90,78,48,0.85)" stroke-width="2"/>
+  <rect x="12.5" y="12.5" width="295" height="295" fill="none" stroke="rgba(240,212,138,0.62)" stroke-width="1"/>
+  <path d="M4 26 V4 H26 M294 4 H316 V26 M4 294 V316 H26 M294 316 H316 V294" fill="none" stroke="#f0d48a" stroke-width="3"/>
+  <rect x="18" y="2" width="68" height="20" fill="#0e100e" stroke="rgba(196,184,146,0.85)"/>
+  <text x="28" y="17" fill="#d9d2b4" font-family="monospace" font-size="13">MAP</text>
+</svg>

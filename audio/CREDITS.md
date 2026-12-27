@@ -132,3 +132,7 @@
 - **BigSoundBank (Joseph SARDIN, CC0 1.0)**：`amb_lab_ventilation` (s3597, s3598)、`env_lab_instrument_tick_1~3` (s0456, s0760, s1252)、`entity_hound_pawsteps_1~3` (s1318, s1319, s1117)、`entity_hound_growl_1~2` (s1060, s1885)、`entity_hound_pounce_2` (s1061)、`entity_hound_flash_stun_1~2` (s1544, s1545)、`entity_statue_scrape_step_1~3` (s0327, s0103)、`entity_statue_heavy_slam_1~2` (s1022, s1108, s1023)、`entity_screamer_crawl_1~3` (s0668, s1107, s0013)、`sfx_screamer_debuff_loop` (s3579, s2751)、`lab_airlock_open/close` (s1169, s1803, s1804, s1491, s0446)、`lab_crawlspace_move_1~3` (s0013, s2440)、`item_flaregun_fire` & `item_flare_burn_loop` (s2672, s1169, s0930, s0932)、`lab_cctv_*` (s2690, s0565, s1776, s0234, s0303, s0312, s0432, s2437, s2751)、`lab_escape_*` (s0758, s0590, s3411, s0967, s1490, s1170, s1803)。
 - **OpenGameArt / 80 CC0 Creature SFX (rubberduck, CC0 1.0)**：`entity_hound_pounce_1~2` (`barking_01.ogg`, `barking_02.ogg`, `roar_01.ogg`)。
 - **Freesound (CC0 1.0)**：`entity_screamer_global_scream_1` (pushkin, Freesound #241591)、`entity_screamer_global_scream_2` (Archeos, Freesound #261419)。
+
+## 社交音频补充（CC0）
+
+新增社交、急救包、尖叫瘫痪和 137628 音效来自 BigSoundBank CC0 录音，或由现有已登记的尖叫素材再处理。明细见本次音频交付的 CREDITS。`item_gun_dryfire_3` 仅做了去直流，来源不变。

@@ -92,7 +92,7 @@
       "license": "CC BY 4.0",
       "durationSec": 110.237,
       "peakDbfs": -2.5,
-      "volume": 0.72,
+      "volume": 0.62,
       "loop": true,
       "note": "第二关「实验室」常态探索 BGM：冷峻、潮湿、空旷的地下科研压抑感（区别于 Level 0 的 Oppressive Gloom），3s 等功率交叉淡化"
     },
@@ -3531,6 +3531,165 @@
       },
       "note": "金属过人洞爬行：金属薄板 + 衣料摩擦，350Hz 管腔共鸣，按步频循环触发",
       "addedIn": "4.3"
+    },
+    "social_room_create": {
+      "file": "sfx/social_room_create.mp3",
+      "volume": 0.62,
+      "group": "ui",
+      "loop": false
+    },
+    "social_room_join": {
+      "file": "sfx/social_room_join.mp3",
+      "volume": 0.6,
+      "group": "ui",
+      "loop": false
+    },
+    "social_mate_join": {
+      "file": "sfx/social_mate_join.mp3",
+      "volume": 0.61,
+      "group": "ui",
+      "loop": false
+    },
+    "social_mate_leave": {
+      "file": "sfx/social_mate_leave.mp3",
+      "volume": 0.42,
+      "group": "ui",
+      "loop": false
+    },
+    "social_room_fail": {
+      "file": "sfx/social_room_fail.mp3",
+      "volume": 0.5,
+      "group": "ui",
+      "loop": false
+    },
+    "social_enter_map": {
+      "file": "sfx/social_enter_map.mp3",
+      "volume": 0.5,
+      "group": "ui",
+      "loop": false
+    },
+    "social_almond_handoff": {
+      "file": "sfx/social_almond_handoff.mp3",
+      "volume": 0.6,
+      "group": "player",
+      "loop": false
+    },
+    "item_medkit_open": {
+      "file": [
+        "sfx/item_medkit_open_1.mp3",
+        "sfx/item_medkit_open_2.mp3"
+      ],
+      "volume": 0.43,
+      "group": "player",
+      "loop": false
+    },
+    "item_medkit_progress_loop": {
+      "file": "sfx/item_medkit_progress_loop.mp3",
+      "volume": 0.45,
+      "group": "player",
+      "loop": true
+    },
+    "item_medkit_done": {
+      "file": "sfx/item_medkit_done.mp3",
+      "volume": 0.7,
+      "group": "player",
+      "loop": false
+    },
+    "item_medkit_interrupt": {
+      "file": "sfx/item_medkit_interrupt.mp3",
+      "volume": 0.48,
+      "group": "player",
+      "loop": false
+    },
+    "social_friend_request_sent": {
+      "file": "sfx/social_friend_request_sent.mp3",
+      "volume": 0.62,
+      "group": "ui",
+      "loop": false
+    },
+    "social_friend_request_received": {
+      "file": "sfx/social_friend_request_received.mp3",
+      "volume": 0.22,
+      "group": "ui",
+      "loop": false
+    },
+    "social_friend_accept": {
+      "file": "sfx/social_friend_accept.mp3",
+      "volume": 0.42,
+      "group": "ui",
+      "loop": false
+    },
+    "social_friend_reject": {
+      "file": "sfx/social_friend_reject.mp3",
+      "volume": 0.28,
+      "group": "ui",
+      "loop": false
+    },
+    "social_invite_received": {
+      "file": "sfx/social_invite_received.mp3",
+      "volume": 0.58,
+      "group": "ui",
+      "loop": false
+    },
+    "social_invite_accepted": {
+      "file": "sfx/social_invite_accepted.mp3",
+      "volume": 0.55,
+      "group": "ui",
+      "loop": false
+    },
+    "social_chat_received": {
+      "file": "sfx/social_chat_received.mp3",
+      "volume": 0.16,
+      "group": "ui",
+      "loop": false
+    },
+    "social_achievement": {
+      "file": "sfx/social_achievement.mp3",
+      "volume": 0.42,
+      "group": "ui",
+      "loop": false
+    },
+    "social_medal_unlock": {
+      "file": "sfx/social_medal_unlock.mp3",
+      "volume": 0.52,
+      "group": "ui",
+      "loop": false
+    },
+    "entity_screamer_paralysis_scream": {
+      "file": "sfx/entity_screamer_paralysis_scream.mp3",
+      "volume": 0.88,
+      "group": "entity",
+      "loop": false
+    },
+    "entity_screamer_paralysis_hit": {
+      "file": "sfx/entity_screamer_paralysis_hit.mp3",
+      "volume": 0.78,
+      "group": "entity",
+      "loop": false
+    },
+    "entity_screamer_paralysis_after": {
+      "file": "sfx/entity_screamer_paralysis_after.mp3",
+      "volume": 0.5,
+      "group": "entity",
+      "loop": false
+    },
+    "egg_137628_first": {
+      "file": "sfx/egg_137628_first.mp3",
+      "volume": 0.48,
+      "group": "status",
+      "loop": false
+    },
+    "egg_redeye_appear": {
+      "file": "sfx/egg_redeye_appear.mp3",
+      "volume": 0.62,
+      "group": "status",
+      "loop": false
+    },
+    "egg_sanity_drain": {
+      "file": "sfx/egg_sanity_drain.mp3",
+      "volume": 0.58,
+      "group": "status",
+      "loop": false
     }
   },
   "aliases": {
